@@ -4,6 +4,25 @@ import streamlit as st
 import os
 import io
 
+from utils.return_attribution import (
+    ATTRIBUTION_NOTE, BEST, CUMULATIVE, MONTH, WORST, write_attribution_sheets,
+)
+
+
+def render_return_attribution(attribution, scope, key):
+    summary, detail = attribution
+    st.markdown(f"#### {scope} 수익 기여도")
+    st.caption(f"{detail[MONTH].min()}~{detail[MONTH].max()} · {ATTRIBUTION_NOTE}")
+    display = summary.copy()
+    display[CUMULATIVE] *= 100
+    st.dataframe(
+        display.style.format({
+            '보유 개월': '{:.0f}', CUMULATIVE: '{:+,.2f} %p',
+            BEST: '{:+.2%}', WORST: '{:+.2%}',
+        }, na_rep='—'),
+        hide_index=True, width='stretch', key=key,
+    )
+
 
 def render_daily_performance(performance, key, labels, *, date_label="거래일"):
     cumulative = performance["포트 누적"]
@@ -77,7 +96,8 @@ def _ensemble_offense_defense_summary(df_cf, ens_col='앙상블 (50:50 전략)')
 
 
 @st.cache_data(show_spinner=False)
-def generate_excel_report_cached(settings_tuple, df_stats, df_monthly, df_cum_ret, df_trade, df_counterfactual=None):
+def generate_excel_report_cached(settings_tuple, df_stats, df_monthly, df_cum_ret, df_trade,
+                                 df_counterfactual=None, *, attribution=None):
     """
     백테스트 결과를 종합 엑셀 리포트로 생성.
     
@@ -114,6 +134,8 @@ def generate_excel_report_cached(settings_tuple, df_stats, df_monthly, df_cum_re
             df_ens = _ensemble_offense_defense_summary(df_counterfactual)
             if df_ens is not None:
                 df_ens.to_excel(writer, sheet_name='앙상블_공격vs방어_요약', index=False)
+        if attribution is not None:
+            write_attribution_sheets(writer, attribution, '코스피200 50:50 앙상블')
     return output.getvalue()
 
 def inject_custom_css():

@@ -763,7 +763,7 @@ def compute_signals(prices, div_yield):
 # ==========================================
 
 @st.cache_data(ttl="1h", max_entries=32, show_spinner=False)
-def run_backtest(prices, signals, cost=0.0025):
+def run_backtest(prices, signals, cost=0.0025, *, with_attribution=False):
     """
     명세서 §5 — 월별 백테스트 루프.
     
@@ -834,6 +834,8 @@ def run_backtest(prices, signals, cost=0.0025):
                 rec[f'ret_{b}'] = (p1b / p0b - 1.0) if (pd.notna(p0b) and pd.notna(p1b) and p0b != 0) else np.nan
             else:
                 rec[f'ret_{b}'] = np.nan
+        if with_attribution:
+            rec['asset_returns'] = ((hold, 1., ret_gross),)
         records.append(rec)
         prev_hold = hold
     
@@ -1008,7 +1010,7 @@ SS_CASH = 'CASH'
 
 # run_backtest_so 가 이 함수를 그대로 재사용하므로, 여기 한 곳만 캐시하면 '맘·쏘 삼성' 탭도 함께 덮인다.
 @st.cache_data(ttl="1h", max_entries=32, show_spinner=False)
-def run_backtest_samsung(prices, signals, cost=0.0025):
+def run_backtest_samsung(prices, signals, cost=0.0025, *, with_attribution=False):
     """맘 삼성 백테스트. 공격은 동일가중 바스켓, 방어는 단일/현금.
 
     거래비용(턴오버): 이번 달 '새로 매수하는 비중' 합계 × cost.
@@ -1034,7 +1036,7 @@ def run_backtest_samsung(prices, signals, cost=0.0025):
 
         if holds == [SS_CASH]:
             ret_gross = 0.0
-            w_new = {}
+            w_new, rets = {}, []
         else:
             w = 1.0 / len(holds)
             rets, w_new = [], {}
@@ -1043,11 +1045,11 @@ def run_backtest_samsung(prices, signals, cost=0.0025):
                 p1 = prices.loc[nm, t] if t in prices.columns else np.nan
                 if pd.isna(p0) or pd.isna(p1) or p0 == 0:
                     continue
-                rets.append(p1 / p0 - 1.0)
+                rets.append((t, p1 / p0 - 1.0))
                 w_new[t] = w
             if not rets:
                 continue
-            ret_gross = float(np.mean(rets))
+            ret_gross = float(np.mean([ret for _, ret in rets]))
 
         # 매수분(양의 비중 증가) 합계 기반 거래비용
         bought = sum(max(w_new.get(t, 0.0) - prev_w.get(t, 0.0), 0.0)
@@ -1072,6 +1074,9 @@ def run_backtest_samsung(prices, signals, cost=0.0025):
                 rec[f'ret_{b}'] = (p1b / p0b - 1.0) if (pd.notna(p0b) and pd.notna(p1b) and p0b != 0) else np.nan
             else:
                 rec[f'ret_{b}'] = np.nan
+        if with_attribution:
+            # 수익률은 가격이 확인된 ETF끼리 평균한다. 비용 계산용 w_new와 다를 수 있다.
+            rec['asset_returns'] = tuple((t, 1. / len(rets), ret) for t, ret in rets)
         records.append(rec)
         prev_w = w_new
 
@@ -1237,10 +1242,10 @@ def compute_signals_so(prices, use_riskoff=SO_USE_RISKOFF):
     return pd.DataFrame(records, index=prices.index)
 
 
-def run_backtest_so(prices, signals, cost=0.0025):
+def run_backtest_so(prices, signals, cost=0.0025, *, with_attribution=False):
     """쏘 삼성 백테스트. 공격 top2·방어 반반 모두 동일가중 바스켓이라
     run_backtest_samsung 러너를 그대로 재사용한다."""
-    return run_backtest_samsung(prices, signals, cost=cost)
+    return run_backtest_samsung(prices, signals, cost=cost, with_attribution=with_attribution)
 
 
 # ==========================================================================
@@ -1477,7 +1482,7 @@ def compute_signals_ko(prices):
 
 
 @st.cache_data(ttl="1h", max_entries=32, show_spinner=False)
-def run_backtest_ko(prices, signals, cost=0.0025):
+def run_backtest_ko(prices, signals, cost=0.0025, *, with_attribution=False):
     """또 ISA 백테스트. 공격 top3 / 방어 top2 모두 동일가중 바스켓.
 
     반환 bt는 compute_performance와 호환(cum_strategy/dd_strategy/ret_strategy 등).
@@ -1507,11 +1512,11 @@ def run_backtest_ko(prices, signals, cost=0.0025):
             p1 = prices.loc[nm, t] if t in prices.columns else np.nan
             if pd.isna(p0) or pd.isna(p1) or p0 == 0:
                 continue
-            rets.append(p1 / p0 - 1.0)
+            rets.append((t, p1 / p0 - 1.0))
             w_new[t] = w
         if not rets:
             continue
-        ret_gross = float(np.mean(rets))
+        ret_gross = float(np.mean([ret for _, ret in rets]))
         bought = sum(max(w_new.get(t, 0.0) - prev_w.get(t, 0.0), 0.0)
                      for t in set(w_new) | set(prev_w))
         tc = cost * bought
@@ -1529,6 +1534,9 @@ def run_backtest_ko(prices, signals, cost=0.0025):
                 rec[f'ret_{b}'] = (p1b / p0b - 1.0) if (pd.notna(p0b) and pd.notna(p1b) and p0b != 0) else np.nan
             else:
                 rec[f'ret_{b}'] = np.nan
+        if with_attribution:
+            # 수익률은 가격이 확인된 ETF끼리 평균한다.
+            rec['asset_returns'] = tuple((t, 1. / len(rets), ret) for t, ret in rets)
         records.append(rec)
         prev_w = w_new
 
@@ -1666,7 +1674,7 @@ def compute_signals_pension(prices):
 
 
 @st.cache_data(ttl="1h", max_entries=32, show_spinner=False)
-def run_backtest_pension(prices, signals, cost=0.0025):
+def run_backtest_pension(prices, signals, cost=0.0025, *, with_attribution=False):
     """또 연금 백테스트 (단일 종목 보유). compute_performance 호환 bt 반환."""
     months = list(prices.index)
     m_to_i = {m: i for i, m in enumerate(months)}
@@ -1706,6 +1714,8 @@ def run_backtest_pension(prices, signals, cost=0.0025):
                 rec[f'ret_{b}'] = (p1b / p0b - 1.0) if (pd.notna(p0b) and pd.notna(p1b) and p0b != 0) else np.nan
             else:
                 rec[f'ret_{b}'] = np.nan
+        if with_attribution:
+            rec['asset_returns'] = ((pick, 1., ret_gross),)
         records.append(rec)
         prev_w = w_new
 
@@ -1869,7 +1879,7 @@ def compute_signals_ssopen(prices, us_prices):
 
 
 @st.cache_data(ttl="1h", max_entries=32, show_spinner=False)
-def run_backtest_ssopen(prices, signals, cost=0.0025):
+def run_backtest_ssopen(prices, signals, cost=0.0025, *, with_attribution=False):
     """쏘 연금 백테스트 (단일 종목 보유). compute_performance 호환 bt 반환.
 
     신호월 m 말 결정 → 다음 달(m+1) 보유 → m→m+1 수익률 기록 (run_backtest_pension과 동일).
@@ -1913,6 +1923,8 @@ def run_backtest_ssopen(prices, signals, cost=0.0025):
                 rec[f'ret_{b}'] = (p1b / p0b - 1.0) if (pd.notna(p0b) and pd.notna(p1b) and p0b != 0) else np.nan
             else:
                 rec[f'ret_{b}'] = np.nan
+        if with_attribution:
+            rec['asset_returns'] = ((pick, 1., ret_gross),)
         records.append(rec)
         prev_w = w_new
 
@@ -2112,7 +2124,7 @@ def compute_signals_mamtax(prices, us_prices):
 
 
 @st.cache_data(ttl="1h", max_entries=32, show_spinner=False)
-def run_backtest_mamtax(prices, signals, cost=0.0025):
+def run_backtest_mamtax(prices, signals, cost=0.0025, *, with_attribution=False):
     """또 연금 백테스트 (다종목 가중). compute_performance 호환 bt 반환.
 
     신호월 m 말 결정 → 다음 달(m+1) 보유 → m→m+1 수익률. 벤치마크: 나스닥100·KOSPI200.
@@ -2134,6 +2146,7 @@ def run_backtest_mamtax(prices, signals, cost=0.0025):
         if holds is None or (isinstance(holds, float) and pd.isna(holds)):
             continue
         ret_gross = 0.0
+        asset_returns = []
         ok = True
         for t, wt in holds.items():
             p0 = prices.loc[m, t] if t in prices.columns else np.nan
@@ -2141,7 +2154,10 @@ def run_backtest_mamtax(prices, signals, cost=0.0025):
             if pd.isna(p0) or pd.isna(p1) or p0 == 0:
                 ok = False
                 break
-            ret_gross += wt * (p1 / p0 - 1.0)
+            ret = p1 / p0 - 1.0
+            ret_gross += wt * ret
+            if with_attribution and wt > 0:
+                asset_returns.append((t, wt, ret))
         if not ok:
             continue
         bought = sum(max(holds.get(t, 0.0) - prev_w.get(t, 0.0), 0.0)
@@ -2162,6 +2178,8 @@ def run_backtest_mamtax(prices, signals, cost=0.0025):
                                    if (pd.notna(p0b) and pd.notna(p1b) and p0b != 0) else np.nan)
             else:
                 rec[f'ret_{b}'] = np.nan
+        if with_attribution:
+            rec['asset_returns'] = tuple(asset_returns)
         records.append(rec)
         prev_w = holds
 

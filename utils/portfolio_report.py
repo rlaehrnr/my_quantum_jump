@@ -3,6 +3,8 @@ import io
 
 import pandas as pd
 
+from utils.return_attribution import write_attribution_sheets
+
 
 def common_portfolio_months(returns, selected):
     """선택 전략이 모두 준비된 최근 연속 달력 구간을 반환한다."""
@@ -49,7 +51,7 @@ def build_combined_monthly(returns, defensive, weights, *, missing_as_cash=False
 
 
 def build_combined_excel(summary, weights, monthly, effective, contributions,
-                         returns, heatmap, mdd, names, cost_rate):
+                         returns, heatmap, mdd, names, cost_rate, *, attribution=None):
     """화면에서 사용한 계산 결과를 숫자형 셀·서식·차트로 내보낸다."""
     output = io.BytesIO()
     with pd.ExcelWriter(output, engine='xlsxwriter') as writer:
@@ -144,4 +146,6 @@ def build_combined_excel(summary, weights, monthly, effective, contributions,
         chart.set_size({'width': 650, 'height': 350})
         overview.insert_chart('D5', chart)
         overview.freeze_panes(0, 0)
+        if attribution is not None:
+            write_attribution_sheets(writer, attribution, '통합 포트 ETF')
     return output.getvalue()

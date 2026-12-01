@@ -13,6 +13,8 @@ from utils.calculator import (
     get_kospi_ma_all, get_strategy_stocks_korea, run_backtest_k200,
 )
 from utils.ui_components import inject_custom_css, apply_korea_styling, style_kospi_ma, get_styled_stats, get_mdd_history, get_monthly_heatmap, ma_cfg, main_cfg, generate_excel_report_cached, render_vix_widget, style_ma_with_gold, ma_cfg_gold
+from utils.ui_components import render_return_attribution
+from utils.return_attribution import k200_attribution
 from utils.data_loader import load_daily_data
 from utils.kr_inverse import KOSPI_INVERSE_CODE, KOSPI_INVERSE_NAME
 
@@ -405,7 +407,11 @@ with tab3:
                 '달리는말 매수 순위': f"{rank_s_s}위 ~ {rank_s_e}위"
             }
             
-            excel_data_t3 = generate_excel_report_cached(tuple(settings_dict_t3.items()), stats_df_t3, df_res, df_cum, df_trades, df_counterfactual=df_cf_t3)
+            attribution = k200_attribution(df_cf_t3, df_trades, trading_cost_pct_t3)
+            excel_data_t3 = generate_excel_report_cached(
+                tuple(settings_dict_t3.items()), stats_df_t3, df_res, df_cum, df_trades,
+                df_counterfactual=df_cf_t3, attribution=attribution,
+            )
 
             col_t, col_b = st.columns([7.5, 2.5])
             with col_t: st.markdown("#### 📊 전략 핵심 통계 (초기 자본 100 기준)")
@@ -425,3 +431,4 @@ with tab3:
                 # 수익률 컬럼만 % 포맷 (중지 사유는 문자열이라 제외)
                 fmt_cols = {c: "{:.2f}%" for c in df_show.columns if c != '중지 사유'}
                 st.dataframe(df_show.style.format(fmt_cols), use_container_width=True)
+            render_return_attribution(attribution, '코스피200 50:50 앙상블', 'kospi_attribution')

@@ -45,7 +45,11 @@ from utils.snowball_daily import (
     preview_monthly, read_snapshot, signal_for_month,
 )
 from utils.ui_components import inject_custom_css, get_monthly_heatmap, get_mdd_history, render_daily_performance
+from utils.ui_components import render_return_attribution
 from utils.portfolio_report import build_combined_monthly, build_combined_excel
+from utils.return_attribution import (
+    combined_snowball_attribution, snowball_attribution, write_attribution_sheets,
+)
 from utils.snowball_balance_storage import browser_balance_storage, normalize_balance_amounts
 from utils.snowball_allocation import (
     allocation_choices, compare_allocations, comparison_window, portfolio_stats,
@@ -563,7 +567,8 @@ def _heatmap_pivot_for_excel(df_res, col):
     return p.round(2)
 
 
-def build_report_excel(settings_dict, stats_df, detail_df, df_res, cum_df, mdd_df, strat_name):
+def build_report_excel(settings_dict, stats_df, detail_df, df_res, cum_df, mdd_df, strat_name,
+                       *, attribution=None):
     """월별 상세근거 + 히트맵 + MDD TOP10 + 누적 다중 시트 엑셀 바이트."""
     import io
     out = io.BytesIO()
@@ -577,6 +582,8 @@ def build_report_excel(settings_dict, stats_df, detail_df, df_res, cum_df, mdd_d
         if not mdd_df.empty:
             mdd_df.to_excel(w, sheet_name='MDD_TOP10', index=False)
         cum_df.reset_index().to_excel(w, sheet_name='누적_수익', index=False)
+        if attribution is not None:
+            write_attribution_sheets(w, attribution, f'{strat_name} ETF')
     return out.getvalue()
 
 
@@ -674,13 +681,15 @@ def render_backtest_section(bt, perf, cost_rate, key_prefix, strat_color, strat_
             cum_cols[b] = bt[f'cum_{b}'].values
     cum_df = pd.DataFrame(cum_cols, index=bt['hold_month'].values)
     cum_df.index.name = '보유월'
+    attribution = snowball_attribution(bt, names=asset_names)
 
     hdr, dl = st.columns([7.5, 2.5])
     with hdr:
         st.markdown("#### 📋 월별 상세 근거")
     with dl:
         _xl_detail = detail_df if excel_detail_df is None else excel_detail_df
-        xls = build_report_excel(settings_dict, stats_df, _xl_detail, df_res, cum_df, mdd_df, strat_name)
+        xls = build_report_excel(settings_dict, stats_df, _xl_detail, df_res, cum_df, mdd_df,
+                                 strat_name, attribution=attribution)
         st.download_button(
             "📥 종합 엑셀 리포트", data=xls,
             file_name=f"스노우볼_{strat_name}_리포트.xlsx",
@@ -731,6 +740,7 @@ def render_backtest_section(bt, perf, cost_rate, key_prefix, strat_color, strat_
         )
         fig.update_yaxes(title='누적 (1=원금)')
         st.plotly_chart(fig, use_container_width=True, key=f"{key_prefix}_curve")
+    render_return_attribution(attribution, 'ETF', f'{key_prefix}_attribution')
 
 
 # ==========================================
@@ -862,7 +872,7 @@ def render_meritz():
     st.markdown("---")
     t_col, y_col, cost_pct = render_backtest_controls("meritz")
     cost_rate = cost_pct / 100.0
-    bt = run_backtest(prices, signals, cost=cost_rate)
+    bt = run_backtest(prices, signals, cost=cost_rate, with_attribution=True)
     if bt.empty:
         st.warning("백테스트 데이터가 충분하지 않습니다.")
         return
@@ -1037,7 +1047,7 @@ def render_so():
     st.markdown("---")
     t_col, y_col, cost_pct = render_backtest_controls("so")
     cost_rate = cost_pct / 100.0
-    bt = run_backtest_so(prices, signals, cost=cost_rate)
+    bt = run_backtest_so(prices, signals, cost=cost_rate, with_attribution=True)
     if bt.empty:
         st.warning("백테스트 데이터가 충분하지 않습니다. (LIT 상장 시점상 2011년 전후부터 시작)")
         return
@@ -1209,7 +1219,7 @@ def render_ko():
     st.markdown("---")
     t_col, y_col, cost_pct = render_backtest_controls("ko")
     cost_rate = cost_pct / 100.0
-    bt = run_backtest_ko(ko_prices, signals, cost=cost_rate)
+    bt = run_backtest_ko(ko_prices, signals, cost=cost_rate, with_attribution=True)
     if bt.empty:
         st.warning("백테스트 데이터가 충분하지 않습니다.")
         return
@@ -1380,7 +1390,7 @@ def render_pension():
     st.markdown("---")
     t_col, y_col, cost_pct = render_backtest_controls("pen")
     cost_rate = cost_pct / 100.0
-    bt = run_backtest_pension(pen_prices, signals, cost=cost_rate)
+    bt = run_backtest_pension(pen_prices, signals, cost=cost_rate, with_attribution=True)
     if bt.empty:
         st.warning("백테스트 데이터가 충분하지 않습니다.")
         return
@@ -1552,7 +1562,7 @@ def render_ssopen():
     st.markdown("---")
     t_col, y_col, cost_pct = render_backtest_controls("ssopen")
     cost_rate = cost_pct / 100.0
-    bt = run_backtest_ssopen(ss_prices, signals, cost=cost_rate)
+    bt = run_backtest_ssopen(ss_prices, signals, cost=cost_rate, with_attribution=True)
     if bt.empty:
         st.warning("백테스트 데이터가 충분하지 않습니다.")
         return
@@ -1740,7 +1750,7 @@ def render_mamtax():
     st.markdown("---")
     t_col, y_col, cost_pct = render_backtest_controls("mamtax")
     cost_rate = cost_pct / 100.0
-    bt = run_backtest_mamtax(mp, signals, cost=cost_rate)
+    bt = run_backtest_mamtax(mp, signals, cost=cost_rate, with_attribution=True)
     if bt.empty:
         st.warning("백테스트 데이터가 충분하지 않습니다.")
         return
@@ -1812,20 +1822,21 @@ def strategy_sources():
 
 
 def build_all_strategy_returns(cost_rate, keys, strategy_data):
-    """개별 탭과 동일한 라이브 전략 엔진에서 보유월별 순수익·국면을 가져온다."""
+    """개별 탭과 동일한 백테스트에서 보유월별 순수익·국면·ETF 내역을 가져온다."""
     sources = strategy_sources()
-    out, regimes = {}, {}
+    out, regimes, backtests = {}, {}, {}
     for key in keys:
         px, signals = strategy_data[key]
         backtest = sources[key][2]
         if px.empty:
             continue
-        bt = backtest(px, signals, cost=cost_rate)
+        bt = backtest(px, signals, cost=cost_rate, with_attribution=True)
         if not bt.empty:
+            backtests[key] = bt
             by_month = bt.set_index('hold_month')
             out[key] = by_month['ret_strategy']
             regimes[key] = by_month['defensive'].astype('boolean')
-    return pd.DataFrame(out).sort_index(), pd.DataFrame(regimes).sort_index()
+    return pd.DataFrame(out).sort_index(), pd.DataFrame(regimes).sort_index(), backtests
 
 
 def _shade_signed(v, cap):
@@ -2023,7 +2034,7 @@ def render_combined():
     common_only = st.checkbox("2017년부터 보기 · 네 전략 공통 구간", key="allocation_history_2017")
     cost_rate = 0.0025
     with st.spinner("확정월 기준으로 배정 조합을 비교하는 중…"):
-        R, regimes = build_all_strategy_returns(cost_rate, keys, strategy_data)
+        R, regimes, backtests = build_all_strategy_returns(cost_rate, keys, strategy_data)
         unavailable = [nmap[k] for k in keys if k not in R or R[k].isna().all()]
         if unavailable:
             st.warning("수익률 이력이 없는 전략 · " + ", ".join(unavailable))
@@ -2169,8 +2180,11 @@ def render_combined():
         summary.loc[len(summary)] = ['미운용 현금비율', cash_ratio.mean()]
     allocation = pd.DataFrame([{'전략': nmap[k], '입력금액(만원)': by_strategy.get(k, 0), '비중': W.get(k, 0.)}
                                for k in keys])
+    asset_names = KO_TICKER_NAMES | PEN_TICKER_NAMES | SSOPEN_TICKER_NAMES | MAMTAX_TICKER_NAMES
+    attribution = combined_snowball_attribution(backtests, monthly['종합전략'], effective, asset_names)
     report = build_combined_excel(summary, allocation, monthly, effective, contributions,
-                                  R, heatmap.data / 100, mdd_periods, nmap, cost_rate)
+                                  R, heatmap.data / 100, mdd_periods, nmap, cost_rate,
+                                  attribution=attribution)
     st.download_button('📥 종합 엑셀 리포트 다운로드', data=report,
                        file_name=f'스노우볼_종합전략_{span[0]}_{latest_month}.xlsx',
                        mime='application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
@@ -2263,6 +2277,7 @@ def render_combined():
     corr = R.dropna().loc[:, list(W)].rename(columns=nmap).corr()
     st.dataframe(corr.style.format('{:.2f}').map(_shade_corr),
                  width="stretch", key="comb_corr")
+    render_return_attribution(attribution, '통합 포트 ETF', 'combined_attribution')
 
 
 # ==========================================
