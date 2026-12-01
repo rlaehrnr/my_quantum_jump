@@ -160,6 +160,40 @@ class ThreeStrategyHomeTests(unittest.TestCase):
         self.assertAlmostEqual(change.loc["2026-11"], .01)
         self.assertNotIn(pd.Period("2026-12"), change.index)
 
+    def test_monthly_kospi_holdings_match_the_return_shown_in_the_combination(self):
+        months = ["2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"]
+        archive = pd.DataFrame({"투자연도": [2026]})
+        output = pd.DataFrame({"투자월": months, live.KOSPI_ENSEMBLE_COLUMN: [2., 3., 1., 0., 4., 5.]})
+        details = pd.DataFrame({
+            "투자월": months,
+            "invested": [True, False, False, False, True, True],
+            "방어자산": [None, "금", "인버스", "현금", None, None],
+        })
+        trades = pd.DataFrame([
+            [months[0], "퍼펙트", "삼성전자", "005930"],
+            [months[0], "퍼펙트", "SK하이닉스", "000660"],
+            [months[0], "달리는말", None, "012340"],
+            [months[2], "인버스 방어", "인버스", None],
+        ], columns=["투자월", "전략", "종목명", "종목코드"])
+        ledger = pd.Series([.02, .03, .01, 0., .04, .08, .12],
+                           index=[*months, "2010-01"])
+        live._kospi_backtest.clear()
+        self.addCleanup(live._kospi_backtest.clear)
+        with (
+            patch.object(live, "kospi_records", return_value=archive),
+            patch.object(live.ca, "run_backtest_k200", return_value=(output, trades, details)),
+            patch.object(live.ca, "get_gold_returns", return_value={}),
+            patch.object(live.ca, "get_kospi_inverse_returns", return_value={}),
+        ):
+            holdings = live.kospi_monthly_holdings(ledger)
+        self.assertEqual(holdings.loc[months[0]], "공격 · 퍼펙트 상승 삼성전자, SK하이닉스 / 달리는 말 012340")
+        self.assertEqual(holdings.loc[months[1]], "방어 · 국내 금")
+        self.assertEqual(holdings.loc[months[2]], "방어 · KODEX 인버스 (114800)")
+        self.assertEqual(holdings.loc[months[3]], "방어 · 현금")
+        self.assertEqual(holdings.loc[months[4]], "공격 · 퍼펙트 상승 현금 / 달리는 말 현금")
+        self.assertTrue(pd.isna(holdings.loc[months[5]]))
+        self.assertTrue(pd.isna(holdings.loc["2010-01"]))
+
     def test_default_page_and_strategy_tabs_render_without_sheet_access(self):
         with (
             patch.object(live, "kospi_records", return_value=pd.DataFrame()),
@@ -209,6 +243,7 @@ class ThreeStrategyHomeTests(unittest.TestCase):
             patch.object(live, "kospi_current", return_value=holding),
             patch.object(live, "smallcap_current", return_value=zero),
             patch.object(live, "snowball_current", return_value=(snow, holding.holdings)),
+            patch.object(live, "kospi_monthly_holdings", return_value=pd.Series({"2026-10": "방어 · 국내 금"})),
         ):
             app = AppTest.from_file("app.py", default_timeout=30).run()
             before = {metric.label: metric.value for metric in app.metric}
@@ -222,6 +257,8 @@ class ThreeStrategyHomeTests(unittest.TestCase):
         self.assertEqual(after["코스피200"], "100.0%")
         self.assertNotEqual(before["MDD"], after["MDD"])
         self.assertEqual(after["이번 달 누적"], "+10.00%")
+        details = next(item.value for item in app.dataframe if "월말 낙폭" in item.value.columns)
+        self.assertEqual(details.loc["2026-10", "코스피200 투자 내역"], "방어 · 국내 금")
 
 
 if __name__ == "__main__":

@@ -196,11 +196,22 @@ def _backtest(allocation):
 
     st.markdown("#### 📋 월별 상세")
     details = pd.DataFrame({"월 수익률": returns, "월말 낙폭": result["dd"], "누적 수익률": equity - 1})
+    if allocation.outer[0] > 0:
+        holdings = live.kospi_monthly_holdings(history.loc[details.index, "kospi"])
+        details["코스피200 투자 내역"] = holdings.fillna("보유 기록 미확인")
+    else:
+        details["코스피200 투자 내역"] = "배정 없음"
     if modeled:
         details["소형주 수익률 기준"] = [modeled.get(month, "월수익률 원장") for month in details.index]
     details.index.name = "보유월"
     st.dataframe(details.iloc[::-1], width="stretch", height=310,
-                 column_config={column: PCT for column in ("월 수익률", "월말 낙폭", "누적 수익률")})
+                 column_config={
+                     **{column: PCT for column in ("월 수익률", "월말 낙폭", "누적 수익률")},
+                     "코스피200 투자 내역": st.column_config.TextColumn(
+                         width=580, help="코스피200 50:50 앙상블의 월별 보유 기록입니다. "
+                         "월수익률과 재현 결과가 일치하는 달에 표시됩니다.",
+                     ),
+                 })
 
     with st.expander("📉 자산 곡선 (로그) 보기"):
         fig = go.Figure(go.Scatter(x=equity.index, y=equity, mode="lines", name=HOME_TITLE,

@@ -11,6 +11,7 @@ from utils import calculator as ca, snowball as sb
 from utils.data_loader import get_folder_hash, load_archive_data
 from utils.kr_inverse import KOSPI_INVERSE_CODE, KOSPI_INVERSE_NAME
 from utils.momentum_daily import holding_performance, kospi_holding_weights, load_holding_closes
+from utils.return_attribution import K200_STOCK_STRATEGIES
 from utils.snowball_daily import (
     SNAPSHOTS, combine_month_performance, holding_weights, month_performance, read_snapshot, signal_for_month,
 )
@@ -57,13 +58,35 @@ def kospi_records():
     return records
 
 
+def _kospi_holding_labels(trades, details):
+    names_by_group = {}
+    if not trades.empty:
+        stocks = trades.loc[trades["전략"].isin(K200_STOCK_STRATEGIES)]
+        for key, group in stocks.groupby(["투자월", "전략"], sort=False):
+            names = group["종목명"].fillna(group["종목코드"]).astype(str)
+            names_by_group[key] = ", ".join(names)
+
+    labels = {}
+    for row in details.to_dict("records"):
+        month = row["투자월"]
+        if row["invested"]:
+            parts = [
+                f"{name} {names_by_group.get((month, strategy), '현금')}"
+                for strategy, name in K200_STOCK_STRATEGIES.items()
+            ]
+            labels[month] = "공격 · " + " / ".join(parts)
+        elif row["방어자산"] in KOSPI_DEFENSE:
+            labels[month] = "방어 · " + KOSPI_DEFENSE[row["방어자산"]][1]
+    return pd.Series(labels, dtype="object")
+
+
 @st.cache_data(ttl=900, show_spinner=False)
-def kospi_results():
+def _kospi_backtest():
     records = kospi_records()
     if records.empty:
-        return pd.DataFrame()
+        return pd.DataFrame(), pd.Series(dtype="object")
     yrs = records["투자연도"].astype(int)
-    output, _, _ = ca.run_backtest_k200(
+    output, trades, details = ca.run_backtest_k200(
         records, yrs.min(), yrs.max(), KOSPI_TIMING_MONTHS, True,
         KOSPI_RANK_P, KOSPI_RANK_S, KOSPI_CUT, KOSPI_CUT,
         trading_cost_pct=KOSPI_COST_PCT, gold_returns=ca.get_gold_returns(),
@@ -71,7 +94,28 @@ def kospi_results():
         use_inverse=ca.KOSPI_USE_INVERSE,
         inverse_returns=ca.get_kospi_inverse_returns() if ca.KOSPI_USE_INVERSE else {},
     )
-    return output.set_index("투자월") if not output.empty else output
+    if not output.empty:
+        output = output.set_index("투자월")
+    return output, _kospi_holding_labels(trades, details)
+
+
+def kospi_results():
+    return _kospi_backtest()[0]
+
+
+def kospi_monthly_holdings(returns):
+    """조합 수익률에 사용한 코스피 월수익률과 같은 백테스트의 보유 내역."""
+    if returns.notna().any():
+        try:
+            results, labels = _kospi_backtest()
+        except (OSError, KeyError, ValueError):
+            return pd.Series(index=returns.index, dtype="object")
+        if KOSPI_ENSEMBLE_COLUMN in results:
+            replay = results[KOSPI_ENSEMBLE_COLUMN].reindex(returns.index) / 100
+            # 원장에 소수 둘째 자리까지 표시된 월수익률의 반올림 오차를 허용한다.
+            matched = (replay - returns).abs().le(0.00005)
+            return labels.reindex(returns.index).where(matched)
+    return pd.Series(index=returns.index, dtype="object")
 
 
 @st.cache_data(ttl=900, show_spinner=False)
