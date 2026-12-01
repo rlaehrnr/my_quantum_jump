@@ -2,19 +2,36 @@ name: US Monthly Archive
 
 on:
   schedule:
-    # KST 매월 1일 06/07/08시 반복 시도. 정각 혼잡을 피하고 09시 전 반영 목표.
-    - cron: '31 21,22,23 28-31 * *'
+    # 미국 정규장 마감은 한국시간 오전 05시 또는 06시.
+    - cron: '27,53 6 1 * *'
+      timezone: Asia/Seoul
+    - cron: '27 6 2,3 * *'
+      timezone: Asia/Seoul
   workflow_dispatch:
+    inputs:
+      rebuild:
+        description: 이미 준비된 월간 아카이브도 다시 생성
+        type: boolean
+        default: false
+
+concurrency:
+  group: us-monthly-archive-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   generate-us-archive:
     runs-on: ubuntu-latest
+    timeout-minutes: 16
+    permissions:
+      contents: write
     env:
       TZ: Asia/Seoul
     
     steps:
     - name: 1. 저장소 코드 불러오기
-      uses: actions/checkout@v3
+      uses: actions/checkout@v7
+      with:
+        ref: main
 
     - name: 2. 1일 체크 로직 (예약 실행은 매월 1일만 / 수동 실행은 항상 허용)
       id: date_check
@@ -22,8 +39,8 @@ jobs:
         if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
           echo "수동 실행(workflow_dispatch): 날짜 가드 없이 진행합니다."
           echo "run_job=true" >> $GITHUB_ENV
-        elif [ "$(date +'%d')" != "01" ]; then
-          echo "오늘은 매월 1일이 아닙니다. 스킵합니다."
+        elif [ "$(date +'%d')" -gt 3 ]; then
+          echo "월초 1~3일 실행 범위를 지났습니다."
           echo "run_job=false" >> $GITHUB_ENV
         else
           echo "run_job=true" >> $GITHUB_ENV
@@ -31,7 +48,7 @@ jobs:
 
     - name: 3. 파이썬 환경 세팅
       if: env.run_job == 'true'
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v7
       with:
         python-version: '3.10'
 
@@ -40,18 +57,27 @@ jobs:
       run: |
         python -m pip install --upgrade pip
         # pyarrow: 갱신 끝에 '확정된 지난 달' 합본(parquet)을 만드는 데 쓴다 (utils/archive_store.py)
-        pip install pandas finance-datareader requests pyarrow
+        pip install pandas finance-datareader requests pyarrow 'exchange-calendars>=4.13,<5'
 
     - name: 5. 🇺🇸 미국 월간 아카이브 생성 스크립트 실행
       if: env.run_job == 'true'
-      run: python update_monthly_us.py
+      env:
+        REBUILD: ${{ inputs.rebuild }}
+      run: |
+        if [ "$REBUILD" != true ] && python update_monthly_readiness.py check us-archive; then
+          exit 0
+        fi
+        MONTH_END_SESSION="$(python update_monthly_readiness.py session US)"
+        export MONTH_END_SESSION
+        python update_monthly_us.py
+        python update_monthly_readiness.py check us-archive
 
     - name: 6. 깃허브에 덮어쓰기
       if: env.run_job == 'true'
       run: |
         git config --local user.email "action@github.com"
         git config --local user.name "GitHub Action Bot"
-        git add .
+        git add archive_usa archive_sp500
         if git diff --cached --quiet; then
           echo "변경 없음 — 커밋 건너뜀"
           exit 0

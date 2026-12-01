@@ -120,13 +120,18 @@ def fetch_etf(ticker):
     adjusted = ticker in ADJUSTED_TICKERS
     start = EARLY_START.get(ticker, DEFAULT_START)
     kind = '수정주가' if adjusted else '원시주가'
+    session = os.environ.get("MONTH_END_SESSION")
     if adjusted:
         order = [('yfinance', fetch_etf_yfinance), ('fdr', fetch_etf_fdr)]
     else:
         order = [('fdr', fetch_etf_fdr), ('yfinance', fetch_etf_yfinance)]
     for name, fn in order:
         try:
-            s = fn(ticker, start=start, adjusted=adjusted)
+            s = fn(ticker, start=start, adjusted=adjusted, daily=bool(session))
+            if session:
+                from update_monthly_readiness import checked_monthly_prices
+
+                s = checked_monthly_prices(s, session)
             s = _drop_incomplete_month(s)   # 진행 중인 현재 달 제거 (완성월까지만)
             if s is not None and len(s) > 12:
                 print(f"  ✅ {ticker}: {name}({kind})로 {len(s)}개월 수집 (최근 {s.index[-1].date()})")

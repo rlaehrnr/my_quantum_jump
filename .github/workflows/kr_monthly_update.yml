@@ -2,41 +2,37 @@ name: KR Monthly Archive
 
 on:
   schedule:
-    # KST 매월 1일 06/07/08시 반복 시도. 정각 혼잡을 피하고 09시 전 반영 목표.
-    - cron: '11 21,22,23 28-31 * *'
+    - cron: '13 0,2,4 1 * *'
+      timezone: Asia/Seoul
+    - cron: '13 6 1-3 * *'
+      timezone: Asia/Seoul
   workflow_dispatch:
+    inputs:
+      rebuild:
+        description: 이미 준비된 월간 아카이브도 다시 생성
+        type: boolean
+        default: false
+
+concurrency:
+  group: kr-monthly-archive-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
-  # 한국시간 기준 오늘이 1일일 때만 통과 (= 전월 말일 밤에 뜬 실행만)
-  check-date:
-    runs-on: ubuntu-latest
-    env:
-      TZ: Asia/Seoul
-    outputs:
-      should_run: ${{ steps.check.outputs.should_run }}
-    steps:
-      - id: check
-        run: |
-          if [ "$(date +%d)" = "01" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "should_run=true" >> "$GITHUB_OUTPUT"
-            echo "✅ 한국시간 1일 → 아카이브 생성 진행"
-          else
-            echo "should_run=false" >> "$GITHUB_OUTPUT"
-            echo "⏭️ 말일 트리거가 아님 → 건너뜀"
-          fi
-
   generate-kr-archive:
-    needs: check-date
-    if: needs.check-date.outputs.should_run == 'true'
     runs-on: ubuntu-latest
+    timeout-minutes: 16
+    permissions:
+      contents: write
     env:
       TZ: Asia/Seoul
     steps:
     - name: 1. 저장소 코드 불러오기
-      uses: actions/checkout@v3
+      uses: actions/checkout@v7
+      with:
+        ref: main
 
     - name: 2. 파이썬 환경 세팅
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v7
       with:
         python-version: '3.10'
 
@@ -44,16 +40,29 @@ jobs:
       run: |
         python -m pip install --upgrade pip
         # pyarrow: 갱신 끝에 '확정된 지난 달' 합본(parquet)을 만드는 데 쓴다 (utils/archive_store.py)
-        pip install pandas finance-datareader requests pyarrow
+        pip install pandas finance-datareader requests pyarrow 'exchange-calendars>=4.13,<5'
 
     - name: 4. 🇰🇷 한국 월간 아카이브 생성 스크립트 실행
-      run: python update_monthly_kr.py
+      env:
+        REBUILD: ${{ inputs.rebuild }}
+        EVENT_NAME: ${{ github.event_name }}
+      run: |
+        if [ "$EVENT_NAME" = schedule ] && [ "$(date +%d)" -gt 3 ]; then
+          exit 0
+        fi
+        if [ "$REBUILD" != true ] && python update_monthly_readiness.py check kr-archive; then
+          exit 0
+        fi
+        MONTH_END_SESSION="$(python update_monthly_readiness.py session KR)"
+        export MONTH_END_SESSION
+        python update_monthly_kr.py
+        python update_monthly_readiness.py check kr-archive
 
     - name: 5. 깃허브에 덮어쓰기
       run: |
         git config --local user.email "action@github.com"
         git config --local user.name "GitHub Action Bot"
-        git add .
+        git add archive_kospi archive_korea
         if git diff --cached --quiet; then
           echo "변경 없음 — 커밋 건너뜀"
           exit 0

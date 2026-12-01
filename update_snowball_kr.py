@@ -178,9 +178,14 @@ def fetch_kr(ticker):
     name = TICKER_NAMES.get(ticker, ticker)
     today = pd.Timestamp.now(tz='Asia/Seoul').tz_localize(None)
     minimum = required_monthly_bars(ticker, today.to_period('M') - 1)
+    session = os.environ.get("MONTH_END_SESSION")
     for src, fn in [('fdr', fetch_kr_fdr), ('yfinance', fetch_kr_yfinance)]:
         try:
-            s = fn(ticker)
+            s = fn(ticker, daily=bool(session))
+            if session:
+                from update_monthly_readiness import checked_monthly_prices
+
+                s = checked_monthly_prices(s, session)
             s = _drop_incomplete_month(s, today=today)
             if s is not None and len(s) >= minimum:
                 print(f"  ✅ {ticker} {name}: {src}로 {len(s)}개월 (최근 {s.index[-1].date()})")

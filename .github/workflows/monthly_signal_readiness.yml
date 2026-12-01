@@ -1,0 +1,78 @@
+name: Monthly Signal Readiness
+
+on:
+  schedule:
+    - cron: '8,28 7 1 * *'
+      timezone: Asia/Seoul
+    - cron: '48 7 1 * *'
+      timezone: Asia/Seoul
+  workflow_run:
+    workflows: [KR Daily Momentum Update, US Daily Momentum Update]
+    branches: [main]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      retry:
+        description: 누락된 수집 로봇 실행
+        type: boolean
+        default: false
+
+concurrency:
+  group: monthly-signal-readiness
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      TZ: Asia/Seoul
+    steps:
+      - name: 실행 범위 확인
+        id: window
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          RETRY: ${{ inputs.retry }}
+        run: |
+          day=$(date +%d)
+          time=$(date +%H%M)
+          mode=check
+          if [ "$EVENT" = workflow_dispatch ]; then
+            if [ "$RETRY" = true ]; then mode=retry; fi
+          elif [ "$day" != 01 ]; then
+            mode=skip
+          elif [ "$EVENT" = workflow_run ]; then
+            if [ "$time" -ge 0630 ] && [ "$time" -lt 0748 ]; then
+              mode=retry
+            else
+              mode=skip
+            fi
+          elif [ "$SCHEDULE" = '48 7 1 * *' ] || [ "$time" -ge 0748 ]; then
+            mode=deadline
+          else
+            mode=retry
+          fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+        if: steps.window.outputs.mode != 'skip'
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        if: steps.window.outputs.mode != 'skip'
+        with:
+          python-version: '3.11'
+      - name: 운영 파일 확인과 필요한 수집 재실행
+        if: steps.window.outputs.mode != 'skip'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ steps.window.outputs.mode }}
+        run: |
+          pip install 'exchange-calendars>=4.13,<5'
+          set -o pipefail
+          python update_monthly_readiness.py "$MODE" | tee -a "$GITHUB_STEP_SUMMARY"

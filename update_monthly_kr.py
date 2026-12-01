@@ -14,11 +14,11 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 FDR_CACHE_BASE = "https://raw.githubusercontent.com/FinanceData/fdr_krx_data_cache/refs/heads/master/data/listing/krx"
 _MARKET_ID = {'KOSPI': 'STK', 'KOSDAQ': 'KSQ', 'KONEX': 'KNX'}
 
-def fetch_krx_listing(market, ref_date_str):
+def fetch_krx_listing(market, ref_date_str, *, require_exact_date=False):
     base = pd.to_datetime(str(ref_date_str).replace('-', ''), format='%Y%m%d')
     df = None
     used_day = None
-    for back in range(0, 11):  # 캐시 파일이 빈 날짜면 최대 10일 거슬러 올라감
+    for back in range(1 if require_exact_date else 11):
         day = (base - pd.Timedelta(days=back)).strftime('%Y-%m-%d')
         url = f"{FDR_CACHE_BASE}/{day}.csv"
         try:
@@ -104,6 +104,9 @@ def generate_monthly_archive_kr():
     df_idx = load_kr_index('KOSPI', last_day_prev - pd.Timedelta(days=10), last_day_prev)
     base_date = df_idx.index[-1]
     base_date_str = base_date.strftime('%Y-%m-%d')
+    session = os.environ.get("MONTH_END_SESSION")
+    if session and base_date_str != session:
+        raise ValueError(f"코스피 월말 종가 대기: {base_date_str} / {session}")
     
     print(f"✅ 🇰🇷 신규 투자월: {invest_month_str.replace('_', '-')} (한국 기준 선정일: {base_date_str})")
 
@@ -111,8 +114,8 @@ def generate_monthly_archive_kr():
     start_date = dates['12개월'] - pd.Timedelta(days=15)
 
     print("🔄 한국 거래소 종목 마스터 데이터 구축 중... (FDR 캐시 직접 조회)")
-    df_kospi = fetch_krx_listing('KOSPI', base_date_str)
-    df_kosdaq = fetch_krx_listing('KOSDAQ', base_date_str)
+    df_kospi = fetch_krx_listing('KOSPI', base_date_str, require_exact_date=bool(session))
+    df_kosdaq = fetch_krx_listing('KOSDAQ', base_date_str, require_exact_date=bool(session))
     df_kospi['Code'], df_kosdaq['Code'] = df_kospi['Code'].astype(str).str.zfill(6), df_kosdaq['Code'].astype(str).str.zfill(6)
     df_kospi['시장'], df_kosdaq['시장'] = 'KOSPI', 'KOSDAQ'
     

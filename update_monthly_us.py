@@ -191,7 +191,7 @@ def generate_sp500(base_date, dates, start_date, base_date_str, invest_year, inv
         pd.DataFrame(results).to_csv(output_file, index=False, encoding='utf-8-sig')
         print(f"✅ [S&P 500] 월간 데이터 저장 완료: {output_file}")
 
-def get_us_last_trading_day(today):
+def get_us_last_trading_day(today, *, allow_calendar_fallback=True):
     """🇺🇸 지난달 '실제 마지막 거래일'을 찾는다.
     💡 데일리(update_daily_us.py)와 '동일한 소스'인 SPY(ETF) + 거래량 필터를 사용한다.
     지수 US500은 FDR 소스 갱신이 하루 늦게 반영될 때가 있어(선정일이 6/30이 아닌 6/29로 밀리는 원인),
@@ -204,7 +204,7 @@ def get_us_last_trading_day(today):
         # 종료일을 지정하지 않고 최신 거래일까지 받아온 뒤, 아래에서 '지난달 범위'로 자른다
         df = fdr.DataReader('SPY', last_day_prev - pd.Timedelta(days=15))
         if df.empty:
-            return fallback
+            raise ValueError("SPY 월말 종가가 아직 없습니다.")
         if df.index.tz is not None:
             df.index = df.index.tz_localize(None)
         # 거래량이 실제로 찍힌 날만 남긴다(빈/부분 행 방지) — 데일리와 동일한 방어 로직
@@ -213,9 +213,11 @@ def get_us_last_trading_day(today):
         # 💡 실행이 늦어 이번 달 거래일이 섞여 들어와도 '지난달 말일 이하'로만 제한 (월 경계 안전장치)
         df = df[df.index <= pd.to_datetime(last_day_prev)]
         if df.empty:
-            return fallback
+            raise ValueError("SPY 월말 거래 자료가 아직 없습니다.")
         return df.index[-1]
-    except:
+    except Exception:
+        if not allow_calendar_fallback:
+            raise
         return fallback
 
 def main():
@@ -227,8 +229,11 @@ def main():
     invest_month_dash = today.strftime('%Y-%m')   # 투자월 컬럼용 (예: 2026-06)
 
     # 종목선정일(base_date)은 '지난달 마지막 실제 거래일'
-    base_date = get_us_last_trading_day(today)
+    session = os.environ.get("MONTH_END_SESSION")
+    base_date = get_us_last_trading_day(today, allow_calendar_fallback=not session)
     base_date_str = base_date.strftime('%Y-%m-%d')
+    if session and base_date_str != session:
+        raise ValueError(f"미국 월말 종가 대기: {base_date_str} / {session}")
 
     dates = {1: get_end_of_month(base_date, 1), 3: get_end_of_month(base_date, 3), 6: get_end_of_month(base_date, 6), 12: get_end_of_month(base_date, 12)}
     start_date = get_end_of_month(base_date, 13)
