@@ -79,6 +79,12 @@ def has_close(path, day):
     return False
 
 
+def monitored_targets(pages_dir=Path("pages")):
+    """Streamlit 메뉴에 공개된 전략의 자료만 월초 마감 검사에 넣는다."""
+    usa500_visible = any(pages_dir.glob("4_*USA500*.py"))
+    return tuple(target for target in WORKFLOWS if target != "us-archive" or usa500_visible)
+
+
 def missing_inputs(target, today):
     market = target[:2].upper()
     session = market_month_end(market, today)
@@ -142,7 +148,7 @@ def main():
     if args.mode in {"retry", "deadline"} and args.target is not None:
         parser.error("재실행 모드는 모든 수집 대상을 검사합니다.")
 
-    targets = (args.target,) if args.target else WORKFLOWS
+    targets = (args.target,) if args.target else monitored_targets()
     missing = []
     for target in targets:
         paths = missing_inputs(target, today)

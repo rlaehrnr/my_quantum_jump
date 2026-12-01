@@ -10,6 +10,7 @@ from update_monthly_readiness import (
     completed_market_session,
     has_close,
     market_month_end,
+    monitored_targets,
 )
 
 
@@ -48,3 +49,11 @@ def test_gold_requires_a_valid_close_on_the_exact_day(tmp_path):
     assert not has_close(path, date(2026, 11, 30))
     path.write_text("날짜,종가\n2026-11-30,110\n2026-12-01,120\n", encoding="utf-8")
     assert has_close(path, date(2026, 11, 30))
+
+
+def test_disabled_usa500_page_does_not_fail_the_visible_signals_check(tmp_path):
+    page = tmp_path / "4_🇺🇸_USA500_모멘텀"
+    page.touch()
+    assert "us-archive" not in monitored_targets(tmp_path)
+    page.rename(page.with_suffix(".py"))
+    assert "us-archive" in monitored_targets(tmp_path)
