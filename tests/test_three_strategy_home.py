@@ -98,6 +98,68 @@ class ThreeStrategyHomeTests(unittest.TestCase):
         self.assertEqual(converted.index.tolist(), [dates[2]])
         self.assertAlmostEqual(converted.iloc[0], .44)
 
+    def test_closed_month_rolls_forward_without_an_ledger_row(self):
+        history = pd.DataFrame(0., index=["2026-10"], columns=LEGS)
+        date = pd.Timestamp("2026-11-30")
+        archive = pd.DataFrame({"투자월": ["2026-11", "2026-12"],
+                                "종목선정일": ["2026-10-30", date.strftime("%Y-%m-%d")]})
+        kospi = pd.DataFrame({live.KOSPI_ENSEMBLE_COLUMN: [2., 999.]},
+                             index=["2026-11", "2026-12"])
+        backtest = pd.DataFrame({"hold_month": ["2026-11"], "ret_strategy": [.04]})
+        sources = dict.fromkeys(SNOW, (pd.DataFrame(), pd.DataFrame()))
+        model = pd.Series({"2026-11": .003})
+        with (
+            patch.object(live, "kospi_records", return_value=archive),
+            patch.object(live, "kospi_results", return_value=kospi),
+            patch.object(live, "snowball_inputs", return_value=sources),
+            patch.object(live, "fx_monthly", return_value=pd.Series([.01], index=pd.PeriodIndex(["2026-11"], freq="M"))),
+            patch.object(live, "smallcap_monthly", return_value=(model, live.SMALLCAP_CASH_NAME)) as small,
+            patch.multiple(live.sb, run_backtest=Mock(return_value=backtest),
+                           run_backtest_pension=Mock(return_value=backtest),
+                           run_backtest_mamtax=Mock(return_value=backtest),
+                           run_backtest_ssopen=Mock(return_value=backtest)),
+        ):
+            result, basis = live.extend_history(history, "2026-11")
+            self.assertEqual(result.index.tolist(), ["2026-10", "2026-11"])
+            self.assertAlmostEqual(result.loc["2026-11", "meritz"], 1.04 * 1.01 - 1)
+            self.assertEqual(result.loc["2026-11", "small"], .003)
+            self.assertEqual(basis, {"2026-11": live.SMALLCAP_CASH_NAME})
+            self.assertEqual(small.call_args.args[1].loc["2026-12"], date)
+            history.loc["2026-11", "small"] = -.05
+            manual, basis = live.extend_history(history, "2026-11")
+            self.assertEqual(manual.loc["2026-11", "small"], -.05)
+            self.assertEqual(basis, {})
+            small.assert_called_once()
+
+    def test_smallcap_monthly_requires_both_exact_close_dates(self):
+        dates = pd.to_datetime(["2026-10-30", "2026-11-30"])
+        sessions = pd.Series(dates, index=["2026-11", "2026-12"])
+        positions = pd.DataFrame({"종목코드": ["000001", "000001", "00104K"]})
+        prices = pd.DataFrame({"000001": [100., 120.], "00104K": [100., 90.]}, index=dates)
+        with (
+            patch.object(live, "smallcap_positions", return_value=(positions, [])),
+            patch.object(live, "load_holding_closes", return_value=prices) as quotes,
+        ):
+            returns, label = live.smallcap_monthly(["2026-11"], sessions)
+            self.assertAlmostEqual(returns.loc["2026-11"], .05)
+            self.assertIn("동일 비중", label)
+            self.assertEqual(quotes.call_args.args[1], ("000001", "00104K"))
+            quotes.return_value = prices.rename(index={dates[1]: pd.Timestamp("2026-11-27")})
+            returns, _ = live.smallcap_monthly(["2026-11"], sessions)
+            self.assertTrue(returns.empty)
+
+    def test_monthly_fx_fetch_includes_the_last_session_and_excludes_the_next_month(self):
+        start, end = pd.Timestamp("2026-10-01"), pd.Timestamp("2026-11-30")
+        dates = pd.to_datetime(["2026-10-30", "2026-11-27", "2026-11-30", "2026-12-01"])
+        quotes = pd.DataFrame({"Close": [1300., 1340., 1313., 1700.]}, index=dates)
+        live.fx_monthly.clear()
+        self.addCleanup(live.fx_monthly.clear)
+        with patch.object(live.fdr, "DataReader", return_value=quotes) as fetch:
+            change = live.fx_monthly(start, end)
+        fetch.assert_called_once_with("USD/KRW", start, pd.Timestamp("2026-12-01"))
+        self.assertAlmostEqual(change.loc["2026-11"], .01)
+        self.assertNotIn(pd.Period("2026-12"), change.index)
+
     def test_default_page_and_strategy_tabs_render_without_sheet_access(self):
         with (
             patch.object(live, "kospi_records", return_value=pd.DataFrame()),

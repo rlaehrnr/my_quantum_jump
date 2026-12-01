@@ -31,6 +31,7 @@ import pandas as pd
 import numpy as np
 
 MONTHLY_DIR = 'data/snowball_kr/monthly'
+SMALLCAP_CASH_TICKER = '488770'
 
 # ==========================================
 # 코 삼성 국내 ETF 유니버스 (종목코드 → 이름은 주석/로그용)
@@ -112,11 +113,13 @@ TICKER_NAMES = {
     '241180': 'TIGER 일본니케이225', '278530': 'KODEX 200TR',
     '229200': 'KODEX 코스닥150', '0189B0': 'TIGER 은액티브',
     '218420': 'KODEX 미국S&P500에너지(합성)', '160580': 'TIGER 구리실물',
+    SMALLCAP_CASH_TICKER: 'KODEX 머니마켓액티브',
 }
 
 # 중복 제거하며 순서 유지한 전체 수집 대상
 ALL_TICKERS = list(dict.fromkeys(
-    OFFENSE_TICKERS + DEFENSE_TICKERS + STRATEGY2_TICKERS + STRATEGY3_TICKERS + MAMTAX_TICKERS))
+    OFFENSE_TICKERS + DEFENSE_TICKERS + STRATEGY2_TICKERS + STRATEGY3_TICKERS + MAMTAX_TICKERS
+    + [SMALLCAP_CASH_TICKER]))
 
 START_DATE = '2008-01-01'   # 각 종목은 상장일부터 반환됨 (여유있게 이른 날짜)
 SHORT_HISTORY_LISTINGS = {'0189B0': pd.Period('2026-04', freq='M')}

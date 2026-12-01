@@ -134,15 +134,18 @@ def _combined_month(allocation):
 
 @st.cache_data(show_spinner=False)
 def _backtest_result(history, last_closed, allocation):
-    window = backtest_window(history, LEGS, last_closed, common=False, verified_end=VERIFIED_HISTORY_END)
-    return portfolio_stats(combine(window, allocation.weights())) if not window.empty else None
+    weights = allocation.weights()
+    active = [key for key in LEGS if weights[key] > 0]
+    window = backtest_window(history, active, last_closed, common=False, verified_end=VERIFIED_HISTORY_END)
+    return portfolio_stats(combine(window, weights)) if not window.empty else None
 
 
+@st.fragment(run_every="60s")
 def _backtest(allocation):
     st.subheader("📈 백테스트 성과")
     last = str(pd.Period(current_month(), freq="M") - 1)
     try:
-        history = live.extend_history(load_history(), last)
+        history, smallcap_basis = live.extend_history(load_history(), last)
     except ValueError as exc:
         st.warning(str(exc))
         return
@@ -156,6 +159,12 @@ def _backtest(allocation):
 
     returns, equity = result["ret"], result["equity"]
     st.caption(f"보유월 {returns.index[0]}~{returns.index[-1]} · {result['n']}개월")
+    if returns.index[-1] < last:
+        pending = str(pd.Period(returns.index[-1], freq="M") + 1)
+        row = history.reindex([pending]).iloc[0]
+        missing = [LEG_LABELS[key] for key, weight in allocation.weights().items()
+                   if weight > 0 and pd.isna(row[key])]
+        st.info(f"{pending} 월말 자료 대기 · {', '.join(missing)}")
     metrics = (
         ("CAGR", f"{result['cagr']:.1%}" if result["n"] >= 12 else "—"),
         ("MDD", f"{result['mdd']:.1%}"),
@@ -166,7 +175,13 @@ def _backtest(allocation):
     )
     for column, (label, value) in zip(st.columns(6), metrics):
         column.metric(label, value)
-    st.caption("확정 월수익률 · 매월 현재 비율 적용 · 초기 이력 미가용 비중은 현금으로 가정 · 소형주는 월수익률 원장 기준")
+    st.caption("월말 수익률 · 매월 현재 비율 적용 · 초기 이력 미가용 비중은 현금으로 가정")
+    modeled = {month: basis for month, basis in smallcap_basis.items()
+               if month in returns.index and allocation.outer[2] > 0}
+    if modeled:
+        st.caption("원장 빈 달의 소형주 수익률은 월말 종가로 추정합니다. "
+                   "현재 등록 종목에 동일 비중을 적용하며, 미등록 시 머니마켓 ETF를 사용합니다. "
+                   "등록 내역이 바뀌면 추정 수익률도 달라질 수 있습니다.")
 
     st.markdown("#### 🗓️ 월별 수익률 히트맵 & MDD TOP 10")
     heatmap, drawdown = st.columns([7.2, 2.8])
@@ -181,9 +196,11 @@ def _backtest(allocation):
 
     st.markdown("#### 📋 월별 상세")
     details = pd.DataFrame({"월 수익률": returns, "월말 낙폭": result["dd"], "누적 수익률": equity - 1})
+    if modeled:
+        details["소형주 수익률 기준"] = [modeled.get(month, "월수익률 원장") for month in details.index]
     details.index.name = "보유월"
     st.dataframe(details.iloc[::-1], width="stretch", height=310,
-                 column_config={column: PCT for column in details})
+                 column_config={column: PCT for column in ("월 수익률", "월말 낙폭", "누적 수익률")})
 
     with st.expander("📉 자산 곡선 (로그) 보기"):
         fig = go.Figure(go.Scatter(x=equity.index, y=equity, mode="lines", name=HOME_TITLE,

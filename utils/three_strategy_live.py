@@ -1,18 +1,20 @@
 """기존 전략 엔진으로 종합 화면의 현재월과 이후 확정월을 계산."""
 from dataclasses import dataclass
+from pathlib import Path
 
 import FinanceDataReader as fdr
 import pandas as pd
 import streamlit as st
 
+from update_snowball_kr import MONTHLY_DIR, SMALLCAP_CASH_TICKER, TICKER_NAMES, csv_filename
 from utils import calculator as ca, snowball as sb
 from utils.data_loader import get_folder_hash, load_archive_data
 from utils.kr_inverse import KOSPI_INVERSE_CODE, KOSPI_INVERSE_NAME
-from utils.momentum_daily import holding_performance, kospi_holding_weights
+from utils.momentum_daily import holding_performance, kospi_holding_weights, load_holding_closes
 from utils.snowball_daily import (
     SNAPSHOTS, combine_month_performance, holding_weights, month_performance, read_snapshot, signal_for_month,
 )
-from utils.three_strategy import LEG_LABELS, SNOW, VERIFIED_HISTORY_END
+from utils.three_strategy import LEGS, LEG_LABELS, SNOW, VERIFIED_HISTORY_END
 from utils.three_strategy_store import smallcap_positions
 
 
@@ -22,8 +24,7 @@ KOSPI_CUT = 30
 KOSPI_TIMING_MONTHS = 6
 KOSPI_COST_PCT = .25
 KOSPI_ENSEMBLE_COLUMN = "앙상블 (50:50 전략)"
-SMALLCAP_CASH_TICKER = "488770"
-SMALLCAP_CASH_NAME = "KODEX 머니마켓액티브"
+SMALLCAP_CASH_NAME = TICKER_NAMES[SMALLCAP_CASH_TICKER]
 KOSPI_DEFENSE = {"금": ("GOLD_KRW", "국내 금"), "현금": ("CASH", "현금"),
                  "인버스": (KOSPI_INVERSE_CODE, KOSPI_INVERSE_NAME)}
 SNOW_HOLDING_NAMES = {
@@ -90,9 +91,12 @@ def snowball_inputs():
 @st.cache_data(ttl=900, show_spinner=False)
 def fx_monthly(start, end):
     try:
-        fx = fdr.DataReader("USD/KRW", start, end)["Close"].dropna().sort_index()
-        values = fx.groupby(pd.DatetimeIndex(fx.index).to_period("M")).last().pct_change()
-        return values
+        # 공급처의 종료일은 제외될 수 있다. 다음 날까지 요청하고 확정 범위만 사용한다.
+        fx = fdr.DataReader("USD/KRW", start, end + pd.Timedelta(days=1))["Close"]
+        fx = fx.sort_index().loc[start:end].where(lambda close: close.gt(0)).dropna()
+        closes = fx.groupby(pd.DatetimeIndex(fx.index).to_period("M")).last()
+        months = pd.period_range(start, end, freq="M")
+        return closes.reindex(months).pct_change(fill_method=None)
     except (OSError, KeyError, ValueError, IndexError):
         return pd.Series(dtype=float)
 
@@ -193,29 +197,106 @@ def smallcap_current(month, *, cash_if_empty=False):
     return CurrentHoldings(holdings, performance[["포트 일간", "포트 누적"]] if not performance.empty else performance)
 
 
-@st.cache_data(ttl=1800, show_spinner=False)
+def _archive_sessions(records):
+    """보유월별 진입 기준일. 다음 달 진입 기준일은 이번 달 마지막 영업일이다."""
+    if records.empty:
+        return pd.Series(dtype="datetime64[ns]")
+    dates = records[["투자월", "종목선정일"]].drop_duplicates()
+    dates = dates.loc[~dates["투자월"].duplicated(keep=False)].set_index("투자월")["종목선정일"]
+    dates = pd.to_datetime(dates, errors="coerce").dropna()
+    expected = pd.PeriodIndex(dates.index, freq="M") - 1
+    return dates.loc[dates.dt.to_period("M").eq(expected)]
+
+
+def _cash_etf_monthly(months):
+    """월초 로봇이 마지막 거래일을 확인하고 저장한 현금 대용 ETF 월봉."""
+    path = Path(MONTHLY_DIR) / csv_filename(SMALLCAP_CASH_TICKER)
+    try:
+        frame = pd.read_csv(path, parse_dates=["날짜"])
+        closes = frame.set_index(pd.PeriodIndex(frame["날짜"], freq="M"))["종가"]
+        closes = closes.where(closes.gt(0))
+        return closes.reindex(months).div(closes.reindex(months - 1).to_numpy()).sub(1)
+    except (OSError, ValueError, KeyError):
+        return pd.Series(dtype=float)
+
+
+def smallcap_monthly(dates, sessions):
+    """원장 빈 달의 소형주 가격수익률을 현재 등록 자료로 추정한다."""
+    try:
+        positions, unread = smallcap_positions()
+    except (OSError, KeyError, ValueError):
+        return pd.Series(dtype=float), ""
+    if unread:
+        return pd.Series(dtype=float), ""
+    tickers = tuple(sorted(positions["종목코드"].unique()))
+    basis = "현재 등록 종목 동일 비중"
+    result = pd.Series(dtype=float)
+    if not tickers:
+        tickers = (SMALLCAP_CASH_TICKER,)
+        basis = SMALLCAP_CASH_NAME
+        result = _cash_etf_monthly(pd.PeriodIndex(dates, freq="M")).dropna()
+        result.index = result.index.astype(str)
+
+    pending = [month for month in dates if month not in result.index]
+    boundaries = {
+        month: (sessions.get(month), sessions.get(str(pd.Period(month, freq="M") + 1)))
+        for month in pending
+    }
+    boundaries = {month: (start, end) for month, (start, end) in boundaries.items()
+                  if pd.notna(start) and pd.notna(end)}
+    if boundaries:
+        starts, ends = zip(*boundaries.values())
+        quotes = load_holding_closes("KR", tickers, min(starts), max(ends)).reindex(columns=tickers)
+        for month, (start, end) in boundaries.items():
+            close = quotes.reindex([start, end])
+            if close.gt(0).to_numpy().all():
+                result.loc[month] = (close.iloc[1] / close.iloc[0] - 1).mean()
+    return result, basis
+
+
 def extend_history(history, last_closed):
-    """최근 운영 월의 이력만 채운다. 소형주 실현 월수익은 시트가 원본이다."""
-    later = history.loc[(history.index > VERIFIED_HISTORY_END) & (history.index <= last_closed)]
-    if later.empty or not later["small"].notna().any():
-        return history
-    history = history.copy()
-    dates = later.index[later["small"].notna()]
-    engine = kospi_results()
-    if KOSPI_ENSEMBLE_COLUMN in engine:
-        history.loc[dates, "kospi"] = history.loc[dates, "kospi"].fillna(
-            (engine[KOSPI_ENSEMBLE_COLUMN]/100).reindex(dates))
+    """달력으로 확정 후보월을 만든 뒤 원장 빈값을 운영 가격으로 채운다."""
+    calendar = pd.period_range(pd.Period(VERIFIED_HISTORY_END, freq="M") + 1, last_closed, freq="M")
+    dates = calendar.astype(str)
+    if not len(dates):
+        return history, {}
+    history = history.reindex(history.index.union(dates)).sort_index()
+    pending = history.loc[dates, list(LEGS)].isna().any(axis=1)
+    if not pending.any():
+        return history, {}
+    sessions = _archive_sessions(kospi_records())
+    dates = dates[pending.to_numpy() & (calendar + 1).astype(str).isin(sessions.index)]
+    if not len(dates):
+        return history, {}
+
+    def fill(key, values):
+        history.loc[dates, key] = history.loc[dates, key].fillna(values.reindex(dates))
+
+    if history.loc[dates, "kospi"].isna().any():
+        engine = kospi_results()
+        if KOSPI_ENSEMBLE_COLUMN in engine:
+            fill("kospi", engine[KOSPI_ENSEMBLE_COLUMN] / 100)
+
     funcs = (sb.run_backtest, sb.run_backtest_pension, sb.run_backtest_mamtax, sb.run_backtest_ssopen)
-    fx = fx_monthly((pd.Period(dates[0], freq="M")-1).start_time,
-                    (pd.Period(dates[-1], freq="M")+1).start_time)
+    snow_missing = history.loc[dates, list(SNOW)].isna().any()
+    sources = snowball_inputs() if snow_missing.any() else {}
     for key, backtest in zip(SNOW, funcs):
-        prices, signals = snowball_inputs()[key]
-        bt = backtest(prices, signals)
+        if not snow_missing[key] or key not in sources:
+            continue
+        bt = backtest(*sources[key])
         if bt.empty:
             continue
         values = bt.set_index("hold_month")["ret_strategy"].reindex(dates)
         if key == "meritz":
-            inflation = fx.reindex(pd.PeriodIndex(dates, freq="M")).set_axis(dates)
-            values = (1+values)*(1+inflation)-1
-        history.loc[dates, key] = history.loc[dates, key].fillna(values)
-    return history
+            fx = fx_monthly((pd.Period(dates[0], freq="M") - 1).start_time,
+                            pd.Period(dates[-1], freq="M").end_time.normalize())
+            fx_return = fx.reindex(pd.PeriodIndex(dates, freq="M")).set_axis(dates)
+            values = (1 + values) * (1 + fx_return) - 1
+        fill(key, values)
+
+    missing_small = history.loc[dates, "small"].isna()
+    if not missing_small.any():
+        return history, {}
+    model, basis = smallcap_monthly(dates[missing_small.to_numpy()], sessions)
+    fill("small", model)
+    return history, dict.fromkeys(model.index, basis)
