@@ -5,7 +5,8 @@ import os
 import io
 
 from utils.return_attribution import (
-    ATTRIBUTION_NOTE, BEST, CUMULATIVE, MONTH, WORST, write_attribution_sheets,
+    ATTRIBUTION_NOTE, BEST, CUMULATIVE, HELD, MONTH, WIN_MONTHS, WIN_RATE, WORST,
+    k200_stock_attribution, write_attribution_sheets,
 )
 
 
@@ -17,7 +18,7 @@ def render_return_attribution(attribution, scope, key):
     display[CUMULATIVE] *= 100
     st.dataframe(
         display.style.format({
-            '보유 개월': '{:.0f}', CUMULATIVE: '{:+,.2f} %p',
+            HELD: '{:.0f}', WIN_MONTHS: '{:.0f}', WIN_RATE: '{:.1%}', CUMULATIVE: '{:+,.2f} %p',
             BEST: '{:+.2%}', WORST: '{:+.2%}',
         }, na_rep='—'),
         hide_index=True, width='stretch', key=key,
@@ -135,7 +136,10 @@ def generate_excel_report_cached(settings_tuple, df_stats, df_monthly, df_cum_re
             if df_ens is not None:
                 df_ens.to_excel(writer, sheet_name='앙상블_공격vs방어_요약', index=False)
         if attribution is not None:
-            write_attribution_sheets(writer, attribution, '코스피200 50:50 앙상블')
+            stock_summary = (k200_stock_attribution(df_counterfactual, df_trade)
+                             if df_counterfactual is not None and not df_counterfactual.empty else None)
+            write_attribution_sheets(writer, attribution, '코스피200 50:50 앙상블',
+                                     stock_summary=stock_summary)
     return output.getvalue()
 
 def inject_custom_css():

@@ -896,10 +896,12 @@ def run_backtest_k200(df, start_year, end_year, ma_months, apply_timing,
         elif record_invested:
             for i, (_, r) in enumerate(target_p.iterrows()):
                 trade_logs.append({'투자월': m, '전략': '퍼펙트', '순위': f"{i+rank_p[0]}위", 
-                                  '종목명': r.get('종목명', r['종목코드']), '수익률(%)': r[ret_col]})
+                                  '종목코드': r['종목코드'], '종목명': r.get('종목명', r['종목코드']),
+                                  '수익률(%)': r[ret_col]})
             for i, (_, r) in enumerate(target_s.iterrows()):
                 trade_logs.append({'투자월': m, '전략': '달리는말', '순위': f"{i+rank_s[0]}위", 
-                                  '종목명': r.get('종목명', r['종목코드']), '수익률(%)': r[ret_col]})
+                                  '종목코드': r['종목코드'], '종목명': r.get('종목명', r['종목코드']),
+                                  '수익률(%)': r[ret_col]})
         else:
             trade_logs.append({'투자월': m, '전략': '마켓타이밍', '순위': '-', 
                               '종목명': '현금보유(CASH)', '수익률(%)': 0.0})
