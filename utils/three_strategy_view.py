@@ -15,7 +15,9 @@ from utils.three_strategy_preferences import (
     HOME_ICON, HOME_TITLE, STRATEGY_PAGES, STRATEGY_TAB_PARAM, current_allocation, save_preferences, share_url,
 )
 from utils.three_strategy_store import load_history
-from utils.ui_components import get_mdd_history, get_monthly_heatmap, inject_custom_css, render_daily_performance
+from utils.ui_components import (
+    format_trading_date, get_mdd_history, get_monthly_heatmap, inject_custom_css, render_daily_performance,
+)
 
 
 OUTER_LABELS = ("코스피200", "스노우볼", "소형주 퀀트")
@@ -71,7 +73,7 @@ def _daily_panel(performance, key, labels, note, *, common_dates=False):
         return
     st.metric("이번 달 누적", f"{performance['포트 누적'].iloc[-1]:+.2%}")
     first_row = " · 첫 행은 전월 말 대비" if common_dates else ""
-    st.caption(f"{performance.index[-1]:%Y-%m-%d} 종가까지{first_row}")
+    st.caption(f"{format_trading_date(performance.index[-1])} 종가까지{first_row}")
     if common_dates:
         labels = labels | {"포트 일간": "직전 공통일 대비"}
     render_daily_performance(performance, key, labels, date_label="공통 종가일" if common_dates else "거래일")

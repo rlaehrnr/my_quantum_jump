@@ -44,8 +44,10 @@ from utils.snowball_daily import (
     SNAPSHOTS, combine_month_performance, holding_weights, month_performance,
     preview_monthly, read_snapshot, signal_for_month,
 )
-from utils.ui_components import inject_custom_css, get_monthly_heatmap, get_mdd_history, render_daily_performance
-from utils.ui_components import render_return_attribution
+from utils.ui_components import (
+    format_trading_date, get_mdd_history, get_monthly_heatmap, inject_custom_css,
+    render_daily_performance, render_return_attribution,
+)
 from utils.portfolio_report import build_combined_monthly, build_combined_excel
 from utils.return_attribution import (
     combined_snowball_attribution, snowball_attribution, write_attribution_sheets,
@@ -293,7 +295,7 @@ def render_month_monitor(signals, monthly, compute, tickers, market, *,
             latest = performance.iloc[-1]
             st.metric("이번 달 누적", f'{latest["포트 누적"]:+.2%}')
             st.caption(
-                f"{performance.index[-1]:%Y-%m-%d} 종가까지 · "
+                f"{format_trading_date(performance.index[-1])} 종가까지 · "
                 + " · ".join(f'{name(t)} {w:.0%} ({latest[f"{t} 누적"]:+.2%})' for t, w in weights.items())
             )
             price_basis = "달러 수정종가" if market == "US" else "원화 종가"
@@ -1965,7 +1967,7 @@ def render_combined_month(by_strategy, nmap, strategy_data):
         total = sum(by_strategy.values())
         mix = " · ".join(f"{nmap[key]} {amount / total:.1%}"
                          for key, amount in by_strategy.items() if amount > 0)
-        st.caption(f"{performance.index[-1]:%Y-%m-%d} 종가까지 · {mix}")
+        st.caption(f"{format_trading_date(performance.index[-1])} 종가까지 · {mix}")
         st.caption("입력 금액의 월초 비중으로 합산 · 공통 거래일 기준 · 환율·거래비용 미포함")
         labels = {"포트 누적": "포트 누적",
                   **{f"{key} 누적": f"{nmap[key]} 누적" for key in returns}}

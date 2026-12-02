@@ -10,7 +10,7 @@ from utils.calculator import get_gold_krw_daily, get_kospi_inverse_daily
 from utils.kr_index import load_kr_index
 from utils.kr_inverse import KOSPI_INVERSE_CODE
 from utils.snowball_daily import month_performance
-from utils.ui_components import render_daily_performance
+from utils.ui_components import format_trading_date, render_daily_performance
 
 
 def _read_close(reader, *args):
@@ -126,7 +126,7 @@ def render_holding_performance(market, holdings, month, key, *, weights=None):
     latest = performance.iloc[-1]
     st.metric(f"{month.month}월 누적", f'{latest["포트 누적"]:+.2%}')
     st.caption(
-        f"{performance.index[-1]:%Y-%m-%d} 종가까지 · "
+        f"{format_trading_date(performance.index[-1])} 종가까지 · "
         + " · ".join(f'{name} ({latest[f"{ticker} 누적"]:+.2%})' for ticker, name in holdings.items())
     )
     labels = {f"{ticker} {period}": f"{name} {period}"

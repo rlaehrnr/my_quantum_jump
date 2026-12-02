@@ -25,21 +25,30 @@ def render_return_attribution(attribution, scope, key):
     )
 
 
+def format_trading_date(date):
+    return f"{date.month}월 {date.day}일"
+
+
 def render_daily_performance(performance, key, labels, *, date_label="거래일"):
+    performance = performance.sort_index()
+    dates = performance.index
+    ticks = dates[::max(1, len(dates) // 6)].union(dates[-1:])
     cumulative = performance["포트 누적"]
     fig = go.Figure()
     fig.add_scatter(
-        x=performance.index, y=cumulative, name="포트 누적", mode="lines+markers+text",
+        x=dates, y=cumulative, name="포트 누적", mode="lines+markers+text",
+        customdata=dates.map(format_trading_date),
         text=[f"{value:+.2%}" for value in cumulative],
         textposition=["top center" if i % 2 == 0 else "bottom center"
                       for i in range(len(cumulative))],
-        cliponaxis=False, hovertemplate="%{x|%m-%d} %{y:+.2%}<extra></extra>",
+        cliponaxis=False, hovertemplate="%{customdata} %{y:+.2%}<extra></extra>",
     )
     fig.update_layout(height=245, margin=dict(l=26, r=26, t=24, b=18),
                       yaxis_tickformat=".1%", showlegend=False)
+    fig.update_xaxes(tickvals=ticks, ticktext=ticks.map(format_trading_date), automargin=True)
     st.plotly_chart(fig, width="stretch", key=f"month_monitor_{key}")
-    table = performance.rename(columns=labels).sort_index()
-    table.index = table.index.strftime("%m-%d")
+    table = performance.rename(columns=labels)
+    table.index = dates.map(format_trading_date)
     table.index.name = date_label
     st.dataframe(table, width="stretch", height=210, column_config={
         label: st.column_config.NumberColumn(format="percent") for label in table.columns
