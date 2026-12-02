@@ -16,7 +16,7 @@ import re
 from html import escape
 
 from utils.snowball import (
-    load_monthly_prices, load_dividend_yield, load_slickcharts_dividend,
+    load_monthly_prices, load_dividend_yield, load_slickcharts_dividend, compute_div_percentile,
     # 또 메리츠
     compute_signals, run_backtest, compute_performance, filter_backtest_years, rule_active_note,
     SIGNAL_ASSETS, OFFENSE_ASSETS, DEFENSE_ASSETS, BENCHMARKS, VIXY_SPIKE,
@@ -754,6 +754,36 @@ def render_backtest_section(bt, perf, cost_rate, key_prefix, strat_color, strat_
 # ==========================================
 # 탭 1: 또 메리츠 (기존 스노우볼)
 # ==========================================
+def render_meritz_dividend_metrics(value_label, value, percentile, threshold, rank, count, *, provisional=False):
+    if pd.isna(percentile):
+        st.metric(value_label, f"{value:.2f}%")
+        st.caption("5년 배당수익률 순위를 계산할 월별 관측값이 부족합니다.")
+        return
+
+    rank_label = "5Y 밸류 순위 (1등=최고가→공격)"
+    if provisional:
+        rank_label = f"잠정 {rank_label}"
+    rank_value = f"{int(rank)}등 / {int(count)}개월" if pd.notna(rank) and pd.notna(count) else f"{percentile:.1f}%"
+    is_rank1 = rank == 1
+    cond2_trig = percentile <= 10 and not is_rank1
+    if is_rank1:
+        delta = f"{percentile:.1f}% · 1등(최고가) → 공격 전환"
+    elif cond2_trig:
+        delta = f"{percentile:.1f}% → 10% 이하 방어"
+    else:
+        delta = f"{percentile:.1f}% → 안전 구간"
+
+    comparison = None
+    if pd.notna(threshold):
+        comparison = f"{value:.2f}% {'≤' if percentile <= 10 else '>'} 기준점 {threshold:.2f}%"
+        if is_rank1:
+            comparison += " · 1등→공격"
+    rank_col, value_col = st.columns(2)
+    delta_color = "inverse" if cond2_trig else "off"
+    rank_col.metric(rank_label, rank_value, delta=delta, delta_color=delta_color)
+    value_col.metric(value_label, f"{value:.2f}%", delta=comparison, delta_color=delta_color)
+
+
 def render_meritz():
     missing_core = [t for t in SIGNAL_ASSETS + OFFENSE_ASSETS + DEFENSE_ASSETS if t not in prices.columns]
     if missing_core:
@@ -840,46 +870,26 @@ def render_meritz():
         st.markdown(f"<div style='margin-bottom:6px;'>{badge} <b>조건2: 밸류에이션</b> "
                     f"<span style='font-size:12px; color:#9CA3AF;'>(배당 5Y 백분위 ≤ 10% → 방어 · 단 1등=최고가는 공격)</span></div>",
                     unsafe_allow_html=True)
-        div_thr = last.get('div_threshold', np.nan)
-        div_rank = last.get('div_rank', np.nan)
-        div_total = last.get('div_total', np.nan)
-        if pd.notna(div_pct):
-            m1, m2 = st.columns(2)
-            with m1:
-                rank_str = (f"{int(div_rank)}등 / {int(div_total)}개월"
-                            if pd.notna(div_rank) and pd.notna(div_total) else f"{div_pct:.1f}%")
-                is_rank1 = pd.notna(div_rank) and int(div_rank) == 1
-                cond2_trig = bool(div_pct <= 10) and not is_rank1   # 실제 방어 발동(1등 제외)
-                if is_rank1:
-                    delta = f"{div_pct:.1f}% · 1등(최고가) → 공격 전환"
-                elif cond2_trig:
-                    delta = f"{div_pct:.1f}% → 10% 이하 방어"
-                else:
-                    delta = f"{div_pct:.1f}% → 안전 구간"
-                st.metric("5Y 밸류 순위 (1등=최고가→공격)", rank_str, delta=delta,
-                          delta_color="inverse" if cond2_trig else "off")
-            with m2:
-                if pd.notna(div_val):
-                    if pd.notna(div_thr):
-                        cmp = f"{div_val:.2f}% {'≤' if div_pct <= 10 else '>'} 기준점 {div_thr:.2f}%"
-                        if is_rank1:
-                            cmp += " · 1등→공격"
-                        st.metric(month_end_yield_label, f"{div_val:.2f}%", delta=cmp,
-                                  delta_color="inverse" if cond2_trig else "off")
-                    else:
-                        st.metric(month_end_yield_label, f"{div_val:.2f}%")
-        elif pd.isna(div_val):
+        if pd.notna(div_val):
+            render_meritz_dividend_metrics(
+                month_end_yield_label, div_val, div_pct, last['div_threshold'], last['div_rank'], last['div_total'],
+            )
+        else:
             st.info(f"{month_end_yield_label} 자료 대기")
             quote = load_slickcharts_dividend()
             if quote:
                 day, yield_pct = quote
                 quote_month = pd.Period(day, freq="M")
                 if quote_month >= lm:
-                    st.metric("Slickcharts 최신 배당수익률", f"{yield_pct:.2f}%")
+                    preview_yields = div_yield.loc[div_yield.index <= quote_month].copy()
+                    preview_yields.loc[quote_month] = yield_pct
+                    months = pd.period_range(preview_yields.index.min(), quote_month, freq="M")
+                    percentiles, thresholds, ranks, counts = compute_div_percentile(preview_yields.reindex(months))
+                    render_meritz_dividend_metrics(
+                        "Slickcharts 최신 배당수익률", yield_pct, percentiles.loc[quote_month],
+                        thresholds.loc[quote_month], ranks.loc[quote_month], counts.loc[quote_month], provisional=True,
+                    )
                     st.caption(f"{day:%Y-%m-%d} 관측 · {(quote_month + 1).month}월 선택 미리보기 기준")
-        else:
-            st.metric(month_end_yield_label, f"{div_val:.2f}%")
-            st.caption("5년 배당수익률 순위를 계산할 월별 관측값이 부족합니다.")
 
     # 배당수익률 출처 (밸류에이션 아래 · 구분선 위, 우측 정렬)
     st.markdown(
