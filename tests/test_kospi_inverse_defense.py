@@ -63,6 +63,34 @@ def test_live_monthly_uses_same_gold_and_extension_rule():
     assert not gap["stop"]
 
 
+def test_daily_preview_uses_the_rank_date_for_gold_and_the_calendar_for_extension():
+    date = "2026-11-19"
+    daily_rank = basket("2026-12", breadth=True).drop(columns=["종목선정일", "투자월"])
+    previous = basket("2026-11", breadth=True)
+    gold_dates = pd.to_datetime([
+        "2026-06-30", "2026-07-31", "2026-08-31", "2026-09-30", "2026-10-30", date, "2026-11-30",
+    ])
+    gold = pd.Series([100.0, 100.0, 100.0, 100.0, 100.0, 94.0, 106.0], index=gold_dates)
+
+    with patch.object(calculator, "get_gold_krw_daily", return_value=gold), \
+            patch.object(calculator, "get_gold_krw_monthly", wraps=calculator.get_gold_krw_monthly.__wrapped__), \
+            patch.object(calculator, "get_kospi_ma_all", return_value=(101, {6: 100})):
+        direct = calculator.get_korea_market_status(daily_rank, previous, preview_date=date)
+        recovered = daily_rank.assign(**{"1개월(%)": 1.0, "3개월(%)": 1.0})
+        extended = calculator.get_korea_market_status(recovered, previous, preview_date=date)
+        attack = calculator.get_korea_market_status(recovered, basket("2026-10", breadth=True), preview_date=date)
+        month_end = calculator.get_korea_market_status(daily_rank, previous, preview_date="2026-11-30")
+        missing = calculator.get_korea_market_status(daily_rank, previous, preview_date="2026-11-20")
+
+    assert (direct["reason"], direct["defense_asset"]) == ("하락장", "인버스")
+    assert (direct["gold_curr"], direct["gold_mas"][6]) == (94.0, 99.0)
+    assert (extended["reason"], extended["defense_asset"]) == ("하락장 연장", "현금")
+    assert not attack["stop"]
+    assert month_end["defense_asset"] == "금"
+    assert missing["stop"] and missing["defense_asset"] is None
+    assert missing["defense_alloc"] == "금 자료 대기"
+
+
 def test_backtest_extension_starts_with_previous_calendar_month():
     frames = [basket("2025-12", breadth=True), basket("2026-01"), basket("2026-02")]
     with patch.object(calculator, "get_kospi_timing_for_backtest", return_value={}), \

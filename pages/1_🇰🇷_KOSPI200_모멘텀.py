@@ -8,9 +8,9 @@ st.set_page_config(page_title="KOSPI 200 모멘텀", layout="wide")
 
 from utils.calculator import (
     KOREA_GOLD_DEFENSE_MA_MONTHS, KOSPI_USE_INVERSE, PRESIDENTIAL_DANGEROUS_MONTHS,
-    get_cycle_year, get_gold_chart_link, get_gold_ma_all, get_gold_returns, get_idx_kr,
+    get_cycle_year, get_gold_chart_link, get_gold_returns, get_idx_kr,
     get_korea_market_status, get_kosdaq_ma_all, get_kospi_benchmark_stats, get_kospi_inverse_returns,
-    get_kospi_ma_all, get_strategy_stocks_korea, run_backtest_k200,
+    get_strategy_stocks_korea, run_backtest_k200,
 )
 from utils.ui_components import inject_custom_css, apply_korea_styling, style_kospi_ma, get_styled_stats, get_mdd_history, get_monthly_heatmap, ma_cfg, main_cfg, generate_excel_report_cached, render_vix_widget, style_ma_with_gold, ma_cfg_gold
 from utils.ui_components import render_return_attribution
@@ -226,20 +226,24 @@ with tab2:
                 st.cache_data.clear()
                 st.rerun()
         
-        kospi_curr_d, kospi_mas_d = get_kospi_ma_all(safe_date)
+        selection_month_d = pd.Period(safe_date, freq="M")
+        preview_month_d = selection_month_d + 1
+        previous_d = df_master[df_master['투자월'] == str(selection_month_d)]
+        mkt_d = get_korea_market_status(df_daily, previous_d, preview_date=safe_date)
+        kospi_curr_d, kospi_mas_d = mkt_d['kospi_curr'], mkt_d['kospi_mas']
         kosdaq_curr_d, kosdaq_mas_d = get_kosdaq_ma_all(safe_date)
-        gold_curr_d, gold_mas_d = get_gold_ma_all(safe_date)
+        gold_curr_d, gold_mas_d = mkt_d['gold_curr'], mkt_d['gold_mas']
         ma_df_d = pd.DataFrame([
             {'지수_L': "https://m.stock.naver.com/domestic/index/KOSPI/total#KOSPI", '현재가_L': f"https://m.stock.naver.com/fchart/domestic/index/KOSPI#{kospi_curr_d:,.2f}", 'base_price': round(kospi_curr_d, 2), '4개월선': _fmt_ma(kospi_mas_d.get(4, 0)), '5개월선': _fmt_ma(kospi_mas_d.get(5, 0)), '6개월선': _fmt_ma(kospi_mas_d.get(6, 0)), '10개월선': _fmt_ma(kospi_mas_d.get(10, 0)), '12개월선': _fmt_ma(kospi_mas_d.get(12, 0))},
             {'지수_L': "https://m.stock.naver.com/domestic/index/KOSDAQ/total#KOSDAQ", '현재가_L': f"https://m.stock.naver.com/fchart/domestic/index/KOSDAQ#{kosdaq_curr_d:,.2f}", 'base_price': round(kosdaq_curr_d, 2), '4개월선': _fmt_ma(kosdaq_mas_d.get(4, 0)), '5개월선': _fmt_ma(kosdaq_mas_d.get(5, 0)), '6개월선': _fmt_ma(kosdaq_mas_d.get(6, 0)), '10개월선': _fmt_ma(kosdaq_mas_d.get(10, 0)), '12개월선': _fmt_ma(kosdaq_mas_d.get(12, 0))},
             {'지수_L': "https://m.stock.naver.com/marketindex/metals/M04020000#국내 금(KRX)", '현재가_L': get_gold_chart_link(f"{gold_curr_d:,.0f}"), 'base_price': round(gold_curr_d, 0), '4개월선': _fmt_ma(gold_mas_d.get(4, 0), True), '5개월선': _fmt_ma(gold_mas_d.get(5, 0), True), '6개월선': _fmt_ma(gold_mas_d.get(6, 0), True), '10개월선': _fmt_ma(gold_mas_d.get(10, 0), True), '12개월선': _fmt_ma(gold_mas_d.get(12, 0), True)}
         ])
         st.dataframe(style_ma_with_gold(ma_df_d), use_container_width=True, hide_index=True, column_config=ma_cfg_gold)
+        st.caption("금 이동평균은 데일리 기준일의 종가를 이번 달 월말 종가로 가정해 계산합니다.")
         
         df_korea_d, df_perf_d, df_spec_d = get_strategy_stocks_korea(df_daily)
         kospi_1m_d, kospi_3m_d = get_idx_kr(safe_date)
-        neg_1m_d = (df_korea_d['1개월(%)'] < 0).sum()
-        neg_3m_d = (df_korea_d['3개월(%)'] < 0).sum()
+        neg_1m_d, neg_3m_d = mkt_d['neg_1m'], mkt_d['neg_3m']
         
         df_perf_d['순위'] = range(1, len(df_perf_d) + 1)
         df_spec_d['순위'] = range(1, len(df_spec_d) + 1)
@@ -248,11 +252,8 @@ with tab2:
             df_korea_d = df_korea_d.sort_values(cap_col_d, ascending=False)
         df_korea_d['순위'] = range(1, len(df_korea_d) + 1)
 
-        is_below_ma_d = (kospi_curr_d > 0) and (kospi_curr_d < kospi_mas_d.get(6, 0))
-        is_bad_market_d = (neg_1m_d >= 100) and (neg_3m_d >= 100)
-        status_d, box_d, text_d = ("🛑 방어 조건", "#FFEBEE", "#C62828") if (is_bad_market_d or is_below_ma_d) else ("✅ 공격 조건", "#E8F5E9", "#2E7D32")
-        reason_desc_d = ("하락장" if is_bad_market_d else "") + (" + " if is_bad_market_d and is_below_ma_d else "") + ("6개월선 이탈" if is_below_ma_d else "")
-        if not is_bad_market_d and not is_below_ma_d: reason_desc_d = "안전"
+        status_d, reason_desc_d = mkt_d['status'], mkt_d['reason']
+        box_d, text_d = ("#FFEBEE", "#C62828") if mkt_d['stop'] else ("#E8F5E9", "#2E7D32")
 
         col1d, col2d, col3d, col4d, col5d, col6d = st.columns([0.9, 0.9, 1.0, 1.0, 1.4, 1.6])
         with col1d: st.metric("📈 KOSPI 1M", f"{kospi_1m_d}%")
@@ -260,7 +261,7 @@ with tab2:
         with col3d: st.metric("📉 1개월 하락", f"{neg_1m_d}개")
         with col4d: st.metric("📉 3개월 하락", f"{neg_3m_d}개")
         with col5d: st.markdown(render_vix_widget(safe_date), unsafe_allow_html=True)
-        with col6d: st.markdown(f'<div style="background-color: {box_d}; padding: 10px; border-radius: 10px; text-align: center; border: 1px solid {text_d}; height: 95px; display: flex; flex-direction: column; justify-content: center;"><p style="margin: 0; font-size: 12px; color: {text_d}; font-weight: bold;">오늘의 시장 상태 ({reason_desc_d})</p><div style="margin: 4px 0 0 0; font-size: 1.5rem; font-weight: 900; color: {text_d};">{status_d}</div></div>', unsafe_allow_html=True)
+        with col6d: st.markdown(f'<div style="background-color: {box_d}; padding: 10px; border-radius: 10px; text-align: center; border: 1px solid {text_d}; height: 95px; display: flex; flex-direction: column; justify-content: center;"><p style="margin: 0; font-size: 12px; color: {text_d}; font-weight: bold;">{preview_month_d.month}월 잠정 판단 ({reason_desc_d})</p><div style="margin: 4px 0 0 0; font-size: 1.2rem; font-weight: 900; color: {text_d};">{status_d}</div></div>', unsafe_allow_html=True)
         st.markdown("<hr style='margin: 1rem 0;'>", unsafe_allow_html=True)
 
         for df in [df_perf_d, df_spec_d, df_korea_d]:

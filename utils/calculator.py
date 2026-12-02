@@ -349,10 +349,13 @@ def get_gold_timing_for_backtest(gold_ma_months, *, require_consecutive=False):
     return out
 
 
-def get_gold_month_end_ma(target_date):
-    """종목선정월 말 종가와 월말 종가 이동평균."""
-    month = pd.Timestamp(target_date).strftime("%Y-%m")
+def get_gold_month_end_ma(target_date, *, use_daily_close=False):
+    """월말 종가와 이동평균. 미리보기에는 기준일 종가를 월말 값으로 가정한다."""
+    target_date = pd.Timestamp(target_date)
+    month = target_date.strftime("%Y-%m")
     price = _gold_month_end_prices()
+    if use_daily_close:
+        price.loc[month] = get_gold_krw_daily().get(target_date.normalize(), float("nan"))
     if month not in price.index or pd.isna(price.loc[month]):
         return 0.0, {}
     price = price.loc[:month]
@@ -567,23 +570,20 @@ def get_gold_chart_link(display_value):
     return f"{GOLD_CHART_URL}#{display_value}"
 
 
-def get_korea_market_status(df_month, df_previous=None):
-    """월간(저번달 말 선정) 데이터 한 달치로 '이번달 투자/중지'를 판정한다.
+def get_korea_market_status(df_month, df_previous=None, *, preview_date=None):
+    """월간 운용 및 데일리 순위 미리보기에 같은 투자/중지 기준을 적용한다.
 
-    ⚠️ 판정의 단일 출처. KOSPI200 페이지 '월별 상세 분석'(탭1)과 홈 대시보드가
-       반드시 같은 결과를 내도록 로직을 여기 한 곳에 모았다.
-       (데일리 순위 탭2는 '오늘의 시장 상태'라 성격이 달라 별도다.)
-
-    기준은 종목선정일(저번달 말) 시점 데이터다 — 이 판정은 한 달 내내 고정이며
-    매일 바뀌지 않는다.
+    월간 운용 판정은 직전 월말 종목선정일 기준으로 한 달 내내 고정된다.
+    데일리 미리보기는 순위 기준일을 다음 달의 종목선정일로 가정한다.
       - 하락장:      1개월 & 3개월 수익률이 음수인 종목이 각각 100개 이상
       - 6개월선 이탈: KOSPI 종가 < 120일(6개월) 이동평균
       - 둘 중 하나라도 참이면 투자 중지
     직접 방어의 금선 이탈에 1배 인버스를 사용하고, 하락장 후 연장에는 현금을 사용한다.
 
     Args:
-        df_month: 한 투자월치 월간 데이터 (종목선정일·1/3/6/12개월(%) 포함)
+        df_month: 한 투자월치 월간 데이터 또는 미리보기 기준일의 데일리 순위
         df_previous: 연장 판단에 사용할 직전 투자월 데이터
+        preview_date: 데일리 순위 기준일. 지정하면 다음 달의 운용을 미리 판정한다.
 
     Returns:
         dict 또는 None(빈 입력). 키:
@@ -593,9 +593,12 @@ def get_korea_market_status(df_month, df_previous=None):
     """
     if df_month is None or df_month.empty:
         return None
-    base_date = (df_month['종목선정일'].iloc[0] if '종목선정일' in df_month.columns
-                 and not pd.isna(df_month['종목선정일'].iloc[0])
-                 else datetime.today().strftime('%Y-%m-%d'))
+    if preview_date is not None:
+        base_date = preview_date
+    else:
+        base_date = (df_month['종목선정일'].iloc[0] if '종목선정일' in df_month.columns
+                     and not pd.isna(df_month['종목선정일'].iloc[0])
+                     else datetime.today().strftime('%Y-%m-%d'))
 
     neg_1m, neg_3m = _kospi_breadth_counts(_kospi200_universe(df_month))
     is_bad_market = _kospi_breadth_is_weak((neg_1m, neg_3m))
@@ -604,7 +607,9 @@ def get_korea_market_status(df_month, df_previous=None):
     is_below_ma = (kospi_curr > 0) and (kospi_curr < kospi_mas.get(6, 0))
 
     selection_month = pd.Period(base_date, freq="M")
-    month = df_month['투자월'].iloc[0] if '투자월' in df_month else str(selection_month + 1)
+    month = str(selection_month + 1)
+    if preview_date is None and '투자월' in df_month:
+        month = df_month['투자월'].iloc[0]
     prev_breadth = (
         df_previous is not None and not df_previous.empty and '투자월' in df_previous
         and df_previous['투자월'].eq(str(pd.Period(month, freq="M") - 1)).all()
@@ -613,13 +618,18 @@ def get_korea_market_status(df_month, df_previous=None):
     is_direct = is_bad_market or is_below_ma
     is_extension = not is_direct and prev_breadth
     stop = is_direct or is_extension
-    gold_curr, gold_mas = get_gold_month_end_ma(selection_month.end_time)
+    if preview_date is not None:
+        gold_curr, gold_mas = get_gold_month_end_ma(base_date, use_daily_close=True)
+    else:
+        gold_curr, gold_mas = get_gold_month_end_ma(selection_month.end_time)
     gold_ma = gold_mas.get(KOREA_GOLD_DEFENSE_MA_MONTHS, float("nan"))
     gold_below = gold_curr > 0 and gold_curr < gold_ma
     asset = _kospi_defense_asset(
         gold_below, is_extension, KOSPI_USE_INVERSE and str(month) >= KOSPI_INVERSE_FIRST_MONTH,
     ) if gold_curr > 0 else '현금'
-    defense_alloc = f"{asset} 100"
+    if preview_date is not None and pd.isna(gold_ma):
+        asset = None
+    defense_alloc = f"{asset} 100" if asset else "금 자료 대기"
 
     reason = (("하락장" if is_bad_market else "")
               + (" + " if is_bad_market and is_below_ma else "")
