@@ -16,7 +16,7 @@ import re
 from html import escape
 
 from utils.snowball import (
-    load_monthly_prices, load_dividend_yield,
+    load_monthly_prices, load_dividend_yield, load_slickcharts_dividend,
     # 또 메리츠
     compute_signals, run_backtest, compute_performance, filter_backtest_years, rule_active_note,
     SIGNAL_ASSETS, OFFENSE_ASSETS, DEFENSE_ASSETS, BENCHMARKS, VIXY_SPIKE,
@@ -332,10 +332,16 @@ def render_month_monitor(signals, monthly, compute, tickers, market, *,
                 arguments.append(us_provisional)
                 date_label += f" · 미국 {us_date:%m-%d}"
             if use_dividend:
-                if pd.isna(div_yield.get(month, np.nan)):
+                preview_yields = div_yield.loc[div_yield.index <= month].copy()
+                quote = load_slickcharts_dividend()
+                if quote and quote[0] == price_date.date():
+                    day, yield_pct = quote
+                    preview_yields.loc[month] = yield_pct
+                    st.caption(f"S&P 500 배당수익률 {yield_pct:.2f}% · Slickcharts {day:%Y-%m-%d} 관측")
+                elif pd.isna(preview_yields.get(month, np.nan)):
                     st.caption("이번 달 S&P 500 배당수익률 관측값이 들어오면 표시됩니다.")
                     return
-                arguments.append(div_yield.loc[div_yield.index <= month])
+                arguments.append(preview_yields)
 
         signal = signal_for_month(compute(provisional, *arguments), month)
         next_weights = holding_weights(signal, alias)
@@ -867,6 +873,7 @@ def render_meritz():
         "<div style='text-align:right; font-size:11px; color:#9CA3AF; margin:2px 0 0 0;'>"
         "배당수익률 출처: "
         "<a href='https://www.multpl.com/s-p-500-dividend-yield' target='_blank'>multpl.com</a> · "
+        "<a href='https://www.slickcharts.com/sp500/yield' target='_blank'>Slickcharts</a> · "
         "<a href='https://dqydj.com/sp-500-dividend-yield/' target='_blank'>dqydj.com</a></div>",
         unsafe_allow_html=True)
 

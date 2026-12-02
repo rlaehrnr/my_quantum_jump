@@ -1,5 +1,6 @@
 import tempfile
 import unittest
+from datetime import date
 from pathlib import Path
 from unittest.mock import patch
 
@@ -51,6 +52,7 @@ class DividendObservationSelectionTests(unittest.TestCase):
             with (
                 patch.object(update_snowball, "MONTHLY_DIR", directory),
                 patch.object(update_snowball, "fetch_div_multpl", return_value=selected),
+                patch.object(update_snowball, "fetch_div_slickcharts", return_value=None),
                 patch("builtins.print"),
             ):
                 self.assertTrue(update_snowball.update_dividend())
@@ -98,11 +100,73 @@ class DividendObservationSelectionTests(unittest.TestCase):
                 patch.object(update_snowball, "MONTHLY_DIR", directory),
                 patch.object(update_snowball, "fetch_div_multpl", return_value=invalid),
                 patch.object(update_snowball, "fetch_div_dqydj", return_value=None),
+                patch.object(update_snowball, "fetch_div_slickcharts", return_value=None),
                 patch("builtins.print"),
             ):
                 self.assertFalse(update_snowball.update_dividend())
 
             self.assertEqual(old, path.read_text(encoding="utf-8-sig"))
+
+    def test_slickcharts_reader_extracts_the_dated_yield_after_direct_refusal(self):
+        import requests
+
+        page = "# S&P 500 Dividend Yield\n\n## 1.11%\n\nAs of 2026-12-01\n"
+        with patch.object(update_snowball, "_http_get", side_effect=[requests.HTTPError(), page]):
+            self.assertEqual((date(2026, 12, 1), 1.11), update_snowball.fetch_div_slickcharts())
+
+    def test_slickcharts_current_observation_does_not_fill_the_previous_month(self):
+        with (
+            tempfile.TemporaryDirectory(dir=".") as directory,
+            patch.object(update_snowball, "MONTHLY_DIR", directory),
+            patch.object(update_snowball, "fetch_div_multpl", return_value=None),
+            patch.object(update_snowball, "fetch_div_dqydj", return_value=None),
+            patch.object(update_snowball, "fetch_div_slickcharts", return_value=(date(2026, 12, 1), 1.11)),
+        ):
+            monthly = Path(directory) / "SP500_DIV.csv"
+            history = "날짜,종가\n2026-10-31,1.06\n"
+            monthly.write_text(history, encoding="utf-8-sig")
+            self.assertTrue(update_snowball.update_dividend(today=date(2026, 12, 2)))
+            self.assertEqual(history, monthly.read_text(encoding="utf-8-sig"))
+            snapshot = pd.read_csv(Path(directory) / "SP500_DIV_SLICKCHARTS.csv")
+            self.assertEqual({"날짜": "2026-12-01", "종가": 1.11}, snapshot.iloc[0].to_dict())
+
+    def test_saved_month_end_is_promoted_and_multpl_replaces_each_covered_month(self):
+        with (
+            tempfile.TemporaryDirectory(dir=".") as directory,
+            patch.object(update_snowball, "MONTHLY_DIR", directory),
+            patch.object(update_snowball, "fetch_div_dqydj", return_value=None),
+            patch.object(update_snowball, "fetch_div_multpl") as multpl,
+            patch.object(update_snowball, "fetch_div_slickcharts") as slickcharts,
+        ):
+            monthly = Path(directory) / "SP500_DIV.csv"
+            monthly.write_text("날짜,종가\n2026-09-30,1.07\n", encoding="utf-8-sig")
+            multpl.return_value = None
+            slickcharts.return_value = (date(2026, 10, 30), 1.13)
+            self.assertTrue(update_snowball.update_dividend(today=date(2026, 10, 31)))
+            slickcharts.return_value = (date(2026, 11, 2), 1.12)
+            self.assertTrue(update_snowball.update_dividend(today=date(2026, 11, 3)))
+            slickcharts.return_value = (date(2026, 11, 30), 1.11)
+            self.assertTrue(update_snowball.update_dividend(today=date(2026, 12, 1)))
+            snapshot = pd.read_csv(monthly, index_col="날짜")["종가"]
+            self.assertEqual(1.13, snapshot.loc["2026-10-31"])
+            self.assertEqual(1.11, snapshot.loc["2026-11-30"])
+
+            multpl.return_value = pd.Series({pd.Period("2026-10", "M"): 1.06, pd.Period("2026-11", "M"): 1.08})
+            self.assertTrue(update_snowball.update_dividend(today=date(2026, 12, 2)))
+            snapshot = pd.read_csv(monthly, index_col="날짜")["종가"]
+            self.assertEqual({"2026-11-30": 1.08, "2026-10-31": 1.06, "2026-09-30": 1.07}, snapshot.to_dict())
+            self.assertFalse((Path(directory) / "SP500_DIV_SLICKCHARTS.csv").exists())
+
+            # 12월 자료가 아직 없으면 11월까지 복구됐어도 일별 대체값을 받는다.
+            slickcharts.return_value = (date(2026, 12, 1), 1.12)
+            self.assertTrue(update_snowball.update_dividend(today=date(2026, 12, 2)))
+            snapshot = Path(directory) / "SP500_DIV_SLICKCHARTS.csv"
+            self.assertEqual(1.12, pd.read_csv(snapshot).loc[0, "종가"])
+
+            multpl.return_value.loc[pd.Period("2026-12", "M")] = 1.09
+            self.assertTrue(update_snowball.update_dividend(today=date(2026, 12, 2)))
+            self.assertFalse(snapshot.exists())
+            self.assertEqual(1.09, pd.read_csv(monthly, index_col="날짜").loc["2026-12-31", "종가"])
 
 
 if __name__ == "__main__":

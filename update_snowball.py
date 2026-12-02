@@ -15,14 +15,19 @@ update_snowball.py — 스노우볼 포트 데이터 자동 업데이트
 """
 
 import os
+import re
 import sys
 import pandas as pd
 import numpy as np
 from datetime import datetime, timedelta
+from pathlib import Path
+
+from utils.snowball_dividend import (
+    MAX_DIVIDEND_YIELD_PCT, SLICKCHARTS_DIVIDEND_CSV, SLICKCHARTS_DIVIDEND_URL,
+    parse_slickcharts_observation, read_slickcharts_observation,
+)
 
 MONTHLY_DIR = 'data/snowball/monthly'
-# 역사적 배당률 범위를 넉넉히 포함하되, 지수 포인트 등 다른 단위는 거부한다.
-MAX_DIVIDEND_YIELD_PCT = 20
 
 # 스노우볼 자산
 #  · 또 메리츠:   TIP, VWO, VEA, VIXY, TQQQ, USD, GLD, TLT, SQQQ, SLV, SPY
@@ -304,7 +309,59 @@ def fetch_div_dqydj(completed_through=None):
     return None
 
 
-def update_dividend():
+def fetch_div_slickcharts():
+    """S&P 500 배당률과 같은 화면에 표시된 거래일을 함께 읽는다."""
+    from bs4 import BeautifulSoup
+    from requests import RequestException
+
+    for url in (SLICKCHARTS_DIVIDEND_URL, f"https://r.jina.ai/{SLICKCHARTS_DIVIDEND_URL}"):
+        try:
+            page = BeautifulSoup(_http_get(url, timeout=12), 'lxml').get_text('\n', strip=True)
+        except RequestException as exc:
+            print(f"  ⚠️ Slickcharts 조회 실패 ({type(exc).__name__})")
+            continue
+        match = re.search(
+            r"^(?:#+[ \t]+)?S&P 500 Dividend Yield\s+"
+            r"(?:#+[ \t]+)?(\d+(?:\.\d+)?)%\s+As of (\d{4}-\d{2}-\d{2})\s*$",
+            page, re.MULTILINE,
+        )
+        if match and (quote := parse_slickcharts_observation(match[2], match[1])):
+            return quote
+    return None
+
+
+def update_slickcharts_observation(today, completed_through, primary_months):
+    """최신 일별값을 저장하고, 관측일이 직전 월 마지막 거래일인 값만 월봉에 제공한다."""
+    path = os.path.join(MONTHLY_DIR, SLICKCHARTS_DIVIDEND_CSV)
+    try:
+        saved = read_slickcharts_observation(pd.read_csv(path, encoding='utf-8-sig'))
+    except (OSError, ValueError):
+        saved = None
+    prior_month = pd.Period(today, freq='M') - 1
+    cutoff_month = pd.Period(completed_through, freq='M')
+    missing_month = prior_month not in primary_months or cutoff_month not in primary_months
+    quote = fetch_div_slickcharts() if missing_month else None
+    if quote and (quote[0] > completed_through or pd.Period(quote[0], freq='M') in primary_months):
+        quote = None
+    retire_saved = bool(saved and pd.Period(saved[0], freq='M') in primary_months)
+    if quote and (not saved or (quote[0] >= saved[0] and quote != saved)):
+        pd.DataFrame([{'날짜': quote[0].isoformat(), '종가': quote[1]}]).to_csv(
+            path, index=False, encoding='utf-8-sig',
+        )
+        retire_saved = False
+        print(f"  ✅ Slickcharts {quote[0]} 관측값 {quote[1]}% 저장")
+
+    if (quote or saved) and prior_month not in primary_months:
+        from update_monthly_readiness import market_month_end
+
+        session = market_month_end('US', today)
+        for observation in (quote, saved):
+            if observation and observation[0] == session and session <= completed_through:
+                return quote is not None, pd.Series({prior_month: observation[1]}), retire_saved
+    return quote is not None, None, retire_saved
+
+
+def update_dividend(*, today=None):
     """
     배당수익률 갱신. 폴백 체인으로 시도.
     전부 실패하면 기존 파일 보존 (False 반환).
@@ -314,7 +371,8 @@ def update_dividend():
     
     # 매일 KST 07:01에 실행한다. 직전 KST 날짜까지는 미국 장 마감이 끝난
     # 상태이므로, 그 뒤 날짜(소스가 미리 제시한 월말 추정치)는 제외한다.
-    completed_through = datetime.now().date() - timedelta(days=1)
+    today = today or datetime.now().date()
+    completed_through = today - timedelta(days=1)
     new_series = None
     for name, fn in [('multpl', fetch_div_multpl), ('dqydj', fetch_div_dqydj)]:
         try:
@@ -332,9 +390,18 @@ def update_dividend():
         except Exception as e:
             print(f"  ⚠️ {name} 실패 ({type(e).__name__}: {e})")
     
+    primary_months = new_series.index if new_series is not None and name == 'multpl' else ()
+    slick_ok, slick_month_end, retire_slick = update_slickcharts_observation(today, completed_through, primary_months)
+    if slick_month_end is not None:
+        if new_series is None:
+            new_series = slick_month_end
+        elif name == 'multpl':
+            new_series = new_series.combine_first(slick_month_end)
+        else:
+            new_series = slick_month_end.combine_first(new_series)
     if new_series is None:
-        print("  ❌ 모든 배당 소스 실패 → 기존 SP500_DIV.csv 보존")
-        return False
+        print("  ⚠️ 새 월말 배당률 없음 → 기존 SP500_DIV.csv 보존")
+        return slick_ok
     
     # 기존 파일과 병합 (기존 과거 데이터 보존 + 새 데이터로 갱신)
     path_csv = os.path.join(MONTHLY_DIR, 'SP500_DIV.csv')
@@ -381,6 +448,8 @@ def update_dividend():
     })
     out = out.iloc[::-1].reset_index(drop=True)  # 최신이 위로
     out.to_csv(path_csv, index=False, encoding='utf-8-sig')
+    if retire_slick:
+        Path(MONTHLY_DIR, SLICKCHARTS_DIVIDEND_CSV).unlink(missing_ok=True)
     print(f"  ✅ SP500_DIV.csv 저장 ({len(out)}개월, 최신 {out['날짜'].iloc[0]}={out['종가'].iloc[0]}%)")
     return True
 

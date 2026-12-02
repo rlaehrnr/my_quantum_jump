@@ -26,6 +26,8 @@ import pandas as pd
 import numpy as np
 import streamlit as st
 
+from utils.snowball_dividend import SLICKCHARTS_DIVIDEND_CSV, read_slickcharts_observation
+
 # ==========================================
 # 자산 정의 (명세서 §1)
 # ==========================================
@@ -475,6 +477,12 @@ def load_dividend_yield(monthly_dir='data/snowball/monthly'):
     df = df.sort_values('_date').drop_duplicates('ym', keep='last')
     
     return df.set_index('ym')['_val'].sort_index()
+
+
+@st.cache_data(ttl="15m", show_spinner=False)
+def load_slickcharts_dividend():
+    """수집기가 저장한 최신 날짜와 배당률을 미리보기에 제공한다."""
+    return read_slickcharts_observation(_load_csv(SNOWBALL_RAW_BASE, SLICKCHARTS_DIVIDEND_CSV))
 
 
 # ==========================================
