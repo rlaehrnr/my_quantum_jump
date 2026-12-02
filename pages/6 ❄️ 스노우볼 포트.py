@@ -758,8 +758,6 @@ def render_meritz():
     missing_core = [t for t in SIGNAL_ASSETS + OFFENSE_ASSETS + DEFENSE_ASSETS if t not in prices.columns]
     if missing_core:
         st.warning(f"⚠️ 누락된 핵심 ETF: {', '.join(missing_core)}. 정상 동작을 위해 모두 필요합니다.")
-    if div_yield.empty:
-        st.info("ℹ️ 배당수익률 파일이 없어 조건2(밸류에이션)는 항상 False로 처리됩니다.")
 
     signals = compute_signals(prices, div_yield)
 
@@ -828,15 +826,20 @@ def render_meritz():
         if data:
             st.dataframe(pd.DataFrame(data), hide_index=True, use_container_width=True, key="meritz_c1")
     with col_c2:
-        cond2_on = bool(last['cond2'])
-        badge = (f"<span style='font-size:13px; font-weight:900; color:#EF4444; background:#EF444418; padding:3px 10px; border-radius:6px;'>🛑 발동</span>"
-                 if cond2_on else
-                 f"<span style='font-size:13px; font-weight:900; color:#10B981; background:#10B98118; padding:3px 10px; border-radius:6px;'>미발동</span>")
+        div_pct = last['div_pct']
+        div_val = last.get('div_value', np.nan)
+        month_end_yield_label = f"{lm.month}월 말 배당수익률"
+        if pd.isna(div_pct):
+            state, color = "판정 대기", "#B45309"
+        elif last['cond2']:
+            state, color = "🛑 발동", "#EF4444"
+        else:
+            state, color = "미발동", "#10B981"
+        badge = (f"<span style='font-size:13px; font-weight:900; color:{color}; background:{color}18; "
+                 f"padding:3px 10px; border-radius:6px;'>{state}</span>")
         st.markdown(f"<div style='margin-bottom:6px;'>{badge} <b>조건2: 밸류에이션</b> "
                     f"<span style='font-size:12px; color:#9CA3AF;'>(배당 5Y 백분위 ≤ 10% → 방어 · 단 1등=최고가는 공격)</span></div>",
                     unsafe_allow_html=True)
-        div_pct = last['div_pct']
-        div_val = last.get('div_value', np.nan)
         div_thr = last.get('div_threshold', np.nan)
         div_rank = last.get('div_rank', np.nan)
         div_total = last.get('div_total', np.nan)
@@ -861,12 +864,22 @@ def render_meritz():
                         cmp = f"{div_val:.2f}% {'≤' if div_pct <= 10 else '>'} 기준점 {div_thr:.2f}%"
                         if is_rank1:
                             cmp += " · 1등→공격"
-                        st.metric("현재 배당수익률", f"{div_val:.2f}%", delta=cmp,
+                        st.metric(month_end_yield_label, f"{div_val:.2f}%", delta=cmp,
                                   delta_color="inverse" if cond2_trig else "off")
                     else:
-                        st.metric("현재 배당수익률", f"{div_val:.2f}%")
+                        st.metric(month_end_yield_label, f"{div_val:.2f}%")
+        elif pd.isna(div_val):
+            st.info(f"{month_end_yield_label} 자료 대기")
+            quote = load_slickcharts_dividend()
+            if quote:
+                day, yield_pct = quote
+                quote_month = pd.Period(day, freq="M")
+                if quote_month >= lm:
+                    st.metric("Slickcharts 최신 배당수익률", f"{yield_pct:.2f}%")
+                    st.caption(f"{day:%Y-%m-%d} 관측 · {(quote_month + 1).month}월 선택 미리보기 기준")
         else:
-            st.info("배당 데이터 부족 (60개월 워밍업 또는 파일 없음)")
+            st.metric(month_end_yield_label, f"{div_val:.2f}%")
+            st.caption("5년 배당수익률 순위를 계산할 월별 관측값이 부족합니다.")
 
     # 배당수익률 출처 (밸류에이션 아래 · 구분선 위, 우측 정렬)
     st.markdown(
