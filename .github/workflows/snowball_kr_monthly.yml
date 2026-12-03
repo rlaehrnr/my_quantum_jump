@@ -6,8 +6,11 @@ on:
       timezone: Asia/Seoul
     - cron: '23 6 1-3 * *'
       timezone: Asia/Seoul
-    # 평일 KST 17:21. 국내 장 마감 일봉만 갱신한다.
-    - cron: '21 8 * * 1-5'
+    # 평일 국내장 마감 이후 일봉 갱신과 재시도 (한국시간).
+    - cron: '21 17 * * 1-5'
+      timezone: Asia/Seoul
+    - cron: '37 19 * * 1-5'
+      timezone: Asia/Seoul
   workflow_dispatch:
     inputs:
       daily_only:
@@ -32,7 +35,8 @@ jobs:
     - name: 수집 범위 확인
       id: date_check
       run: |
-        if [ "${{ github.event.schedule }}" = '21 8 * * 1-5' ] || [ "${{ inputs.daily_only }}" = "true" ]; then
+        schedule="${{ github.event.schedule }}"
+        if [ "$schedule" = '21 17 * * 1-5' ] || [ "$schedule" = '37 19 * * 1-5' ] || [ "${{ inputs.daily_only }}" = "true" ]; then
           echo "run_job=true" >> "$GITHUB_ENV"
           echo "daily_only=true" >> "$GITHUB_ENV"
         elif [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date +%d)" -le 3 ]; then
@@ -67,6 +71,7 @@ jobs:
           python update_snowball_kr.py --daily-only
         else
           if [ "${{ github.event_name }}" = schedule ] && python update_monthly_readiness.py check kr-snowball; then
+            python update_snowball_kr.py --daily-only
             exit 0
           fi
           MONTH_END_SESSION="$(python update_monthly_readiness.py session KR)"
@@ -98,6 +103,10 @@ jobs:
         done
         echo "::error::원격 반영 5회 실패 — 다음 예약 또는 수동 재실행 필요"
         exit 1
+
+    - name: 국내 스노우볼 최신 일봉 확인
+      if: env.run_job == 'true'
+      run: python update_snowball_daily.py KR
 
     - name: 국내 스노우볼 전월 월봉 확인
       if: env.run_job == 'true' && env.daily_only != 'true'
