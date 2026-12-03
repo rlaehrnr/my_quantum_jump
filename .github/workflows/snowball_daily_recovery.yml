@@ -1,0 +1,75 @@
+name: Snowball Daily Recovery
+
+on:
+  schedule:
+    - cron: '37 8 * * 2-6'
+      timezone: Asia/Seoul
+    - cron: '53 9 * * 2-6'
+      timezone: Asia/Seoul
+    - cron: '37 19 * * 1-5'
+      timezone: Asia/Seoul
+    - cron: '53 20 * * 1-5'
+      timezone: Asia/Seoul
+  workflow_run:
+    workflows: [KR Daily Momentum Update, US Daily Momentum Update]
+    branches: [main]
+    types: [completed]
+  workflow_dispatch:
+
+concurrency:
+  group: snowball-daily-recovery
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    outputs:
+      kr: ${{ steps.daily.outputs.KR }}
+      us: ${{ steps.daily.outputs.US }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: 운영 일봉 누락 확인
+        id: daily
+        run: |
+          pip install 'exchange-calendars>=4.13,<5'
+          for market in KR US; do
+            if python update_snowball_daily.py "$market" --probe; then
+              missing=false
+            else
+              status=$?
+              if [ "$status" -ne 3 ]; then
+                exit "$status"
+              fi
+              missing=true
+            fi
+            echo "$market=$missing" >> "$GITHUB_OUTPUT"
+          done
+
+  recover-kr:
+    needs: check
+    if: needs.check.outputs.kr == 'true'
+    permissions:
+      contents: write
+    uses: ./.github/workflows/snowball_kr_monthly.yml
+    with:
+      daily_only: true
+
+  recover-us:
+    needs: check
+    if: needs.check.outputs.us == 'true'
+    permissions:
+      contents: write
+    uses: ./.github/workflows/snowball_monthly_update.yml
+    with:
+      daily_only: true

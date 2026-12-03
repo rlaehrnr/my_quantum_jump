@@ -5,7 +5,7 @@ from unittest.mock import patch
 
 import pandas as pd
 
-from update_snowball_daily import update_daily_snapshot
+from update_snowball_daily import main, update_daily_snapshot
 from utils.snowball_daily import read_snapshot
 
 
@@ -38,6 +38,33 @@ class UpdateSnowballDailyTests(unittest.TestCase):
             "KR", "2026-12-02 17:21+09:00", lambda *_: self.closes.iloc[:-1], lambda *_: self.closes,
         ))
         self.assertEqual(read_snapshot(self.path).index[-1], self.dates[-1])
+
+    def test_primary_with_hole_in_recent_history_is_retried(self):
+        incomplete = self.closes.drop(self.dates[1])
+        self.assertTrue(self.update(
+            "KR", "2026-12-02 17:21+09:00", lambda *_: incomplete, lambda *_: self.closes,
+        ))
+        self.assertEqual(read_snapshot(self.path)["A"].tolist(), self.closes.tolist())
+
+    def test_incomplete_source_does_not_remove_a_stored_close(self):
+        self.closes.iloc[:-1].to_frame("A").to_csv(self.path, index_label="날짜")
+        stored = self.path.read_bytes()
+        self.assertFalse(self.update(
+            "KR", "2026-12-02 17:21+09:00", lambda *_: self.closes.drop(self.dates[1]),
+        ))
+        self.assertEqual(self.path.read_bytes(), stored)
+
+    def test_readiness_detects_missing_session_even_when_latest_is_present(self):
+        timestamp = pd.Timestamp("2026-12-02 17:21+09:00")
+        with (
+            patch("update_snowball_daily.pd.Timestamp.now", side_effect=timestamp.tz_convert),
+            patch("update_snowball_kr.ALL_TICKERS", ["A"]),
+            patch("sys.argv", ["update_snowball_daily.py", "KR"]),
+        ):
+            self.closes.drop(self.dates[1]).to_frame("A").to_csv(self.path, index_label="날짜")
+            self.assertEqual(main(), 1)
+            self.closes.to_frame("A").to_csv(self.path, index_label="날짜")
+            self.assertEqual(main(), 0)
 
     def test_stale_sources_preserve_previous_csv_and_report_failure(self):
         self.assertTrue(self.update("KR", "2026-12-01 17:21+09:00", lambda *_: self.closes))

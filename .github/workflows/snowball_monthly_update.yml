@@ -8,9 +8,11 @@ on:
       timezone: Asia/Seoul
     - cron: '11 7 1-3 * *'
       timezone: Asia/Seoul
-    # 미국장 마감 뒤 일봉 재시도 (한국시간 화~토).
-    - cron: '37 8 * * 2-6'
-      timezone: Asia/Seoul
+  workflow_call:
+    inputs:
+      daily_only:
+        type: boolean
+        required: true
   workflow_dispatch:
     inputs:
       daily_only:
@@ -30,7 +32,7 @@ jobs:
       contents: write
     env:
       TZ: Asia/Seoul
-      DAILY_ONLY: ${{ inputs.daily_only == true || github.event.schedule == '37 8 * * 2-6' }}
+      DAILY_ONLY: ${{ inputs.daily_only == true }}
 
     steps:
     - name: 1. 저장소 코드 불러오기
