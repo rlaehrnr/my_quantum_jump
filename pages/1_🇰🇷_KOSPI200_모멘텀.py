@@ -71,8 +71,10 @@ def _monthly_status(month):
 tab1, tab2, tab3 = st.tabs(["📅 월별 상세 분석", "🕒 실시간 데일리 순위", "📈 전략 조합 백테스트"])
 
 with tab1:
+    holding_performance = st.container()
+    holding_heading = holding_performance.empty()
     avail_years = sorted(df_master['투자연도'].unique().astype(str), reverse=True)
-    c_y, c_m = st.columns([1.2, 8.8])
+    c_y, c_m = holding_performance.columns([1.2, 8.8])
     with c_y: 
         st.markdown("<div style='margin-bottom: 5px; font-size:0.95rem; font-weight:600;'><b>📅 투자 연도</b></div>", unsafe_allow_html=True)
         selected_year = st.selectbox("투자 연도", avail_years, format_func=lambda x: f"{x}년", key="t1_y", label_visibility="collapsed")
@@ -158,10 +160,9 @@ with tab1:
         with c_r:
             st.dataframe(df_spec_t1.style.apply(apply_korea_styling, highlight_codes=df_spec_t1.head(top_n_s)['종목코드'].tolist(), overlap_codes=overlap_codes, axis=1), use_container_width=True, hide_index=True, column_order=['순위', '통합티커_L', '종목명_L', '1개월(%)', '12개월(%)', '이번달수익률'], column_config=main_cfg)
 
-        st.markdown("---")
         holding_month = pd.Period(target_month_str, freq="M")
-        st.subheader(f"📈 {holding_month.month}월 일별 보유 성과")
-        st.caption("전월 마지막 거래일 종가 대비 · 원화 기준 · 거래비용 미포함")
+        holding_heading.subheader(f"📈 {holding_month.month}월 일별 보유 성과")
+        holding_performance.caption("전월 마지막 거래일 종가 대비 · 원화 기준 · 거래비용 미포함")
         perfect_picks = df_perf_t1.head(top_n_p)
         running_picks = df_spec_t1.head(top_n_s)
         perfect = dict(zip(perfect_picks["종목코드"], perfect_picks["종목명"]))
@@ -181,12 +182,12 @@ with tab1:
                 "현금": {"CASH": "현금"},
                 "인버스": {KOSPI_INVERSE_CODE: KOSPI_INVERSE_NAME},
             }[mkt["defense_asset"]]
-            st.caption("방어월의 주식 전략 탭은 매수를 가정한 성과입니다.")
-            defense_tab, *strategy_tabs = st.tabs(["🛡️ 방어 보유", *strategy_labels])
+            holding_performance.caption("방어월의 주식 전략 탭은 매수를 가정한 성과입니다.")
+            defense_tab, *strategy_tabs = holding_performance.tabs(["🛡️ 방어 보유", *strategy_labels])
             with defense_tab:
                 render_holding_performance("KR", defense, holding_month, "kospi_defense")
         else:
-            strategy_tabs = st.tabs(strategy_labels)
+            strategy_tabs = holding_performance.tabs(strategy_labels)
         for tab, (_, key, holdings, allocation) in zip(strategy_tabs, strategies):
             with tab:
                 if allocation:
@@ -195,6 +196,8 @@ with tab1:
                     render_holding_performance("KR", labels, holding_month, key, weights=holdings)
                 else:
                     render_holding_performance("KR", holdings, holding_month, key)
+
+        holding_performance.markdown("---")
 
         st.markdown("---")
         st.markdown(f"### 🏆 전체 시가총액 순위 <span style='font-size: 0.85rem; color: #9ca3af; font-weight:normal;'>&nbsp;&nbsp;💡 선정일: {base_date}</span>", unsafe_allow_html=True)
