@@ -89,7 +89,7 @@ def build_report(history, result, allocation, smallcap_assets, modeled=None):
             (13, 19, 17, 18, 17, 32, 64), freeze=2)
         asset_tab = sheet("종목별 월간", (
             "전략 월 수익률이 재현 결과와 일치한 코스피·스노우볼 및 소형주 추정에서 확인된 종목입니다.",
-            "종목 수익률·기여도는 원화 기준, 비용 차감 전입니다. 비용을 반영한 합계는 전략별 월간을 확인하세요.",
+            "종목 수익률·기여도는 비용 차감 전 원화 기준입니다. 재현 표시는 종목만 표시하고 성과 칸은 비워 둡니다.",
             "코스피200의 두 공격 바스켓에 공통 편입된 종목은 바스켓별로 표시합니다.",
         ), ("보유월", "전략", "국면·바스켓", "종목코드", "종목명", "전략 내 비중", "전체 비중",
             "종목 월 수익률", "비용 전 조합 기여도"), (13, 19, 17, 14, 31, 16, 14, 17, 21), freeze=2)
@@ -143,7 +143,12 @@ def build_report(history, result, allocation, smallcap_assets, modeled=None):
                     positions = kospi.get(month, ()) if key == "kospi" else snowball.get((key, month), ())
                     source = "전략 계산과 수익률 일치" if positions else "보유 기록 미확인"
 
-                holdings[key] = tuple(dict.fromkeys(item[2] for item in positions))
+                replayed = any(item[0].endswith(" · 재현") for item in positions)
+                if replayed:
+                    source = "전략 재현 · 원화 수익률 미대조"
+                holdings[key] = tuple(dict.fromkeys(
+                    f"{item[2]} (재현)" if replayed else item[2] for item in positions
+                ))
                 strategy_tab.write_datetime(sr, 0, date, month_fmt)
                 strategy_tab.write(sr, 1, LEG_LABELS[key], base)
                 strategy_tab.write_number(sr, 2, weight, pct)
@@ -162,8 +167,9 @@ def build_report(history, result, allocation, smallcap_assets, modeled=None):
                     asset_tab.write_row(ar, 1, (LEG_LABELS[key], regime, str(code), name), base)
                     asset_tab.write_number(ar, 5, share, pct)
                     asset_tab.write_number(ar, 6, weight * share, pct)
-                    asset_tab.write_number(ar, 7, gross, pct)
-                    asset_tab.write_formula(ar, 8, f"=G{ar + 1}*H{ar + 1}", points, weight * share * gross)
+                    if gross is not None:
+                        asset_tab.write_number(ar, 7, gross, pct)
+                        asset_tab.write_formula(ar, 8, f"=G{ar + 1}*H{ar + 1}", points, weight * share * gross)
                     ar += 1
 
             month_tab.set_row(mr, 31)

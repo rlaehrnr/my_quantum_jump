@@ -198,12 +198,17 @@ def snowball_report_assets(returns):
             net = (1 + net) * (1 + fx) - 1
         matched = _matching_months(net, returns[key])
         names = SNOW_HOLDING_NAMES.get(key, {})
-        for month, defensive, positions in replay.loc[matched, ["defensive", "asset_returns"]].itertuples():
+        shown = valid if key == "meritz" else matched
+        for month, defensive, positions in replay.loc[shown, ["defensive", "asset_returns"]].itertuples():
             regime = "방어" if defensive else "공격"
+            confirmed = month in matched
+            if not confirmed:
+                regime += " · 재현"
             items = []
             for ticker, weight, gross in positions:
                 name = "현금" if ticker == "CASH" else names.get(ticker, ticker)
-                items.append((regime, ticker, name, weight, (1 + gross) * (1 + fx[month]) - 1))
+                gross_krw = (1 + gross) * (1 + fx[month]) - 1 if confirmed else None
+                items.append((regime, ticker, name, weight, gross_krw))
             assets[key, month] = items
     return assets
 

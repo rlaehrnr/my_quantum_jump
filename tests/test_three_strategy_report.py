@@ -26,7 +26,9 @@ class ThreeStrategyReportTest(unittest.TestCase):
         small_assets = {"2026-11": [("00104K", "=1+1", 1., .004)]}
         with (
             patch.object(live, "kospi_report_assets", return_value={}),
-            patch.object(live, "snowball_report_assets", return_value={}),
+            patch.object(live, "snowball_report_assets", return_value={
+                ("meritz", "2026-11"): [("방어 · 재현", "TLT", "TLT", 1., None)],
+            }),
         ):
             file = build_report(self.history, self.result, self.allocation, small_assets)
         book = load_workbook(io.BytesIO(file), data_only=True)
@@ -40,11 +42,14 @@ class ThreeStrategyReportTest(unittest.TestCase):
         self.assertEqual(monthly["H6"].value, "=1+1")
         self.assertIn("=1+1", monthly["H6"].comment.text)
         self.assertEqual(monthly["D6"].value, "미확인")
+        self.assertIn("TLT (재현)", monthly["F6"].value)
         detail = list(book["전략별 월간"].values)[5:]
         small_missing = next(row for row in detail if row[0].month == 10 and row[1] == "소형주 퀀트")
         self.assertEqual(small_missing[2:6], (.2, None, 0, "이력 없음 · 현금"))
         self.assertFalse(any(row[1] in {"또 연금", "쏘 연금"} for row in detail))
         assets = list(book["종목별 월간"].values)[5:]
+        self.assertEqual(next(row for row in assets if row[3] == "TLT")[7:9], (None, None))
+        assets = [row for row in assets if row[3] != "TLT"]
         self.assertEqual(assets[0][3:7], ("00104K", "=1+1", 1., .2))
         self.assertAlmostEqual(assets[0][7], .004)
         chart = book["요약"]._charts[0]
@@ -86,7 +91,7 @@ class ThreeStrategyReportTest(unittest.TestCase):
         ):
             assets = live.snowball_report_assets(used)
         self.assertAlmostEqual(assets["meritz", months[0]][0][-1], 1.1025 * 1.01 - 1)
-        self.assertNotIn(("meritz", months[1]), assets)
+        self.assertEqual(assets["meritz", months[1]], [("방어 · 재현", "TLT", "TLT", 1., None)])
         self.assertEqual(assets["ddo_pension", months[0]][0][1], "133690")
 
     def test_kospi_accounts_for_both_baskets_and_filters_mismatched_months(self):
