@@ -25,6 +25,7 @@ KOSPI_CUT = 30
 KOSPI_TIMING_MONTHS = 6
 KOSPI_COST_PCT = .25
 KOSPI_ENSEMBLE_COLUMN = "앙상블 (50:50 전략)"
+LEDGER_RETURN_TOLERANCE = .00005
 SMALLCAP_CASH_NAME = TICKER_NAMES[SMALLCAP_CASH_TICKER]
 KOSPI_DEFENSE = {"금": ("GOLD_KRW", "국내 금"), "현금": ("CASH", "현금"),
                  "인버스": (KOSPI_INVERSE_CODE, KOSPI_INVERSE_NAME)}
@@ -84,7 +85,7 @@ def _kospi_holding_labels(trades, details):
 def _kospi_backtest():
     records = kospi_records()
     if records.empty:
-        return pd.DataFrame(), pd.Series(dtype="object")
+        return pd.DataFrame(), pd.Series(dtype="object"), pd.DataFrame(), pd.DataFrame()
     yrs = records["투자연도"].astype(int)
     output, trades, details = ca.run_backtest_k200(
         records, yrs.min(), yrs.max(), KOSPI_TIMING_MONTHS, True,
@@ -96,26 +97,63 @@ def _kospi_backtest():
     )
     if not output.empty:
         output = output.set_index("투자월")
-    return output, _kospi_holding_labels(trades, details)
+    return output, _kospi_holding_labels(trades, details), trades, details
 
 
 def kospi_results():
     return _kospi_backtest()[0]
 
 
+def _matching_months(replayed, ledger):
+    # 원장에 소수 둘째 자리까지 표시된 월수익률의 반올림 오차를 허용한다.
+    matched = (replayed.reindex(ledger.index) - ledger).abs().le(LEDGER_RETURN_TOLERANCE)
+    return matched.index[matched]
+
+
+def _matched_kospi(returns):
+    results, labels, trades, details = _kospi_backtest()
+    if KOSPI_ENSEMBLE_COLUMN not in results:
+        return labels.iloc[:0], trades.iloc[:0], details.iloc[:0], pd.Series(dtype=float)
+    net = results[KOSPI_ENSEMBLE_COLUMN] / 100
+    months = _matching_months(net, returns)
+    if not trades.empty:
+        trades = trades.loc[trades["투자월"].isin(months)]
+    return labels.reindex(months), trades, details.loc[details["투자월"].isin(months)], net.loc[months]
+
+
 def kospi_monthly_holdings(returns):
     """조합 수익률에 사용한 코스피 월수익률과 같은 백테스트의 보유 내역."""
     if returns.notna().any():
         try:
-            results, labels = _kospi_backtest()
+            return _matched_kospi(returns)[0].reindex(returns.index)
         except (OSError, KeyError, ValueError):
-            return pd.Series(index=returns.index, dtype="object")
-        if KOSPI_ENSEMBLE_COLUMN in results:
-            replay = results[KOSPI_ENSEMBLE_COLUMN].reindex(returns.index) / 100
-            # 원장에 소수 둘째 자리까지 표시된 월수익률의 반올림 오차를 허용한다.
-            matched = (replay - returns).abs().le(0.00005)
-            return labels.reindex(returns.index).where(matched)
+            pass
     return pd.Series(index=returns.index, dtype="object")
+
+
+def kospi_report_assets(returns):
+    _, trades, details, net = _matched_kospi(returns)
+    if details.empty:
+        return {}
+    assets = {}
+    stock_groups = {} if trades.empty else dict(tuple(trades.groupby(["투자월", "전략"])))
+    for month, invested, defense in details[["투자월", "invested", "방어자산"]].itertuples(index=False, name=None):
+        if invested:
+            positions = []
+            for key, label in K200_STOCK_STRATEGIES.items():
+                group = stock_groups.get((month, key))
+                if group is None:
+                    positions.append((label, "CASH", "현금", .5, 0.))
+                    continue
+                weight = .5 / len(group)
+                for code, name, ret in group[["종목코드", "종목명", "수익률(%)"]].itertuples(index=False, name=None):
+                    positions.append((label, code, name if pd.notna(name) else code, weight, ret / 100))
+            assets[month] = positions
+        elif defense in KOSPI_DEFENSE:
+            code, name = KOSPI_DEFENSE[defense]
+            gross = 0. if code == "CASH" else net.loc[month] + KOSPI_COST_PCT * 2 / 100
+            assets[month] = [("방어", code, name, 1., gross)]
+    return assets
 
 
 @st.cache_data(ttl=900, show_spinner=False)
@@ -130,6 +168,44 @@ def snowball_inputs():
         "ddo_pension": (ddo, sb.compute_signals_mamtax(ddo, us)),
         "sso_pension": (sso, sb.compute_signals_ssopen(sso, us)),
     }
+
+
+def _snowball_monthly_backtests():
+    return dict(zip(SNOW, (sb.run_backtest, sb.run_backtest_pension, sb.run_backtest_mamtax, sb.run_backtest_ssopen)))
+
+
+def snowball_report_assets(returns):
+    if not returns.notna().any().any():
+        return {}
+    assets = {}
+    sources = snowball_inputs()
+    for key, backtest in _snowball_monthly_backtests().items():
+        if key not in returns or key not in sources or not returns[key].notna().any():
+            continue
+        replay = backtest(*sources[key], with_attribution=True)
+        if replay.empty:
+            continue
+        replay = replay.set_index("hold_month")
+        net = replay["ret_strategy"]
+        fx = pd.Series(0., index=net.index)
+        if key == "meritz":
+            valid = returns[key].dropna().index.intersection(net.index)
+            if valid.empty:
+                continue
+            months = pd.PeriodIndex(valid, freq="M")
+            quotes = fx_monthly((months[0] - 1).start_time, months[-1].end_time.normalize())
+            fx = quotes.reindex(months).set_axis(valid)
+            net = (1 + net) * (1 + fx) - 1
+        matched = _matching_months(net, returns[key])
+        names = SNOW_HOLDING_NAMES.get(key, {})
+        for month, defensive, positions in replay.loc[matched, ["defensive", "asset_returns"]].itertuples():
+            regime = "방어" if defensive else "공격"
+            items = []
+            for ticker, weight, gross in positions:
+                name = "현금" if ticker == "CASH" else names.get(ticker, ticker)
+                items.append((regime, ticker, name, weight, (1 + gross) * (1 + fx[month]) - 1))
+            assets[key, month] = items
+    return assets
 
 
 @st.cache_data(ttl=900, show_spinner=False)
@@ -264,7 +340,7 @@ def _cash_etf_monthly(months):
         return pd.Series(dtype=float)
 
 
-def smallcap_monthly(dates, sessions):
+def smallcap_monthly(dates, sessions, *, report_assets=None):
     """원장 빈 달의 소형주 가격수익률을 현재 등록 자료로 추정한다."""
     try:
         positions, unread = smallcap_positions()
@@ -280,6 +356,9 @@ def smallcap_monthly(dates, sessions):
         basis = SMALLCAP_CASH_NAME
         result = _cash_etf_monthly(pd.PeriodIndex(dates, freq="M")).dropna()
         result.index = result.index.astype(str)
+        if report_assets is not None:
+            for month, ret in result.items():
+                report_assets[month] = [(SMALLCAP_CASH_TICKER, SMALLCAP_CASH_NAME, 1., ret)]
 
     pending = [month for month in dates if month not in result.index]
     boundaries = {
@@ -289,16 +368,25 @@ def smallcap_monthly(dates, sessions):
     boundaries = {month: (start, end) for month, (start, end) in boundaries.items()
                   if pd.notna(start) and pd.notna(end)}
     if boundaries:
+        names = {}
+        if report_assets is not None and "종목명" in positions:
+            names = dict(zip(positions["종목코드"], positions["종목명"].fillna("")))
         starts, ends = zip(*boundaries.values())
         quotes = load_holding_closes("KR", tickers, min(starts), max(ends)).reindex(columns=tickers)
         for month, (start, end) in boundaries.items():
             close = quotes.reindex([start, end])
             if close.gt(0).to_numpy().all():
-                result.loc[month] = (close.iloc[1] / close.iloc[0] - 1).mean()
+                returns = close.iloc[1] / close.iloc[0] - 1
+                result.loc[month] = returns.mean()
+                if report_assets is not None:
+                    report_assets[month] = [
+                        (code, names.get(code) or TICKER_NAMES.get(code, code), 1. / len(returns), ret)
+                        for code, ret in returns.items()
+                    ]
     return result, basis
 
 
-def extend_history(history, last_closed):
+def extend_history(history, last_closed, *, smallcap_assets=None):
     """달력으로 확정 후보월을 만든 뒤 원장 빈값을 운영 가격으로 채운다."""
     calendar = pd.period_range(pd.Period(VERIFIED_HISTORY_END, freq="M") + 1, last_closed, freq="M")
     dates = calendar.astype(str)
@@ -321,10 +409,9 @@ def extend_history(history, last_closed):
         if KOSPI_ENSEMBLE_COLUMN in engine:
             fill("kospi", engine[KOSPI_ENSEMBLE_COLUMN] / 100)
 
-    funcs = (sb.run_backtest, sb.run_backtest_pension, sb.run_backtest_mamtax, sb.run_backtest_ssopen)
     snow_missing = history.loc[dates, list(SNOW)].isna().any()
     sources = snowball_inputs() if snow_missing.any() else {}
-    for key, backtest in zip(SNOW, funcs):
+    for key, backtest in _snowball_monthly_backtests().items():
         if not snow_missing[key] or key not in sources:
             continue
         bt = backtest(*sources[key])
@@ -341,6 +428,6 @@ def extend_history(history, last_closed):
     missing_small = history.loc[dates, "small"].isna()
     if not missing_small.any():
         return history, {}
-    model, basis = smallcap_monthly(dates[missing_small.to_numpy()], sessions)
+    model, basis = smallcap_monthly(dates[missing_small.to_numpy()], sessions, report_assets=smallcap_assets)
     fill("small", model)
     return history, dict.fromkeys(model.index, basis)

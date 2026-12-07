@@ -14,6 +14,7 @@ from utils.three_strategy import (
 from utils.three_strategy_preferences import (
     HOME_ICON, HOME_TITLE, STRATEGY_PAGES, STRATEGY_TAB_PARAM, current_allocation, save_preferences, share_url,
 )
+from utils.three_strategy_report import build_report
 from utils.three_strategy_store import load_history
 from utils.ui_components import (
     format_trading_date, get_mdd_history, get_monthly_heatmap, inject_custom_css, render_daily_performance,
@@ -146,8 +147,9 @@ def _backtest_result(history, last_closed, allocation):
 def _backtest(allocation):
     st.subheader("📈 백테스트 성과")
     last = str(pd.Period(current_month(), freq="M") - 1)
+    smallcap_assets = {} if allocation.outer[2] > 0 else None
     try:
-        history, smallcap_basis = live.extend_history(load_history(), last)
+        history, smallcap_basis = live.extend_history(load_history(), last, smallcap_assets=smallcap_assets)
     except ValueError as exc:
         st.warning(str(exc))
         return
@@ -184,6 +186,14 @@ def _backtest(allocation):
         st.caption("원장 빈 달의 소형주 수익률은 월말 종가로 추정합니다. "
                    "현재 등록 종목에 동일 비중을 적용하며, 미등록 시 머니마켓 ETF를 사용합니다. "
                    "등록 내역이 바뀌면 추정 수익률도 달라질 수 있습니다.")
+
+    st.download_button(
+        "종합 엑셀 리포트 다운로드",
+        data=lambda: build_report(history, result, allocation, smallcap_assets or {}, modeled),
+        file_name=f"3전략조합_백테스트_{returns.index[-1]}.xlsx",
+        mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        icon=":material/download:", on_click="ignore",
+    )
 
     st.markdown("#### 🗓️ 월별 수익률 히트맵 & MDD TOP 10")
     heatmap, drawdown = st.columns([7.2, 2.8])
