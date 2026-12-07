@@ -35,8 +35,11 @@ class ThreeStrategyReportTest(unittest.TestCase):
         self.assertEqual(monthly["A6"].value.strftime("%Y-%m"), "2026-11")
         for row, (month, expected) in enumerate(self.result["ret"].iloc[::-1].items(), 6):
             self.assertAlmostEqual(monthly[f"B{row}"].value, expected)
-            self.assertAlmostEqual(sum(monthly.cell(row, col).value for col in (3, 4, 5)), expected)
-        self.assertEqual(monthly["F7"].value, .20)
+            self.assertAlmostEqual(sum(monthly.cell(row, col).value for col in (3, 5, 7)), expected)
+        self.assertEqual(monthly["I7"].value, .20)
+        self.assertEqual(monthly["H6"].value, "=1+1")
+        self.assertIn("=1+1", monthly["H6"].comment.text)
+        self.assertEqual(monthly["D6"].value, "미확인")
         detail = list(book["전략별 월간"].values)[5:]
         small_missing = next(row for row in detail if row[0].month == 10 and row[1] == "소형주 퀀트")
         self.assertEqual(small_missing[2:6], (.2, None, 0, "이력 없음 · 현금"))
@@ -45,9 +48,9 @@ class ThreeStrategyReportTest(unittest.TestCase):
         self.assertEqual(assets[0][3:7], ("00104K", "=1+1", 1., .2))
         self.assertAlmostEqual(assets[0][7], .004)
         chart = book["요약"]._charts[0]
-        self.assertEqual(chart.series[0].cat.numRef.f, "'월별 성과'!$K$6:$K$7")
-        self.assertEqual(monthly["K6"].value.strftime("%Y-%m"), "2026-10")
-        self.assertAlmostEqual(monthly["L7"].value, self.result["cum"])
+        self.assertEqual(chart.series[0].cat.numRef.f, "'월별 성과'!$M$6:$M$7")
+        self.assertEqual(monthly["M6"].value.strftime("%Y-%m"), "2026-10")
+        self.assertAlmostEqual(monthly["N7"].value, self.result["cum"])
 
     def test_backtest_section_registers_download_with_the_displayed_snapshot(self):
         positions = live.CurrentHoldings(pd.DataFrame(), pd.DataFrame())
@@ -59,7 +62,7 @@ class ThreeStrategyReportTest(unittest.TestCase):
             patch.object(view, "_read_current", return_value=positions),
             patch.object(live, "kospi_monthly_holdings", return_value=pd.Series(dtype=object)),
             patch.object(view, "build_report", return_value=b"workbook") as builder,
-            patch.object(view.st, "download_button") as download,
+            patch("streamlit.delta_generator.DeltaGenerator.download_button") as download,
         ):
             app = AppTest.from_file("app.py", default_timeout=30).run()
             self.assertFalse(app.exception)

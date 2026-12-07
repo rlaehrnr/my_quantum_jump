@@ -78,10 +78,10 @@ def build_report(history, result, allocation, smallcap_assets, modeled=None):
         ), ("전체 성과", "값", "", "배분", "전체 비중", "", "", "", ""), (19, 17, 3, 19, 14, 15, 15, 15, 15), freeze=0)
         month_tab = sheet("월별 성과", (
             "코스피200·스노우볼·소형주 기여도를 더하면 조합의 월 수익률이 됩니다.",
-            "스노우볼 기여도는 내부 4개 전략의 합계입니다. 상세 비중과 수익률은 전략별 월간에서 볼 수 있습니다.",
+            "보유 종목은 최대 두 개를 표시합니다. 셀 메모에서 전체 목록을, 종목별 월간에서 개별 성과를 확인할 수 있습니다.",
             "이력 없음 현금은 월 수익률이 비어 있어 0%로 반영한 배정 비중입니다.",
-        ), ("보유월", "조합 월 수익률", "코스피200 기여도", "스노우볼 기여도", "소형주 기여도",
-            "이력 없음 현금", "누적 수익률", "월말 낙폭"), (13, 17, 18, 18, 17, 17, 17, 15))
+        ), ("보유월", "조합 월 수익률", "코스피200 기여도", "코스피200 보유", "스노우볼 기여도", "스노우볼 보유", "소형주 기여도", "소형주 보유",
+            "이력 없음 현금", "누적 수익률", "월말 낙폭"), (13, 17, 17, 29, 16, 29, 15, 29, 17, 17, 15), freeze=2)
         strategy_tab = sheet("전략별 월간", (
             "기여도 = 전체 대비 월초 배정 비중 × 전략 월 수익률. 확인 가능한 전략 내부 거래비용은 월 수익률에 포함됩니다.",
             "월 수익률 빈칸은 운용 이력 없음입니다. 보유 기록 미확인은 해당 월의 원장 수익률만 사용했다는 뜻입니다.",
@@ -123,10 +123,11 @@ def build_report(history, result, allocation, smallcap_assets, modeled=None):
         for mr, month in enumerate(returns.index[::-1], HEADER + 1):
             date = pd.Period(month, freq="M").start_time.to_pydatetime()
             month_tab.write_datetime(mr, 0, date, month_fmt)
-            month_tab.write_formula(mr, 1, f"=SUM(C{mr + 1}:E{mr + 1})", primary, returns[month])
-            for col, group in enumerate(GROUP_LEGS, 2):
+            month_tab.write_formula(mr, 1, f"=SUM(C{mr + 1},E{mr + 1},G{mr + 1})", primary, returns[month])
+            holdings = {}
+            for col, group in zip((2, 4, 6), GROUP_LEGS):
                 month_tab.write_number(mr, col, contribution.loc[month].reindex(group).sum(), points)
-            for col, value in enumerate((cash_share[month], result["equity"][month] - 1, result["dd"][month]), 5):
+            for col, value in enumerate((cash_share[month], result["equity"][month] - 1, result["dd"][month]), 8):
                 month_tab.write_number(mr, col, value, pct)
 
             for key, weight in weights.items():
@@ -142,6 +143,7 @@ def build_report(history, result, allocation, smallcap_assets, modeled=None):
                     positions = kospi.get(month, ()) if key == "kospi" else snowball.get((key, month), ())
                     source = "전략 계산과 수익률 일치" if positions else "보유 기록 미확인"
 
+                holdings[key] = tuple(dict.fromkeys(item[2] for item in positions))
                 strategy_tab.write_datetime(sr, 0, date, month_fmt)
                 strategy_tab.write(sr, 1, LEG_LABELS[key], base)
                 strategy_tab.write_number(sr, 2, weight, pct)
@@ -149,7 +151,7 @@ def build_report(history, result, allocation, smallcap_assets, modeled=None):
                     strategy_tab.write_number(sr, 3, value, pct)
                 strategy_tab.write_formula(sr, 4, f"=C{sr + 1}*D{sr + 1}", points, contribution.at[month, key])
                 strategy_tab.write(sr, 5, source, base)
-                names = ", ".join(dict.fromkeys(item[2] for item in positions))
+                names = ", ".join(holdings[key])
                 if len(names) > 55:
                     names = f"{names[:52]}…"
                 strategy_tab.write(sr, 6, names or "보유 기록 미확인", base)
@@ -164,14 +166,32 @@ def build_report(history, result, allocation, smallcap_assets, modeled=None):
                     asset_tab.write_formula(ar, 8, f"=G{ar + 1}*H{ar + 1}", points, weight * share * gross)
                     ar += 1
 
-        for tab, last, columns, start, end in (
-            (month_tab, HEADER + len(returns), 8, 1, 4),
-            (strategy_tab, sr - 1, 7, 3, 4),
-            (asset_tab, ar - 1, 9, 7, 8),
+            month_tab.set_row(mr, 31)
+            for col, group in zip((3, 5, 7), GROUP_LEGS):
+                active = [key for key in group if key in holdings]
+                names = list(dict.fromkeys(name for key in active for name in holdings[key]))
+                missing = [key for key in active if not holdings[key]]
+                label = " · ".join(names[:2])
+                if len(names) > 2:
+                    label += f" 외 {len(names) - 2}종"
+                if missing and names:
+                    label += " · 일부 미확인"
+                month_tab.write(mr, col, label or ("미확인" if active else "배정 없음"), note)
+                if names:
+                    details = "\n".join(
+                        f"{LEG_LABELS[key]}  {', '.join(holdings[key]) or '보유 기록 미확인'}"
+                        for key in active
+                    )
+                    month_tab.write_comment(mr, col, details, {"width": 430, "height": 150})
+
+        for tab, last, columns, color_columns in (
+            (month_tab, HEADER + len(returns), 11, (1, 2, 4, 6)),
+            (strategy_tab, sr - 1, 7, (3, 4)),
+            (asset_tab, ar - 1, 9, (7, 8)),
         ):
             tab.autofilter(HEADER, 0, last, columns - 1)
             if last > HEADER:
-                for col in range(start, end + 1):
+                for col in color_columns:
                     tab.conditional_format(HEADER + 1, col, last, col, {
                         "type": "3_color_scale", "min_color": "#F7D8DB", "mid_color": "#FFFFFF",
                         "mid_type": "num", "mid_value": 0, "max_color": "#CDE9E2",
@@ -180,7 +200,7 @@ def build_report(history, result, allocation, smallcap_assets, modeled=None):
                                        {"type": "formula", "criteria": "=MOD(ROW(),2)=0", "format": table})
 
         # 표는 최신월부터 읽고, 차트는 과거에서 최근으로 읽는다.
-        chart_col = 10
+        chart_col = 12
         month_tab.set_column(chart_col, chart_col + 1, None, None, {"hidden": True})
         for row, (month, equity) in enumerate(result["equity"].items(), HEADER + 1):
             date = pd.Period(month, freq="M").start_time.to_pydatetime()
