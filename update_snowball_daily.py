@@ -49,6 +49,9 @@ def _write_daily_snapshot(market, tickers, fetchers):
     path = SNAPSHOTS[market]
     previous = read_snapshot(path).loc[start:cutoff]
     updated = {}
+    # 공급처가 실제로 준 마지막 종가. '아직 게시 전'과 '우리 코드가 못 받음'을
+    # 로그에서 구분하려고 남긴다 (2026-12-17 추가).
+    published = {}
     for ticker in tickers:
         old = previous[ticker].dropna() if ticker in previous else pd.Series(dtype=float)
         old_recent = sessions.intersection(old.index)
@@ -61,6 +64,8 @@ def _write_daily_snapshot(market, tickers, fetchers):
                 close = close.loc[start:cutoff].dropna().sort_index()
                 close = close[close.between(0, float("inf"), inclusive="neither")]
                 if cutoff not in close.index:
+                    if not close.empty:
+                        published[ticker] = max(published.get(ticker, close.index[-1]), close.index[-1])
                     continue
                 if not old.empty and close.index[0] > old.index[0]:
                     continue
@@ -82,6 +87,9 @@ def _write_daily_snapshot(market, tickers, fetchers):
         waiting = missing_recent_closes(previous, tickers, sessions)
         for session, tickers_waiting in waiting.items():
             print(f"::warning::{market} {session.date()} 종가 대기: {', '.join(tickers_waiting)}")
+        if published:
+            newest = max(published.values())
+            print(f"::warning::{market} 공급처가 마지막으로 준 종가 {newest.date()} ({len(published)}종) — 아직 게시 전")
         return not waiting
     data = pd.concat([pd.DataFrame(updated), previous.reindex(columns=missing)], axis=1, sort=False)
     data = data.reindex(columns=tickers).sort_index().dropna(how="all")

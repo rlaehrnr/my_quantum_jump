@@ -241,7 +241,7 @@ def select_dividend_monthly_observations(raw_series, completed_through):
 
     selected = {}
     for month, values in s.groupby(s.index.to_period('M'), sort=True):
-        weekday_values = values[values.index.dayofweek < 5]
+        weekday_values = values[values.index.day_of_week < 5]
         # 같은 달에 거래일 값이 있으면 달력 월말 추정치보다 그것을 쓴다.
         chosen = weekday_values.iloc[-1] if not weekday_values.empty else values.iloc[-1]
         selected[month] = chosen

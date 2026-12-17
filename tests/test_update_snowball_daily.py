@@ -1,3 +1,5 @@
+import contextlib
+import io
 import tempfile
 import unittest
 from pathlib import Path
@@ -65,6 +67,14 @@ class UpdateSnowballDailyTests(unittest.TestCase):
             self.assertEqual(main(), 1)
             self.closes.to_frame("A").to_csv(self.path, index_label="날짜")
             self.assertEqual(main(), 0)
+
+    def test_waiting_log_reports_the_last_close_the_sources_gave(self):
+        buffer = io.StringIO()
+        with contextlib.redirect_stdout(buffer):
+            self.assertFalse(self.update(
+                "KR", "2026-12-02 17:21+09:00", lambda *_: self.closes.iloc[:-1],
+            ))
+        self.assertIn("공급처가 마지막으로 준 종가 2026-12-01 (1종)", buffer.getvalue())
 
     def test_stale_sources_preserve_previous_csv_and_report_failure(self):
         self.assertTrue(self.update("KR", "2026-12-01 17:21+09:00", lambda *_: self.closes))
