@@ -16,24 +16,31 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 FDR_CACHE_BASE = "https://raw.githubusercontent.com/FinanceData/fdr_krx_data_cache/refs/heads/master/data/listing/krx"
 _MARKET_ID = {'KOSPI': 'STK', 'KOSDAQ': 'KSQ', 'KONEX': 'KNX'}
 
+def _read_valid_listing(day):
+    """같은 날의 완결된 양 시장 리스팅인지 검사한다. 휴장일에도 빈 시세 CSV가 생성될 수 있다."""
+    day = pd.Timestamp(day).normalize()
+    if day.weekday() >= 5:
+        return None
+    url = f"{FDR_CACHE_BASE}/{day:%Y-%m-%d}.csv"
+    try:
+        df = pd.read_csv(url, index_col=0, dtype={'Code': str, 'MarketId': str})
+        cap = pd.to_numeric(df['Marcap'], errors='coerce')
+        close = pd.to_numeric(df['Close'], errors='coerce')
+        valid = cap.gt(0) & close.gt(0) & df['Code'].str.endswith('0', na=False)
+        # 두 시장의 대상 시총 상위 200/150개를 구성할 수 있는 완결 자료만 사용한다.
+        if ((df['MarketId'].eq('STK') & valid).sum() < 200
+                or (df['MarketId'].eq('KSQ') & valid).sum() < 150):
+            return None
+        return df
+    except (OSError, ValueError, KeyError, AttributeError):
+        return None
+
+
 def fetch_krx_listing(market, ref_date_str):
-    base = pd.to_datetime(str(ref_date_str).replace('-', ''), format='%Y%m%d')
-    df = None
-    used_day = None
-    for back in range(0, 11):  # 캐시 파일이 빈 날짜면 최대 10일 거슬러 올라감
-        day = (base - pd.Timedelta(days=back)).strftime('%Y-%m-%d')
-        url = f"{FDR_CACHE_BASE}/{day}.csv"
-        try:
-            tmp = pd.read_csv(url, index_col=0, dtype={'Code': str, 'MarketId': str})
-        except Exception:
-            tmp = None
-        if tmp is not None and not tmp.empty:
-            df, used_day = tmp, day
-            break
+    # 기준일 결정 뒤에 다른 날짜로 각각 폴백하면 종가와 시총 기준일이 섞인다.
+    df = _read_valid_listing(ref_date_str)
     if df is None:
-        raise RuntimeError(f"KRX 리스팅 캐시 조회 실패 (기준일 {ref_date_str} 부근 파일 없음)")
-    if used_day != base.strftime('%Y-%m-%d'):
-        print(f"   ↳ {market}: {ref_date_str} 캐시 없음 → {used_day} 사용")
+        raise RuntimeError(f"KRX 리스팅 캐시 조회 실패 (확정 기준일 {ref_date_str})")
     df = df[df['MarketId'] == _MARKET_ID[market]].copy()
     return pd.DataFrame({
         'Code': df['Code'].astype(str).str.zfill(6),
@@ -42,28 +49,18 @@ def fetch_krx_listing(market, ref_date_str):
         'Close': pd.to_numeric(df['Close'], errors='coerce').fillna(0.0),
     })
 
-# ==========================================
-# 🇰🇷 한국 시장 유효 영업일 추출 (KRX 리스팅 캐시 기준)
-# KS11 지수 조회는 종목별 주가보다 늦게 갱신될 수 있어 기준일과 실제 가격일이
-# 달라졌다. 종목 풀을 만드는 것과 같은 KRX 캐시에서 최신 영업일을 구한다.
-# ==========================================
+
 def get_last_business_day_kr():
     now = datetime.today()
     base = pd.Timestamp(now).normalize()
-    # 장중에도 당일 캐시 파일이 생기지만 아직 완결된 일봉이 아니다.
-    # 종가 확정과 캐시 반영 여유를 두고 16시 전에는 전 영업일부터 찾는다.
+    # 장중에는 당일 캐시가 있어도 확정 종가가 아니므로 전 영업일부터 검사.
     if now.hour < 16:
         base -= pd.Timedelta(days=1)
     for back in range(0, 11):
         day = (base - pd.Timedelta(days=back)).strftime('%Y-%m-%d')
-        url = f"{FDR_CACHE_BASE}/{day}.csv"
-        try:
-            sample = pd.read_csv(url, nrows=1)
-        except Exception:
-            continue
-        if not sample.empty:
+        if _read_valid_listing(day) is not None:
             return day
-    raise RuntimeError(f"KRX 영업일 조회 실패 (기준일 {base.strftime('%Y-%m-%d')} 부근 파일 없음)")
+    raise RuntimeError(f"KRX 영업일 조회 실패 (기준일 {base:%Y-%m-%d} 부근 정상 캐시 없음)")
 
 def get_end_of_month(dt, months_ago):
     first_of_current = dt.replace(day=1)
