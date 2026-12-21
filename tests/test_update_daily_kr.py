@@ -13,6 +13,16 @@ class FixedDateTime(datetime):
         return cls(2026, 9, 29, 9, 41)
 
 
+def listing(valid=True):
+    return pd.DataFrame({
+        "Code": [f"{n * 10:06d}" for n in range(350)],
+        "Name": ["종목"] * 350,
+        "MarketId": ["STK"] * 200 + ["KSQ"] * 150,
+        "Marcap": [1_000_000 if valid else None] * 350,
+        "Close": [100.0 if valid else "-"] * 350,
+    })
+
+
 class LastBusinessDayTests(unittest.TestCase):
     def test_ignores_intraday_krx_cache_even_when_ks11_is_stale(self):
         stale_index = pd.DataFrame(
@@ -22,7 +32,7 @@ class LastBusinessDayTests(unittest.TestCase):
 
         def read_cache(url, *args, **kwargs):
             if url.endswith(("/2026-09-29.csv", "/2026-09-28.csv")):
-                return pd.DataFrame({"Code": ["005930"], "MarketId": ["STK"]})
+                return listing()
             raise AssertionError(f"예상하지 않은 캐시 조회: {url}")
 
         with (
@@ -33,6 +43,39 @@ class LastBusinessDayTests(unittest.TestCase):
             actual = update_daily_kr.get_last_business_day_kr()
 
         self.assertEqual("2026-09-28", actual)
+
+
+    def test_skips_weekend_and_nonempty_invalid_listing(self):
+        class Monday(datetime):
+            @classmethod
+            def today(cls):
+                return cls(2026, 12, 21, 18, 43)
+
+        def read_cache(url, *args, **kwargs):
+            if url.endswith("/2026-12-21.csv"):
+                return listing(False)
+            if url.endswith("/2026-12-18.csv"):
+                return listing()
+            raise AssertionError(f"주말은 조회하지 않아야 함: {url}")
+
+        with (
+            patch.object(update_daily_kr, "datetime", Monday),
+            patch.object(update_daily_kr.pd, "read_csv", side_effect=read_cache),
+        ):
+            self.assertEqual("2026-12-18", update_daily_kr.get_last_business_day_kr())
+
+    def test_rejects_invalid_exact_listing_without_falling_back(self):
+        with patch.object(update_daily_kr.pd, "read_csv", return_value=listing(False)) as read:
+            with self.assertRaises(RuntimeError):
+                update_daily_kr.fetch_krx_listing("KOSPI", "2026-12-21")
+        self.assertEqual(1, read.call_count)
+
+    def test_preserves_valid_market_listing(self):
+        with patch.object(update_daily_kr.pd, "read_csv", return_value=listing()):
+            df = update_daily_kr.fetch_krx_listing("KOSPI", "2026-12-18")
+        self.assertEqual(200, len(df))
+        self.assertTrue(df["Marcap"].gt(0).all())
+
 
 
 class ProcessTickerTests(unittest.TestCase):
