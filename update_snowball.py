@@ -64,6 +64,13 @@ ADJUSTED_TICKERS = set(ALL_TICKERS)
 DEFAULT_START = '2005-01-01'
 EARLY_START = {'QQQ': '1990-01-01', 'SPY': '1990-01-01'}
 
+# 일봉 대체 공급처. yfinance 일봉이 실제 거래일을 null 행으로 돌려줄 때(2026-12-22
+# 미국 전 종목) 그 거래일 종가만 채운다. 페이지 안 표의 'a'열(수정종가)을 쓴다.
+STOCKANALYSIS_HISTORY_URL = 'https://stockanalysis.com/etf/{ticker}/history/'
+# 대체 공급처 값은 기본 공급처와 겹치는 날의 값이 이 오차 안에서 같을 때만 받는다.
+# 두 곳의 배당 조정 방식이 다르면 배당락 이전 구간이 0.4% 넘게 어긋난다.
+STOCKANALYSIS_MATCH_TOLERANCE = 0.0005
+
 
 # ==========================================
 # ETF 월봉 수집
@@ -114,6 +121,125 @@ def fetch_etf_yfinance(ticker, start='2005-01-01', adjusted=False, *, daily=Fals
         return close.dropna()
     monthly = close.resample('ME').last().dropna()
     return monthly
+
+
+def _bracket_slice(text, start):
+    """text[start]가 '['일 때 짝이 맞는 ']'까지 자른다."""
+    depth = 0
+    for i in range(start, len(text)):
+        if text[i] == '[':
+            depth += 1
+        elif text[i] == ']':
+            depth -= 1
+            if depth == 0:
+                return text[start:i + 1]
+    return None
+
+
+def parse_stockanalysis_history(html):
+    """stockanalysis.com ETF 시세 페이지의 내장 표를 일별 (수정)종가로 읽는다.
+
+    페이지에는 {cols:["t",...,"a","v"],v:[[날짜...],[시가...],...]} 형태의
+    JSON이 들어 있다. 'a'(수정종가)가 없으면 'c'(종가)를 쓴다 — 최근 구간은
+    두 값이 같다. 읽지 못하면 None.
+    """
+    import json
+    start = html.find('cols:["t"')
+    if start < 0:
+        return None
+    cols_json = _bracket_slice(html, html.find('[', start))
+    v_key = html.find('v:[', start + len(cols_json or ''))
+    if cols_json is None or v_key < 0:
+        return None
+    v_json = _bracket_slice(html, html.find('[', v_key))
+    if v_json is None:
+        return None
+    try:
+        cols = json.loads(cols_json)
+        values = json.loads(v_json)
+    except (ValueError, TypeError):
+        return None
+    if len(cols) != len(values) or 't' not in cols:
+        return None
+    table = dict(zip(cols, values))
+    prices = table.get('a', table.get('c'))
+    if prices is None:
+        return None
+    dates = pd.to_datetime(pd.Series(table['t']), errors='coerce')
+    series = pd.Series(pd.to_numeric(pd.Series(prices), errors='coerce').values, index=dates)
+    series = series.dropna()
+    series = series[series > 0]
+    return series[~series.index.duplicated(keep='last')].sort_index()
+
+
+def fetch_etf_stockanalysis_daily(ticker, start='2005-01-01'):
+    """stockanalysis.com 과거 시세 페이지에서 일별 수정종가를 읽는다."""
+    html = _http_get(STOCKANALYSIS_HISTORY_URL.format(ticker=ticker.lower()), timeout=20)
+    series = parse_stockanalysis_history(html)
+    if series is None or series.empty:
+        return None
+    series = series.loc[pd.Timestamp(start):]
+    return series if not series.empty else None
+
+
+def fill_missing_daily(primary, alternative, tolerance=STOCKANALYSIS_MATCH_TOLERANCE):
+    """기본 공급처가 비운 날짜만 대체 공급처 값으로 메운다.
+
+    한 공급처의 시계열을 통째로 바꾸면 배당 조정 방식 차이로 배당락 구간이
+    어긋난다. 그래서 비어 있는 날짜만, 그리고 그 날 바로 앞뒤의 겹치는 날 값이
+    기본 공급처와 일치할 때만 채운다.
+    """
+    if primary is None or len(primary) == 0 or alternative is None or len(alternative) == 0:
+        return primary
+    merged = primary.copy()
+    common = merged.index.intersection(alternative.index).sort_values()
+    if common.empty:
+        return merged
+
+    def agrees(day):
+        return abs(float(alternative[day]) / float(merged[day]) - 1) <= tolerance
+
+    filled = []
+    for day in alternative.index:
+        if day in merged.index:
+            continue
+        before = common[common < day]
+        after = common[common > day]
+        refs = ([before[-1]] if len(before) else []) + ([after[0]] if len(after) else [])
+        if not refs or not all(agrees(day_ref) for day_ref in refs):
+            continue
+        merged.loc[day] = float(alternative[day])
+        filled.append(day)
+    if filled:
+        print(f"  일봉 {len(filled)}일 대체 공급처(stockanalysis)로 보완: "
+              f"{', '.join(day.date().isoformat() for day in filled)}")
+    return merged.sort_index()
+
+
+def fetch_etf_us_daily(ticker, start='2005-01-01', adjusted=True):
+    """미국 일봉: yfinance 우선, 최근 3거래일이 비면 stockanalysis 값으로 메운다.
+
+    yfinance 일봉이 실제 거래일에 null 행을 돌려주면(2026-12-22) auto_adjust
+    종가는 그 날을 빼고 돌아온다. 그럴 때만 대체 공급처를 조회한다.
+    """
+    from update_snowball_daily import recent_closed_sessions
+
+    try:
+        primary = fetch_etf_yfinance(ticker, start=start, adjusted=adjusted, daily=True)
+    except Exception as exc:
+        print(f"  ⚠️ {ticker}: yfinance 일봉 실패 ({type(exc).__name__}) → stockanalysis 확인")
+        primary = None
+    sessions = recent_closed_sessions("US", pd.Timestamp.now(tz="UTC"))
+    if primary is not None and sessions.isin(primary.index).all():
+        return primary
+    try:
+        alternative = fetch_etf_stockanalysis_daily(ticker, start=start)
+    except Exception as exc:
+        print(f"  ⚠️ {ticker}: stockanalysis 대체 조회 실패 ({type(exc).__name__})")
+        alternative = None
+    if primary is None or len(primary) == 0:
+        return alternative
+    return fill_missing_daily(primary, alternative)
 
 
 def fetch_etf(ticker):
@@ -492,7 +618,7 @@ def update_us_daily():
     from update_snowball_daily import update_daily_snapshot
 
     return update_daily_snapshot("US", ALL_TICKERS, (
-        partial(fetch_etf_yfinance, adjusted=True, daily=True),
+        partial(fetch_etf_us_daily, adjusted=True),
         partial(fetch_etf_fdr, adjusted=True, daily=True),
     ))
 
