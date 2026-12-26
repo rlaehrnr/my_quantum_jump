@@ -1,501 +1,501 @@
 ﻿기준일,시장,종목명,종목코드,시가총액,종가,1개월(%),3개월(%),6개월(%),12개월(%)
-2026-12-24,NASDAQ,Alphabet Inc. Class A Common Stock,GOOGL,3380358.2,,,,,
-2026-12-24,NASDAQ,Amazon.com Inc. Common Stock,AMZN,2747834.7,,,,,
-2026-12-24,NASDAQ,NVIDIA Corporation Common Stock,NVDA,3626809.0,,,,,
-2026-12-24,NASDAQ,Microsoft Corporation Common Stock,MSFT,3660000.0,,,,,
-2026-12-24,NASDAQ,Apple Inc. Common Stock,AAPL,5210368.5,,,,,
-2026-12-24,NASDAQ,Space Exploration Technologies Corp. Class A Common Stock,SPCX,1814294.3,,,,,0.0
-2026-12-24,NYSE,Taiwan Semiconductor Manufacturing Company Ltd.,TSM,1834311.2,,,,,
-2026-12-24,NASDAQ,Tesla Inc. Common Stock,TSLA,1581103.2,,,,,
-2026-12-24,NASDAQ,Broadcom Inc. Common Stock,AVGO,1490995.6,,,,,
-2026-12-24,NASDAQ,Meta Platforms Inc. Class A Common Stock,META,1607773.5,,,,,
-2026-12-24,NASDAQ,Anthropic PBC Class A Common Stock,ANT,1214620.7,,,0.0,0.0,0.0
-2026-12-24,NYSE,Eli Lilly and Company Common Stock,LLY,1312094.7,,,,,
-2026-12-24,NASDAQ,Walmart Inc. Common Stock,WMT,1056219.6,,,,,
-2026-12-24,NYSE,JP Morgan Chase & Co. Common Stock,JPM,858717.9,,,,,
-2026-12-24,NYSE,Visa Inc.,V,776963.0,,,,,
-2026-12-24,NASDAQ,Micron Technology Inc. Common Stock,MU,732831.9,,,,,
-2026-12-24,NASDAQ,Advanced Micro Devices Inc. Common Stock,AMD,703173.0,,,,,
-2026-12-24,NYSE,Johnson & Johnson Common Stock,JNJ,664369.5,,,,,
-2026-12-24,NYSE,ExxonMobil Holdings Corporation Common Stock,XOM,654390.9,,,,,
-2026-12-24,NYSE,Mastercard Incorporated Common Stock,MA,581963.1,,,,,
-2026-12-24,NYSE,AbbVie Inc. Common Stock,ABBV,516126.3,,,,,
-2026-12-24,NASDAQ,ASML Holding N.V. New York Registry Shares,ASML,510994.4,,,,,
-2026-12-24,NASDAQ,Costco Wholesale Corporation Common Stock,COST,486471.8,,,,,
-2026-12-24,NYSE,Coca-Cola Company (The) Common Stock,KO,419564.5,,,,,
-2026-12-24,NYSE,Chevron Corporation Common Stock,CVX,417848.7,,,,,
-2026-12-24,NASDAQ,SK hynix Inc. American Depositary Shares,SKHY,870994.3,,,,0.0,0.0
-2026-12-24,NYSE,Berkshire Hathaway Inc.,BRK-A,1284031.1,,,,,
-2026-12-24,NASDAQ,Palantir Technologies Inc. Class A Common Stock,PLTR,414843.2,,,,,
-2026-12-24,NYSE,Procter & Gamble Company (The) Common Stock,PG,400976.5,,,,,
-2026-12-24,NASDAQ,Cisco Systems Inc. Common Stock (DE),CSCO,382575.2,,,,,
-2026-12-24,NYSE,Home Depot Inc. (The) Common Stock,HD,361621.7,,,,,
-2026-12-24,NYSE,Merck & Company Inc. Common Stock (new),MRK,348659.7,,,,,
-2026-12-24,NYSE,Bank of America Corporation Common Stock,BAC,339007.3,,,,,
-2026-12-24,NYSE,Oracle Corporation Common Stock,ORCL,324779.5,,,,,
-2026-12-24,NYSE,GE Aerospace Common Stock,GE,335074.7,,,,,
-2026-12-24,NYSE,UnitedHealth Group Incorporated Common Stock (DE),UNH,315624.0,,,,,
-2026-12-24,NASDAQ,Intel Corporation Common Stock,INTC,305081.0,,,,,
-2026-12-24,NASDAQ,Palo Alto Networks Inc. Common Stock,PANW,301110.0,,,,,
-2026-12-24,NYSE,Novartis AG Common Stock,NVS,294122.5,,,,,
-2026-12-24,NYSE,Philip Morris International Inc Common Stock,PM,292887.0,,,,,
-2026-12-24,NYSE,HSBC Holdings plc. Common Stock,HSBC,286168.8,,,,,
-2026-12-24,NYSE,AstraZeneca PLC Ordinary Shares,AZN,284791.1,,,,,
-2026-12-24,NYSE,Toyota Motor Corporation Common Stock,TM,279877.6,,,,,
-2026-12-24,NYSE,Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares),SHEL,269731.0,,,,,
-2026-12-24,NYSE,RTX Corporation Common Stock,RTX,267850.5,,,,,
-2026-12-24,NYSE,Morgan Stanley Common Stock,MS,267677.6,,,,,
-2026-12-24,NYSE,SAP  SE ADS,SAP,262617.3,,,,,
-2026-12-24,NYSE,Royal Bank Of Canada Common Stock,RY,262031.0,,,,,
-2026-12-24,NASDAQ,Texas Instruments Incorporated Common Stock,TXN,257546.2,,,,,
-2026-12-24,NYSE,Caterpillar Inc. Common Stock,CAT,257685.0,,,,,
-2026-12-24,NASDAQ,Applied Materials Inc. Common Stock,AMAT,255570.1,,,,,
-2026-12-24,NASDAQ,Amgen Inc. Common Stock,AMGN,256435.3,,,,,
-2026-12-24,NYSE,Thermo Fisher Scientific Inc Common Stock,TMO,253032.7,,,,,
-2026-12-24,NASDAQ,Netflix Inc. Common Stock,NFLX,250198.4,,,,,
-2026-12-24,NYSE,Wells Fargo & Company Common Stock,WFC,247232.4,,,,,
-2026-12-24,NASDAQ,Linde plc Ordinary Shares,LIN,244512.6,,,,,
-2026-12-24,NASDAQ,Lam Research Corporation Common Stock,LRCX,240702.8,,,,,
-2026-12-24,NYSE,Goldman Sachs Group Inc. (The) Common Stock,GS,234555.0,,,,,
-2026-12-24,NYSE,International Business Machines Corporation Common Stock,IBM,234550.6,,,,,
-2026-12-24,NASDAQ,CrowdStrike Holdings Inc. Class A Common Stock,CRWD,223845.6,,,,,
-2026-12-24,NYSE,Mitsubishi UFJ Financial Group Inc. Common Stock,MUFG,225914.1,,,,,
-2026-12-24,NYSE,Arista Networks Inc. Common Stock,ANET,221044.9,,,,,
-2026-12-24,NASDAQ,Gilead Sciences Inc. Common Stock,GILD,219539.9,,,,,
-2026-12-24,NYSE,Comcast Holdings ZONES,CCZ,218812.3,,,,,
-2026-12-24,NYSE,Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share,BABA,217490.8,,,,,
-2026-12-24,NYSE,American Express Company Common Stock,AXP,212176.1,,,,,
-2026-12-24,NYSE,Walt Disney Company (The) Common Stock,DIS,217739.6,,,,,
-2026-12-24,NYSE,Dell Technologies Inc. Class C Common Stock,DELL,201527.2,,,,,
-2026-12-24,NYSE,Coca Cola Femsa S.A.B. de C.V.  American Depositary Shares each representing 10 Units (each Unit consists of 3 Series B Shares and 5 Series L Shares),KOF,200898.4,,,,,
-2026-12-24,NYSE,McDonald's Corporation Common Stock,MCD,199588.9,,,,,
-2026-12-24,NASDAQ,PepsiCo Inc. Common Stock,PEP,199324.8,,,,,
-2026-12-24,NYSE,GE Vernova Inc. Common Stock,GEV,195172.9,,,,,
-2026-12-24,NASDAQ,QUALCOMM Incorporated Common Stock,QCOM,191818.9,,,,,
-2026-12-24,NYSE,Citigroup Inc. Common Stock,C,191539.7,,,,,
-2026-12-24,NYSE,Toronto Dominion Bank (The) Common Stock,TD,190913.0,,,,,
-2026-12-24,NYSE,TotalEnergies SE Ordinary Shares,TTE,187465.6,,,,,
-2026-12-24,NYSE,BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares),BHP,187453.8,,,,,
-2026-12-24,NYSE,Abbott Laboratories Common Stock,ABT,187292.2,,,,,
-2026-12-24,NYSE,Amphenol Corporation Common Stock,APH,185737.8,,,,,
-2026-12-24,NASDAQ,KLA Corporation Common Stock,KLAC,183535.3,,,,,
-2026-12-24,NYSE,Welltower Inc. Common Stock,WELL,183255.7,,,,,
-2026-12-24,NASDAQ,Arm Holdings plc American Depositary Shares,ARM,182560.0,,,,,
-2026-12-24,NASDAQ,Shopify Inc. Class A Subordinate Voting Shares,SHOP,182403.1,,,,,
-2026-12-24,NYSE,Novo Nordisk A/S Common Stock,NVO,182120.8,,,,,
-2026-12-24,NYSE,BlackRock Inc. Common Stock,BLK,180487.0,,,,,
-2026-12-24,NASDAQ,T-Mobile US Inc. Common Stock,TMUS,180277.6,,,,,
-2026-12-24,NYSE,Union Pacific Corporation Common Stock,UNP,177229.2,,,,,
-2026-12-24,NYSE,NextEra Energy Inc. Common Stock,NEE,178218.6,,,,,
-2026-12-24,NYSE,Verizon Communications Inc. Common Stock,VZ,197365.8,,,,,
-2026-12-24,NYSE,Banco Santander S.A. Sponsored ADR (Spain),SAN,172393.8,,,,,
-2026-12-24,NYSE,Deere & Company Common Stock,DE,176507.6,,,,,
-2026-12-24,NYSE,Williams Companies Inc. (The) Common Stock,WMB,170747.6,,,,,
-2026-12-24,NASDAQ,Analog Devices Inc. Common Stock,ADI,167006.0,,,,,
-2026-12-24,NYSE,Sony Group Corporation American Depositary Shares,SONY,164824.1,,,,,
-2026-12-24,NYSE,Salesforce Inc. Common Stock,CRM,163303.8,,,,,
-2026-12-24,NYSE,Charles Schwab Corporation (The) Common Stock,SCHW,162641.7,,,,,
-2026-12-24,NYSE,Pfizer Inc. Common Stock,PFE,162673.8,,,,,
-2026-12-24,NYSE,Accenture plc Class A Ordinary Shares (Ireland),ACN,161864.4,,,,,
-2026-12-24,NYSE,ConocoPhillips Common Stock,COP,161767.1,,,,,
-2026-12-24,NYSE,Danaher Corporation Common Stock,DHR,161094.5,,,,,
-2026-12-24,NYSE,AT&T Inc.,T,156555.6,,,,,
-2026-12-24,NYSE,Anheuser-Busch Inbev SA Sponsored ADR (Belgium),BUD,154832.2,,,,,
-2026-12-24,NYSE,TJX Companies Inc. (The) Common Stock,TJX,158220.3,,,,,
-2026-12-24,NASDAQ,Intuitive Surgical Inc. Common Stock,ISRG,149119.2,,,,,
-2026-12-24,NYSE,Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan),SMFG,147198.7,,,,,
-2026-12-24,NYSE,HDFC Bank Limited Common Stock,HDB,146493.6,,,,,
-2026-12-24,NYSE,Chubb Limited  Common Stock,CB,145625.7,,,,,
-2026-12-24,NYSE,Unilever PLC American Depositary Shares (each representing One Ordinary Share),UL,143068.9,,,,,
-2026-12-24,NYSE,UBS Group AG Registered Ordinary Shares,UBS,141609.8,,,,,
-2026-12-24,NYSE,Lockheed Martin Corporation Common Stock,LMT,140051.2,,,,,
-2026-12-24,NYSE,Progressive Corporation (The) Common Stock,PGR,138612.4,,,,,
-2026-12-24,NYSE,Uber Technologies Inc. Common Stock,UBER,136358.0,,,,,
-2026-12-24,NASDAQ,Vertex Pharmaceuticals Incorporated Common Stock,VRTX,135533.6,,,,,
-2026-12-24,NYSE,Banco Bilbao Vizcaya Argentaria S.A. Common Stock,BBVA,138374.5,,,,,
-2026-12-24,NYSE,S&P Global Inc. Common Stock,SPGI,133832.3,,,,,
-2026-12-24,NYSE,Lowe's Companies Inc. Common Stock,LOW,132934.7,,,,,
-2026-12-24,NYSE,Spotify Technology S.A. Ordinary Shares,SPOT,130699.6,,,,,
-2026-12-24,NYSE,Boeing Company (The) Common Stock,BA,132553.1,,,,,
-2026-12-24,NYSE,ICICI Bank Limited Common Stock,IBN,129741.2,,,,,
-2026-12-24,NYSE,British American Tobacco  Industries p.l.c. Common Stock ADR,BTI,130549.0,,,,,
-2026-12-24,NASDAQ,Sanofi ADS,SNY,130088.5,,,,,
-2026-12-24,NYSE,Altria Group Inc.,MO,127951.6,,,,,
-2026-12-24,NASDAQ,Applovin Corporation Class A Common Stock,APP,132267.1,,,,,
-2026-12-24,NYSE,Stryker Corporation Common Stock,SYK,127482.0,,,,,
-2026-12-24,NASDAQ,Automatic Data Processing Inc. Common Stock,ADP,126098.0,,,,,
-2026-12-24,NYSE,Eaton Corporation PLC Ordinary Shares,ETN,126794.7,,,,,
-2026-12-24,NASDAQ,PDD Holdings Inc. American Depositary Shares,PDD,125870.9,,,,,
-2026-12-24,NYSE,Bristol-Myers Squibb Company Common Stock,BMY,124995.8,,,,,
-2026-12-24,NYSE,McKesson Corporation Common Stock,MCK,124278.7,,,,,
-2026-12-24,NYSE,Southern Copper Corporation Common Stock,SCCO,124198.7,,,,,
-2026-12-24,NASDAQ,Starbucks Corporation Common Stock,SBUX,124042.9,,,,,
-2026-12-24,NASDAQ,Marvell Technology Inc. Common Stock,MRVL,123239.5,,,,,
-2026-12-24,NYSE,Medtronic plc. Ordinary Shares,MDT,122132.1,,,,,
-2026-12-24,NYSE,Mizuho Financial Group Inc. Sponosred ADR (Japan),MFG,120135.2,,,,,
-2026-12-24,NYSE,Prologis Inc. Common Stock,PLD,120872.0,,,,,
-2026-12-24,NYSE,Parker-Hannifin Corporation Common Stock,PH,115116.3,,,,,
-2026-12-24,NASDAQ,Seagate Technology Holdings PLC Ordinary Shares (Ireland),STX,116998.1,,,,,
-2026-12-24,NYSE,BP p.l.c. Common Stock,BP,113330.2,,,,,
-2026-12-24,NASDAQ,Booking Holdings Inc. Common Stock,BKNG,111845.2,,,,,
-2026-12-24,NYSE,Capital One Financial Corporation Common Stock,COF,111403.9,,,,,
-2026-12-24,NYSE,Newmont Corporation,NEM,111172.9,,,,,
-2026-12-24,NYSE,Southern Company (The) Common Stock,SO,110628.1,,,,,
-2026-12-24,NASDAQ,Western Digital Corporation Common Stock,WDC,109343.6,,,,,
-2026-12-24,NASDAQ,Sandisk Corporation Common Stock,SNDK,109312.5,,,,,
-2026-12-24,NYSE,Petroleo Brasileiro S.A. Petrobras ADS,PBR,108587.6,,,,,
-2026-12-24,NASDAQ,Marriott International Class A Common Stock,MAR,108411.9,,,,,
-2026-12-24,NYSE,Cloudflare Inc. Class A Common Stock,NET,106386.9,,,,,
-2026-12-24,NYSE,CVS Health Corporation Common Stock,CVS,105748.5,,,,,
-2026-12-24,NASDAQ,Airbnb Inc. Class A Common Stock,ABNB,105264.1,,,,,
-2026-12-24,NYSE,HCA Healthcare Inc. Common Stock,HCA,104761.7,,,,,
-2026-12-24,NYSE,Bank Nova Scotia Halifax Pfd 3 Ordinary Shares,BNS,104215.6,,,,,
-2026-12-24,NASDAQ,CME Group Inc. Class A Common Stock,CME,112068.3,,,,,
-2026-12-24,NYSE,Marsh Common Stock,MRSH,103838.1,,,,,
-2026-12-24,NYSE,GSK plc American Depositary Shares (Each representing two Ordinary Shares),GSK,103067.0,,,,,
-2026-12-24,NYSE,Bank Of Montreal Common Stock,BMO,110589.2,,,,,
-2026-12-24,NYSE,Duke Energy Corporation (Holding Company) Common Stock,DUK,102898.1,,,,,
-2026-12-24,NASDAQ,Regeneron Pharmaceuticals Inc. Common Stock,REGN,102634.8,,,,,
-2026-12-24,NASDAQ,Fortinet Inc. Common Stock,FTNT,102477.3,,,,,
-2026-12-24,NYSE,The Bank of New York Mellon Corporation Common Stock,BNY,100773.3,,,,,
-2026-12-24,NYSE,Intercontinental Exchange Inc. Common Stock,ICE,99800.9,,,,,
-2026-12-24,NYSE,3M Company Common Stock,MMM,98938.2,,,,,
-2026-12-24,NYSE,Marathon Petroleum Corporation Common Stock,MPC,98054.3,,,,,
-2026-12-24,NYSE,General Dynamics Corporation Common Stock,GD,98275.0,,,,,
-2026-12-24,NYSE,Waste Management Inc. Common Stock,WM,98036.9,,,,,
-2026-12-24,NYSE,Enbridge Inc Common Stock,ENB,104780.0,,,,,
-2026-12-24,NYSE,Snowflake Inc. Common Stock,SNOW,97602.1,,,,,
-2026-12-24,NASDAQ,Equinix Inc. Common Stock REIT,EQIX,97490.6,,,,,
-2026-12-24,NYSE,Ferrari N.V. Common Shares,RACE,96910.4,,,,,
-2026-12-24,NYSE,Equinor ASA,EQNR,96885.5,,,,,
-2026-12-24,NYSE,ServiceNow Inc. Common Stock,NOW,96430.2,,,,,
-2026-12-24,NYSE,Rio Tinto Plc Common Stock,RIO,96087.0,,,,,
-2026-12-24,NYSE,United Parcel Service Inc. Common Stock,UPS,95892.5,,,,,
-2026-12-24,NASDAQ,CSX Corporation Common Stock,CSX,94713.8,,,,,
-2026-12-24,NYSE,Canadian Imperial Bank of Commerce Common Stock,CM,94572.7,,,,,
-2026-12-24,NYSE,Canadian Natural Resources Limited Common Stock,CNQ,94544.1,,,,,
-2026-12-24,NYSE,Phillips 66 Common Stock,PSX,94514.5,,,,,
-2026-12-24,NASDAQ,Moderna Inc. Common Stock,MRNA,92512.5,,,,,
-2026-12-24,NASDAQ,Comcast Corporation Class A Common Stock,CMCSA,92610.2,,,,,
-2026-12-24,NYSE,Brookfield Corporation Class A Limited Voting Shares,BN,92109.2,,,,,
-2026-12-24,NYSE,Valero Energy Corporation Common Stock,VLO,91946.8,,,,,
-2026-12-24,NYSE,Blackstone Inc. Common Stock,BX,91673.6,,,,,
-2026-12-24,NASDAQ,Adobe Inc. Common Stock,ADBE,91380.3,,,,,
-2026-12-24,NYSE,Corning Incorporated Common Stock,GLW,90628.0,,,,,
-2026-12-24,NYSE,Motorola Solutions Inc. Common Stock,MSI,90255.8,,,,,
-2026-12-24,NYSE,Emerson Electric Company Common Stock,EMR,89048.8,,,,,
-2026-12-24,NYSE,Trane Technologies plc,TT,89029.1,,,,,
-2026-12-24,NYSE,Sherwin-Williams Company (The) Common Stock,SHW,87839.0,,,,,
-2026-12-24,NYSE,PNC Financial Services Group Inc. (The) Common Stock,PNC,88402.1,,,,,
-2026-12-24,NYSE,Agnico Eagle Mines Limited Common Stock,AEM,87732.5,,,,,
-2026-12-24,NYSE,Quanta Services Inc. Common Stock,PWR,87444.0,,,,,
-2026-12-24,NYSE,Ecolab Inc. Common Stock,ECL,87410.6,,,,,
-2026-12-24,NYSE,U.S. Bancorp Common Stock,USB,92495.3,,,,,
-2026-12-24,NYSE,National Grid Transco PLC National Grid PLC (NEW) American Depositary Shares,NGG,86853.2,,,,,
-2026-12-24,NYSE,ING Group N.V. Common Stock,ING,86957.0,,,,,
-2026-12-24,NYSE,Howmet Aerospace Inc. Common Stock,HWM,86618.4,,,,,
-2026-12-24,NASDAQ,Mondelez International Inc. Class A Common Stock,MDLZ,85785.9,,,,,
-2026-12-24,NYSE,Brookfield Asset Management Inc Class A Limited Voting Shares,BAM,85646.3,,,,,
-2026-12-24,NASDAQ,Cintas Corporation Common Stock,CTAS,90763.4,,,,,
-2026-12-24,NYSE,American Tower Corporation (REIT) Common Stock,AMT,85763.8,,,,,
-2026-12-24,NYSE,KKR & Co. Inc. Common Stock,KKR,85484.8,,,,,
-2026-12-24,NYSE,Elevance Health Inc. Common Stock,ELV,85034.2,,,,,
-2026-12-24,NYSE,Moody's Corporation Common Stock,MCO,84226.0,,,,,
-2026-12-24,NYSE,Royal Caribbean Cruises Ltd. Common Stock,RCL,84437.9,,,,,
-2026-12-24,NYSE,ENI S.p.A. Common Stock,E,84018.6,,,,,
-2026-12-24,NYSE,Itau Unibanco Banco Holding SA American Depositary Shares (Each repstg 500 Preferred shares),ITUB,84631.2,,,,,
-2026-12-24,NASDAQ,Constellation Energy Corporation Common Stock,CEG,83718.0,,,,,
-2026-12-24,NASDAQ,Cadence Design Systems Inc. Common Stock,CDNS,83386.5,,,,,
-2026-12-24,NASDAQ,Monster Beverage Corporation,MNST,83370.4,,,,,
-2026-12-24,NYSE,The Travelers Companies Inc. Common Stock,TRV,83532.0,,,,,
-2026-12-24,NYSE,Johnson Controls International plc Ordinary Share,JCI,82635.5,,,,,
-2026-12-24,NASDAQ,Hilton Worldwide Holdings Inc. Common Stock,HLT,82313.3,,,,,
-2026-12-24,NASDAQ,Synopsys Inc. Common Stock,SNPS,80500.8,,,,,
-2026-12-24,NYSE,Canadian Pacific Kansas City Limited Common Shares,CP,81642.5,,,,,
-2026-12-24,NYSE,Illinois Tool Works Inc. Common Stock,ITW,80854.9,,,,,
-2026-12-24,NYSE,Northrop Grumman Corporation Common Stock,NOC,79738.0,,,,,
-2026-12-24,NYSE,Colgate-Palmolive Company Common Stock,CL,79404.6,,,,,
-2026-12-24,NASDAQ,MercadoLibre Inc. Common Stock,MELI,77714.1,,,,,
-2026-12-24,NYSE,Target Corporation Common Stock,TGT,78034.6,,,,,
-2026-12-24,NYSE,Enterprise Products Partners L.P. Common Stock,EPD,78241.6,,,,,
-2026-12-24,NYSE,Carvana Co. Class A Common Stock,CVNA,77426.9,,,,,
-2026-12-24,NYSE,Republic Services Inc. Common Stock,RSG,77241.4,,,,,
-2026-12-24,NASDAQ,O'Reilly Automotive Inc. Common Stock,ORLY,77221.3,,,,,
-2026-12-24,NYSE,EOG Resources Inc. Common Stock,EOG,77134.9,,,,,
-2026-12-24,NYSE,Canadian National Railway Company Common Stock,CNI,75568.2,,,,,
-2026-12-24,NYSE,Lloyds Banking Group Plc American Depositary Shares,LYG,75068.4,,,,,
-2026-12-24,NYSE,Arthur J. Gallagher & Co. Common Stock,AJG,74938.0,,,,,
-2026-12-24,NYSE,Suncor Energy  Inc. Common Stock,SU,74656.9,,,,,
-2026-12-24,NYSE,America Movil S.A.B. de C.V. American Depositary Shares (each representing the right to receive twenty (20) Series B Shares,AMX,74611.7,,,,,
-2026-12-24,NYSE,Aon plc Class A Ordinary Shares (Ireland),AON,73943.1,,,,,
-2026-12-24,NYSE,Norfolk Southern Corporation Common Stock,NSC,73674.3,,,,,
-2026-12-24,NYSE,SLB Limited Common Shares,SLB,73255.3,,,,,
-2026-12-24,NASDAQ,DoorDash Inc. Class A Common Stock,DASH,73200.4,,,,,
-2026-12-24,NYSE,FedEx Corporation Common Stock,FDX,73070.2,,,,,
-2026-12-24,NYSE,Takeda Pharmaceutical Company Limited American Depositary Shares (each representing 1/2 of a share of Common Stock),TAK,72739.6,,,,,
-2026-12-24,NYSE,Freeport-McMoRan Inc. Common Stock,FCX,72923.4,,,,,
-2026-12-24,NYSE,Apollo Global Management Inc. (New) Common Stock,APO,72700.0,,,,,
-2026-12-24,NYSE,Barclays PLC Common Stock,BCS,72615.4,,,,,
-2026-12-24,NASDAQ,General Motors Company Common Stock,GM,71870.4,,,,,
-2026-12-24,NASDAQ,Intuit Inc. Common Stock,INTU,71796.2,,,,,
-2026-12-24,NASDAQ,Honeywell International Inc. Common Stock,HON,72510.1,,,,,
-2026-12-24,NYSE,Simon Property Group Inc. Common Stock,SPG,75922.4,,,,,
-2026-12-24,NYSE,The Cigna Group Common Stock,CI,71691.1,,,,,
-2026-12-24,NASDAQ,Ross Stores Inc. Common Stock,ROST,71624.6,,,,,
-2026-12-24,NYSE,Kinder Morgan Inc. Common Stock,KMI,71465.1,,,,,
-2026-12-24,NYSE,RELX PLC PLC American Depositary Shares (Each representing One Ordinary Share),RELX,71178.1,,,,,
-2026-12-24,NYSE,Air Products and Chemicals Inc. Common Stock,APD,71048.1,,,,,
-2026-12-24,NYSE,Manulife Financial Corporation Common Stock,MFC,70340.4,,,,,
-2026-12-24,NYSE,ASE Technology Holding Co. Ltd. American Depositary Shares (each representing Two Common Shares),ASX,69991.4,,,,,
-2026-12-24,NYSE,Vertiv Holdings LLC Class A Common Stock,VRT,68898.9,,,,,
-2026-12-24,NASDAQ,American Electric Power Company Inc. Common Stock,AEP,69519.7,,,,,
-2026-12-24,NASDAQ,NetEase Inc. American Depositary Shares,NTES,68184.0,,,,,
-2026-12-24,NYSE,Allstate Corporation (The) Common Stock,ALL,67483.2,,,,,
-2026-12-24,NYSE,Cencora Inc. Common Stock,COR,67468.7,,,,,
-2026-12-24,NYSE,W.W. Grainger Inc. Common Stock,GWW,67097.3,,,,,
-2026-12-24,NASDAQ,Kimberly-Clark Corporation Common Stock,KMB,66958.1,,,,,
-2026-12-24,NYSE,Boston Scientific Corporation Common Stock,BSX,65690.1,,,,,
-2026-12-24,NYSE,Cardinal Health Inc. Common Stock,CAH,65386.2,,,,,
-2026-12-24,NYSE,United Rentals Inc. Common Stock,URI,64654.5,,,,,
-2026-12-24,NYSE,CRH PLC Ordinary Shares,CRH,65305.7,,,,,
-2026-12-24,NYSE,Transdigm Group Incorporated Common Stock,TDG,64135.7,,,,,
-2026-12-24,NYSE,MetLife Inc. Common Stock,MET,63598.3,,,,,
-2026-12-24,NYSE,TC Energy Corporation Common Stock,TRP,63390.0,,,,,
-2026-12-24,NYSE,Digital Realty Trust Inc. Common Stock,DLR,63346.9,,,,,
-2026-12-24,NYSE,Public Storage Common Stock,PSA,63252.1,,,,,
-2026-12-24,NYSE,AFLAC Incorporated Common Stock,AFL,63082.2,,,,,
-2026-12-24,NYSE,Nu Holdings Ltd. Class A Ordinary Shares,NU,62735.3,,,,,
-2026-12-24,NYSE,Deutsche Bank AG Common Stock,DB,62784.3,,,,,
-2026-12-24,NYSE,TE Connectivity plc Ordinary Shares,TEL,62499.5,,,,,
-2026-12-24,NYSE,NatWest Group plc American Depositary Shares (each representing two (2) Ordinary Shares),NWG,62368.3,,,,,
-2026-12-24,NYSE,Cheniere Energy Inc. Common Stock,LNG,62336.3,,,,,
-2026-12-24,NASDAQ,argenx SE American Depositary Shares,ARGX,61724.0,,,,,
-2026-12-24,NASDAQ,Monolithic Power Systems Inc. Common Stock,MPWR,61692.5,,,,,
-2026-12-24,NASDAQ,Robinhood Markets Inc. Class A Common Stock,HOOD,61161.4,,,,,
-2026-12-24,NASDAQ,Fastenal Company Common Stock,FAST,61277.4,,,,,
-2026-12-24,NYSE,Edwards Lifesciences Corporation Common Stock,EW,61030.5,,,,,
-2026-12-24,NASDAQ,Nasdaq Inc. Common Stock,NDAQ,60568.6,,,,,
-2026-12-24,NYSE,Targa Resources Inc. Common Stock,TRGP,60253.2,,,,,
-2026-12-24,NASDAQ,NXP Semiconductors N.V. Common Stock,NXPI,63817.3,,,,,
-2026-12-24,NASDAQ,Datadog Inc. Class A Common Stock,DDOG,59842.8,,,,,
-2026-12-24,NYSE,Dominion Energy Inc. Common Stock,D,59845.7,,,,,
-2026-12-24,NYSE,Barrick Mining Corporation Common Shares,B,59559.1,,,,,
-2026-12-24,NYSE,Wheaton Precious Metals Corp Common Shares (Canada),WPM,59548.7,,,,,
-2026-12-24,NYSE,Becton Dickinson and Company Common Stock,BDX,59503.0,,,,,
-2026-12-24,NYSE,Truist Financial Corporation Common Stock,TFC,58126.7,,,,,
-2026-12-24,NYSE,Cummins Inc. Common Stock,CMI,59202.6,,,,,
-2026-12-24,NASDAQ,PACCAR Inc. Common Stock,PCAR,57899.8,,,,,
-2026-12-24,NYSE,Nucor Corporation Common Stock,NUE,57875.9,,,,,
+2026-12-24,NASDAQ,Amazon.com Inc. Common Stock,AMZN,2747834.7,274.2099914550781,5.98,10.06,15.05,18.8
+2026-12-24,NASDAQ,NVIDIA Corporation Common Stock,NVDA,3626809.0,141.8300018310547,-7.03,-37.9,-29.12,-23.95
+2026-12-24,NASDAQ,Alphabet Inc. Class A Common Stock,GOOGL,3380358.2,292.9100036621094,-0.76,-14.87,-18.04,-6.42
+2026-12-24,NASDAQ,Microsoft Corporation Common Stock,MSFT,3660000.0,466.6300048828125,-4.22,-9.02,25.1,-3.51
+2026-12-24,NASDAQ,Apple Inc. Common Stock,AAPL,5210368.5,345.6700134277344,-2.35,3.8,19.46,27.15
+2026-12-24,NYSE,Taiwan Semiconductor Manufacturing Company Ltd.,TSM,1834311.2,348.1099853515625,-4.72,-23.69,-27.11,14.55
+2026-12-24,NASDAQ,Tesla Inc. Common Stock,TSLA,1581103.2,393.5199890136719,-4.88,10.91,-6.44,-12.5
+2026-12-24,NASDAQ,Meta Platforms Inc. Class A Common Stock,META,1607773.5,736.8900146484375,16.33,1.61,30.82,11.63
+2026-12-24,NYSE,Berkshire Hathaway Inc.,BRK-A,1284031.1,882000.0,2.46,18.07,17.78,16.85
+2026-12-24,NYSE,Eli Lilly and Company Common Stock,LLY,1312094.7,1349.81005859375,-3.19,16.66,12.54,25.6
+2026-12-24,NASDAQ,Anthropic PBC Class A Common Stock,ANT,1214620.7,157.0500030517578,47.53,0.0,0.0,0.0
+2026-12-24,NASDAQ,SK hynix Inc. American Depositary Shares,SKHY,870994.3,124.43000030517578,-2.38,-32.43,0.0,0.0
+2026-12-24,NASDAQ,Walmart Inc. Common Stock,WMT,1056219.6,124.70999908447266,-4.09,20.01,10.11,11.94
+2026-12-24,NYSE,JP Morgan Chase & Co. Common Stock,JPM,858717.9,311.5,-3.35,-5.84,-4.84,-3.33
+2026-12-24,NYSE,Visa Inc.,V,776963.0,447.4100036621094,4.35,24.51,30.41,27.57
+2026-12-24,NASDAQ,Micron Technology Inc. Common Stock,MU,732831.9,760.1900024414062,10.1,-28.63,-34.14,166.35
+2026-12-24,NASDAQ,Advanced Micro Devices Inc. Common Stock,AMD,703173.0,481.1000061035156,12.46,-21.36,-17.18,124.65
+2026-12-24,NYSE,ExxonMobil Holdings Corporation Common Stock,XOM,654390.9,160.16000366210938,-0.83,-1.59,17.14,33.09
+2026-12-24,NYSE,Mastercard Incorporated Common Stock,MA,581963.1,685.489990234375,3.27,24.3,33.47,20.08
+2026-12-24,NASDAQ,Space Exploration Technologies Corp. Class A Common Stock,SPCX,1814294.3,155.14999389648438,12.49,2.84,-9.19,0.0
+2026-12-24,NYSE,Johnson & Johnson Common Stock,JNJ,664369.5,257.760009765625,-4.87,-2.64,1.49,24.55
+2026-12-24,NASDAQ,Broadcom Inc. Common Stock,AVGO,1490995.6,398.3800048828125,22.84,13.44,5.46,15.11
+2026-12-24,NYSE,AbbVie Inc. Common Stock,ABBV,516126.3,292.6199951171875,0.52,11.86,16.29,28.07
+2026-12-24,NASDAQ,ASML Holding N.V. New York Registry Shares,ASML,510994.4,1344.5400390625,2.16,-25.78,-32.42,25.67
+2026-12-24,NASDAQ,Costco Wholesale Corporation Common Stock,COST,486471.8,1051.81005859375,-2.59,15.54,12.44,21.97
+2026-12-24,NYSE,Coca-Cola Company (The) Common Stock,KO,419564.5,94.06999969482422,-1.95,9.28,15.75,34.56
+2026-12-24,NYSE,Chevron Corporation Common Stock,CVX,417848.7,209.72999572753906,-1.07,2.7,26.53,37.61
+2026-12-24,NASDAQ,Palantir Technologies Inc. Class A Common Stock,PLTR,414843.2,208.16000366210938,23.62,11.29,78.42,17.11
+2026-12-24,NASDAQ,Cisco Systems Inc. Common Stock (DE),CSCO,382575.2,133.22999572753906,35.77,23.79,13.43,72.96
+2026-12-24,NYSE,Procter & Gamble Company (The) Common Stock,PG,400976.5,176.49000549316406,2.04,21.48,20.36,23.15
+2026-12-24,NYSE,Home Depot Inc. (The) Common Stock,HD,361621.7,332.3999938964844,-6.44,16.84,-5.75,-3.4
+2026-12-24,NYSE,Bank of America Corporation Common Stock,BAC,339007.3,47.45000076293945,-2.45,-12.82,-16.73,-13.73
+2026-12-24,NYSE,GE Aerospace Common Stock,GE,335074.7,360.1199951171875,8.57,15.32,-3.64,16.91
+2026-12-24,NYSE,Merck & Company Inc. Common Stock (new),MRK,348659.7,138.86000061035156,-2.32,-4.44,8.06,31.92
+2026-12-24,NYSE,Oracle Corporation Common Stock,ORCL,324779.5,120.04000091552734,8.69,-12.57,-18.09,-38.41
+2026-12-24,NYSE,UnitedHealth Group Incorporated Common Stock (DE),UNH,315624.0,350.3500061035156,-1.35,-4.56,-15.71,6.13
+2026-12-24,NASDAQ,Intel Corporation Common Stock,INTC,305081.0,57.06999969482422,-3.6,-52.53,-59.13,54.66
+2026-12-24,NASDAQ,Palo Alto Networks Inc. Common Stock,PANW,301110.0,500.95001220703125,24.01,26.09,46.9,171.96
+2026-12-24,NYSE,Novartis AG Common Stock,NVS,294122.5,152.5500030517578,1.29,7.0,-2.66,10.65
+2026-12-24,NYSE,Philip Morris International Inc Common Stock,PM,292887.0,184.3699951171875,0.77,-3.38,1.91,14.94
+2026-12-24,NYSE,HSBC Holdings plc. Common Stock,HSBC,286168.8,78.41000366210938,-4.69,-21.05,-17.54,-0.33
+2026-12-24,NYSE,AstraZeneca PLC Ordinary Shares,AZN,284791.1,178.47000122070312,-2.01,10.53,-5.88,-2.93
+2026-12-24,NYSE,Toyota Motor Corporation Common Stock,TM,279877.6,221.42999267578125,4.2,20.93,31.47,3.44
+2026-12-24,NYSE,Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares),SHEL,269731.0,98.05000305175781,2.35,3.16,26.45,33.44
+2026-12-24,NYSE,RTX Corporation Common Stock,RTX,267850.5,211.3800048828125,6.21,13.86,11.41,15.26
+2026-12-24,NYSE,Morgan Stanley Common Stock,MS,267677.6,168.66000366210938,-2.02,-10.33,-19.32,-5.0
+2026-12-24,NYSE,Royal Bank Of Canada Common Stock,RY,262031.0,183.25,-2.42,-6.79,-11.46,7.48
+2026-12-24,NYSE,SAP  SE ADS,SAP,262617.3,205.02999877929688,-1.02,-1.65,33.04,-15.59
+2026-12-24,NYSE,Caterpillar Inc. Common Stock,CAT,257685.0,588.780029296875,2.88,-27.38,-44.71,2.78
+2026-12-24,NASDAQ,Amgen Inc. Common Stock,AMGN,256435.3,476.44000244140625,2.13,13.03,31.57,45.56
+2026-12-24,NASDAQ,Texas Instruments Incorporated Common Stock,TXN,257546.2,293.69000244140625,3.25,4.86,-1.47,69.28
+2026-12-24,NASDAQ,Applied Materials Inc. Common Stock,AMAT,255570.1,297.5199890136719,-10.29,-41.82,-58.85,15.77
+2026-12-24,NYSE,Thermo Fisher Scientific Inc Common Stock,TMO,253032.7,728.27001953125,5.87,7.88,45.26,25.68
+2026-12-24,NASDAQ,Linde plc Ordinary Shares,LIN,244512.6,508.25,-4.17,7.08,-2.06,19.2
+2026-12-24,NYSE,Wells Fargo & Company Common Stock,WFC,247232.4,79.83999633789062,-1.9,-0.26,-3.39,-14.33
+2026-12-24,NASDAQ,Lam Research Corporation Common Stock,LRCX,240702.8,179.0500030517578,-9.61,-45.5,-58.68,4.6
+2026-12-24,NYSE,Goldman Sachs Group Inc. (The) Common Stock,GS,234555.0,819.1900024414062,-1.37,-9.02,-19.0,-6.8
+2026-12-24,NYSE,Mitsubishi UFJ Financial Group Inc. Common Stock,MUFG,225914.1,19.040000915527344,-5.23,-17.47,-4.27,20.05
+2026-12-24,NYSE,International Business Machines Corporation Common Stock,IBM,234550.6,284.5299987792969,16.02,29.37,1.18,-3.94
+2026-12-24,NYSE,Arista Networks Inc. Common Stock,ANET,221044.9,234.5399932861328,28.78,15.2,38.06,79.0
+2026-12-24,NASDAQ,CrowdStrike Holdings Inc. Class A Common Stock,CRWD,223845.6,259.6400146484375,10.37,-1.93,36.09,121.55
+2026-12-24,NASDAQ,Gilead Sciences Inc. Common Stock,GILD,219539.9,163.3300018310547,-6.7,9.58,29.28,33.07
+2026-12-24,NYSE,Comcast Holdings ZONES,CCZ,218812.3,62.99399948120117,,0.15,-5.27,4.97
+2026-12-24,NYSE,Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share,BABA,217490.8,85.29000091552734,-3.11,-20.69,-11.14,-41.81
+2026-12-24,NYSE,Walt Disney Company (The) Common Stock,DIS,217739.6,136.27000427246094,5.97,29.9,41.58,19.78
+2026-12-24,NYSE,Dell Technologies Inc. Class C Common Stock,DELL,201527.2,369.7099914550781,12.58,-31.27,-14.31,193.7
+2026-12-24,NYSE,American Express Company Common Stock,AXP,212176.1,306.6600036621094,-2.91,0.84,-9.34,-17.11
+2026-12-24,NYSE,Coca Cola Femsa S.A.B. de C.V.  American Depositary Shares each representing 10 Units (each Unit consists of 3 Series B Shares and 5 Series L Shares),KOF,200898.4,112.30999755859375,-4.71,3.95,5.7,18.58
+2026-12-24,NYSE,McDonald's Corporation Common Stock,MCD,199588.9,287.0299987792969,3.09,24.29,6.19,-6.09
+2026-12-24,NASDAQ,Netflix Inc. Common Stock,NFLX,250198.4,65.58999633789062,6.51,-5.73,-8.14,-30.04
+2026-12-24,NASDAQ,PepsiCo Inc. Common Stock,PEP,199324.8,141.92999267578125,-0.18,12.0,4.82,-1.11
+2026-12-24,NYSE,Verizon Communications Inc. Common Stock,VZ,197365.8,51.290000915527344,8.55,11.82,21.14,25.93
+2026-12-24,NYSE,GE Vernova Inc. Common Stock,GEV,195172.9,813.739990234375,4.83,-14.39,-30.74,24.51
+2026-12-24,NASDAQ,QUALCOMM Incorporated Common Stock,QCOM,191818.9,164.86000061035156,-3.44,-10.42,-10.79,-3.62
+2026-12-24,NYSE,Toronto Dominion Bank (The) Common Stock,TD,190913.0,109.8499984741211,-5.11,-6.53,-9.54,16.61
+2026-12-24,NYSE,Citigroup Inc. Common Stock,C,191539.7,112.22000122070312,-4.18,-13.33,-19.82,-3.83
+2026-12-24,NYSE,TotalEnergies SE Ordinary Shares,TTE,187465.6,84.91999816894531,-1.43,-0.68,9.21,29.81
+2026-12-24,NYSE,BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares),BHP,187453.8,76.23999786376953,4.11,-10.14,-8.49,26.29
+2026-12-24,NYSE,Abbott Laboratories Common Stock,ABT,187292.2,108.02999877929688,1.69,9.31,19.05,-13.78
+2026-12-24,NASDAQ,KLA Corporation Common Stock,KLAC,183535.3,138.60000610351562,-5.05,-28.9,-54.06,14.07
+2026-12-24,NYSE,Amphenol Corporation Common Stock,APH,185737.8,78.47000122070312,-1.02,-6.92,-10.99,16.13
+2026-12-24,NYSE,Welltower Inc. Common Stock,WELL,183255.7,266.80999755859375,8.75,15.88,17.55,43.75
+2026-12-24,NASDAQ,Arm Holdings plc American Depositary Shares,ARM,182560.0,184.7899932861328,7.86,-36.2,-47.88,69.05
+2026-12-24,NASDAQ,Shopify Inc. Class A Subordinate Voting Shares,SHOP,182403.1,179.99000549316406,31.51,21.37,57.64,11.82
+2026-12-24,NYSE,BlackRock Inc. Common Stock,BLK,180487.0,1142.030029296875,-1.87,7.91,18.77,6.7
+2026-12-24,NYSE,Novo Nordisk A/S Common Stock,NVO,182120.8,39.61000061035156,-3.72,4.48,-17.38,-22.15
+2026-12-24,NASDAQ,T-Mobile US Inc. Common Stock,TMUS,180277.6,172.88999938964844,2.24,6.02,3.08,-14.85
+2026-12-24,NYSE,NextEra Energy Inc. Common Stock,NEE,178218.6,83.94999694824219,-1.24,10.84,-4.35,4.57
+2026-12-24,NYSE,Union Pacific Corporation Common Stock,UNP,177229.2,290.1000061035156,-3.0,6.6,6.65,25.41
+2026-12-24,NYSE,Deere & Company Common Stock,DE,176507.6,641.239990234375,-2.69,-4.51,1.09,37.73
+2026-12-24,NYSE,Banco Santander S.A. Sponsored ADR (Spain),SAN,172393.8,11.449999809265137,-3.05,-17.21,-17.03,-2.39
+2026-12-24,NYSE,Williams Companies Inc. (The) Common Stock,WMB,170747.6,74.80999755859375,10.57,10.06,0.63,24.46
+2026-12-24,NASDAQ,Analog Devices Inc. Common Stock,ADI,167006.0,359.32000732421875,2.41,-9.43,-9.53,32.49
+2026-12-24,NYSE,Sony Group Corporation American Depositary Shares,SONY,164824.1,26.559999465942383,-4.49,12.88,32.4,3.75
+2026-12-24,NYSE,Salesforce Inc. Common Stock,CRM,163303.8,156.6699981689453,-19.06,-31.76,0.01,-40.86
+2026-12-24,NYSE,Pfizer Inc. Common Stock,PFE,162673.8,26.709999084472656,-6.58,-6.35,10.92,7.27
+2026-12-24,NYSE,Charles Schwab Corporation (The) Common Stock,SCHW,162641.7,95.54000091552734,1.83,-2.25,3.54,-4.37
+2026-12-24,NYSE,Accenture plc Class A Ordinary Shares (Ireland),ACN,161864.4,225.75999450683594,-5.28,23.12,81.42,-15.86
+2026-12-24,NYSE,Danaher Corporation Common Stock,DHR,161094.5,239.49000549316406,4.59,8.1,25.73,4.62
+2026-12-24,NYSE,ConocoPhillips Common Stock,COP,161767.1,136.24000549316406,-1.62,8.86,31.05,45.54
+2026-12-24,NYSE,TJX Companies Inc. (The) Common Stock,TJX,158220.3,139.5800018310547,0.6,5.49,-7.87,-9.13
+2026-12-24,NYSE,AT&T Inc.,T,156555.6,24.440000534057617,5.8,0.16,18.07,-1.61
+2026-12-24,NYSE,Anheuser-Busch Inbev SA Sponsored ADR (Belgium),BUD,154832.2,75.47000122070312,-2.57,2.72,-8.41,17.85
+2026-12-24,NASDAQ,Intuitive Surgical Inc. Common Stock,ISRG,149119.2,438.2799987792969,2.2,7.78,10.21,-22.61
+2026-12-24,NYSE,Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan),SMFG,147198.7,22.139999389648438,-4.4,-14.55,-6.11,14.54
+2026-12-24,NYSE,HDFC Bank Limited Common Stock,HDB,146493.6,28.15999984741211,-2.05,26.05,9.02,-22.93
+2026-12-24,NYSE,Chubb Limited  Common Stock,CB,145625.7,362.9800109863281,-3.78,11.6,6.53,16.3
+2026-12-24,NYSE,Unilever PLC American Depositary Shares (each representing One Ordinary Share),UL,143068.9,65.86000061035156,0.9,8.45,9.55,0.7
+2026-12-24,NYSE,UBS Group AG Registered Ordinary Shares,UBS,141609.8,44.15999984741211,-3.16,-8.25,-10.9,-4.64
+2026-12-24,NYSE,Lockheed Martin Corporation Common Stock,LMT,140051.2,624.7899780273438,2.32,22.69,22.64,29.18
+2026-12-24,NYSE,Banco Bilbao Vizcaya Argentaria S.A. Common Stock,BBVA,138374.5,23.350000381469727,-3.35,-16.22,-6.82,0.17
+2026-12-24,NASDAQ,Vertex Pharmaceuticals Incorporated Common Stock,VRTX,135533.6,525.4099731445312,1.48,0.5,5.77,15.89
+2026-12-24,NYSE,Uber Technologies Inc. Common Stock,UBER,136358.0,61.66999816894531,-6.33,-9.98,-14.54,-24.53
+2026-12-24,NYSE,S&P Global Inc. Common Stock,SPGI,133832.3,470.1499938964844,1.75,19.19,22.02,-4.91
+2026-12-24,NYSE,Lowe's Companies Inc. Common Stock,LOW,132934.7,219.39999389648438,-7.3,19.05,-0.49,-9.02
+2026-12-24,NYSE,Boeing Company (The) Common Stock,BA,132553.1,162.22000122070312,-5.15,-12.81,-25.06,-25.29
+2026-12-24,NASDAQ,Applovin Corporation Class A Common Stock,APP,132267.1,505.6499938964844,23.66,74.1,-1.86,-24.96
+2026-12-24,NYSE,Spotify Technology S.A. Ordinary Shares,SPOT,130699.6,621.5999755859375,-0.15,27.54,35.39,7.04
+2026-12-24,NYSE,British American Tobacco  Industries p.l.c. Common Stock ADR,BTI,130549.0,59.0099983215332,-2.48,8.47,-4.45,4.22
+2026-12-24,NASDAQ,Sanofi ADS,SNY,130088.5,54.189998626708984,0.89,31.43,27.03,11.82
+2026-12-24,NYSE,ICICI Bank Limited Common Stock,IBN,129741.2,37.099998474121094,1.7,34.66,27.8,24.5
+2026-12-24,NYSE,Altria Group Inc.,MO,127951.6,77.41999816894531,1.3,14.97,7.6,34.27
+2026-12-24,NYSE,Stryker Corporation Common Stock,SYK,127482.0,298.9800109863281,-8.51,8.57,-5.04,-14.93
+2026-12-24,NYSE,Eaton Corporation PLC Ordinary Shares,ETN,126794.7,335.2799987792969,1.46,-21.98,-21.32,5.27
+2026-12-24,NASDAQ,Automatic Data Processing Inc. Common Stock,ADP,126098.0,317.5899963378906,0.77,23.07,41.81,23.47
+2026-12-24,NASDAQ,PDD Holdings Inc. American Depositary Shares,PDD,125870.9,90.12999725341797,2.23,15.64,18.16,-20.51
+2026-12-24,NYSE,Progressive Corporation (The) Common Stock,PGR,138612.4,230.4600067138672,-0.52,11.17,5.5,1.2
+2026-12-24,NYSE,Bristol-Myers Squibb Company Common Stock,BMY,124995.8,56.529998779296875,-9.04,-9.41,-1.89,4.8
+2026-12-24,NYSE,McKesson Corporation Common Stock,MCK,124278.7,1092.8599853515625,1.51,28.0,44.63,33.23
+2026-12-24,NYSE,Southern Copper Corporation Common Stock,SCCO,124198.7,142.69000244140625,-2.1,-28.88,-16.31,3.49
+2026-12-24,NASDAQ,Starbucks Corporation Common Stock,SBUX,124042.9,106.66000366210938,-2.38,13.52,4.37,26.66
+2026-12-24,NASDAQ,Marvell Technology Inc. Common Stock,MRVL,123239.5,160.61000061035156,10.82,-39.21,-46.08,89.0
+2026-12-24,NYSE,Medtronic plc. Ordinary Shares,MDT,122132.1,94.26000213623047,-0.51,9.24,20.49,-1.87
+2026-12-24,NYSE,Prologis Inc. Common Stock,PLD,120872.0,133.0399932861328,5.02,2.46,-1.79,4.21
+2026-12-24,NYSE,Mizuho Financial Group Inc. Sponosred ADR (Japan),MFG,120135.2,9.369999885559082,-4.97,-15.2,-2.19,28.01
+2026-12-24,NASDAQ,Seagate Technology Holdings PLC Ordinary Shares (Ireland),STX,116998.1,601.030029296875,6.64,-34.84,-37.72,118.25
+2026-12-24,NASDAQ,CME Group Inc. Class A Common Stock,CME,112068.3,321.9599914550781,1.51,22.89,45.8,17.9
+2026-12-24,NYSE,BP p.l.c. Common Stock,BP,113330.2,43.45000076293945,-0.3,-1.23,17.59,25.11
+2026-12-24,NYSE,Capital One Financial Corporation Common Stock,COF,111403.9,171.8800048828125,-6.52,-10.98,-14.33,-29.08
+2026-12-24,NASDAQ,Booking Holdings Inc. Common Stock,BKNG,111845.2,153.0,2.07,-6.08,-14.16,-28.58
+2026-12-24,NYSE,Newmont Corporation,NEM,111172.9,108.69000244140625,2.97,-5.77,16.37,8.85
+2026-12-24,NYSE,Southern Company (The) Common Stock,SO,110628.1,94.37999725341797,-0.02,13.86,-1.39,8.23
+2026-12-24,NYSE,Bank Of Montreal Common Stock,BMO,110589.2,148.85000610351562,-6.16,-11.0,-15.76,14.69
+2026-12-24,NASDAQ,Western Digital Corporation Common Stock,WDC,109343.6,359.7699890136719,11.86,-20.84,-43.67,108.84
+2026-12-24,NASDAQ,Sandisk Corporation Common Stock,SNDK,109312.5,87.45999908447266,-2.64,-59.79,-69.23,194.75
+2026-12-24,NYSE,Petroleo Brasileiro S.A. Petrobras ADS,PBR,108587.6,16.3799991607666,-2.33,-21.51,1.36,38.23
+2026-12-24,NASDAQ,Marriott International Class A Common Stock,MAR,108411.9,403.45001220703125,-4.16,13.43,8.87,30.04
+2026-12-24,NYSE,Cloudflare Inc. Class A Common Stock,NET,106386.9,396.9200134277344,19.64,14.29,61.82,101.33
+2026-12-24,NYSE,CVS Health Corporation Common Stock,CVS,105748.5,80.43000030517578,-2.57,-6.14,-22.25,1.35
+2026-12-24,NASDAQ,Airbnb Inc. Class A Common Stock,ABNB,105264.1,184.6199951171875,3.66,14.92,29.01,36.03
+2026-12-24,NYSE,HCA Healthcare Inc. Common Stock,HCA,104761.7,515.469970703125,5.06,20.79,32.21,10.41
+2026-12-24,NYSE,Enbridge Inc Common Stock,ENB,104780.0,49.290000915527344,3.75,6.02,-9.08,3.05
+2026-12-24,NYSE,Bank Nova Scotia Halifax Pfd 3 Ordinary Shares,BNS,104215.6,80.51000213623047,-4.78,-11.37,-7.29,9.25
+2026-12-24,NYSE,Marsh Common Stock,MRSH,103838.1,214.2899932861328,-0.21,25.51,28.57,15.51
+2026-12-24,NYSE,Parker-Hannifin Corporation Common Stock,PH,115116.3,955.7000122070312,2.67,0.03,-2.29,8.73
+2026-12-24,NYSE,GSK plc American Depositary Shares (Each representing two Ordinary Shares),GSK,103067.0,49.400001525878906,-3.19,2.55,-5.76,0.73
+2026-12-24,NYSE,Duke Energy Corporation (Holding Company) Common Stock,DUK,102898.1,129.13999938964844,-1.33,13.27,2.02,10.18
+2026-12-24,NASDAQ,Regeneron Pharmaceuticals Inc. Common Stock,REGN,102634.8,1049.510009765625,8.24,38.41,68.31,35.97
+2026-12-24,NASDAQ,Fortinet Inc. Common Stock,FTNT,102477.3,202.13999938964844,39.97,13.08,31.58,154.55
+2026-12-24,NYSE,The Bank of New York Mellon Corporation Common Stock,BNY,100773.3,142.0399932861328,-4.21,-1.79,-1.78,22.35
+2026-12-24,NYSE,Intercontinental Exchange Inc. Common Stock,ICE,99800.9,181.8800048828125,2.09,19.63,47.74,12.3
+2026-12-24,NYSE,3M Company Common Stock,MMM,98938.2,186.99000549316406,-1.6,13.91,15.49,16.8
+2026-12-24,NYSE,General Dynamics Corporation Common Stock,GD,98275.0,381.32000732421875,5.02,14.91,7.64,13.27
+2026-12-24,NYSE,Waste Management Inc. Common Stock,WM,98036.9,241.52000427246094,-1.46,18.44,8.36,9.93
+2026-12-24,NYSE,Marathon Petroleum Corporation Common Stock,MPC,98054.3,366.1400146484375,-1.48,-7.4,43.21,125.14
+2026-12-24,NYSE,Snowflake Inc. Common Stock,SNOW,97602.1,298.45001220703125,2.49,-12.11,17.27,36.05
+2026-12-24,NASDAQ,Equinix Inc. Common Stock REIT,EQIX,97490.6,1072.9599609375,9.12,6.07,2.93,40.04
+2026-12-24,NYSE,Ferrari N.V. Common Shares,RACE,96910.4,416.489990234375,3.52,6.02,11.87,12.7
+2026-12-24,NYSE,ServiceNow Inc. Common Stock,NOW,96430.2,80.26000213623047,-11.49,-40.11,-19.16,-47.61
+2026-12-24,NYSE,Equinor ASA,EQNR,96885.5,38.540000915527344,-2.43,-7.36,22.74,63.1
+2026-12-24,NYSE,Rio Tinto Plc Common Stock,RIO,96087.0,78.29000091552734,1.29,-16.86,-17.53,-2.17
+2026-12-24,NYSE,United Parcel Service Inc. Common Stock,UPS,95892.5,115.12999725341797,1.37,23.21,7.1,16.07
+2026-12-24,NYSE,Canadian Imperial Bank of Commerce Common Stock,CM,94572.7,105.66000366210938,1.64,-4.1,-8.12,16.61
+2026-12-24,NYSE,Canadian Natural Resources Limited Common Stock,CNQ,94544.1,46.099998474121094,-1.58,-2.06,16.71,36.19
+2026-12-24,NYSE,Phillips 66 Common Stock,PSX,94514.5,252.80999755859375,2.8,-0.98,49.55,95.92
+2026-12-24,NASDAQ,CSX Corporation Common Stock,CSX,94713.8,49.5099983215332,-3.41,6.45,4.17,36.58
+2026-12-24,NASDAQ,Comcast Corporation Class A Common Stock,CMCSA,92610.2,27.360000610351562,6.88,25.74,11.45,-2.33
+2026-12-24,NASDAQ,Moderna Inc. Common Stock,MRNA,92512.5,250.86000061035156,2.9,30.27,258.22,750.66
+2026-12-24,NYSE,U.S. Bancorp Common Stock,USB,92495.3,53.560001373291016,-8.73,-7.27,-11.32,0.37
+2026-12-24,NYSE,Brookfield Corporation Class A Limited Voting Shares,BN,92109.2,42.70000076293945,2.25,17.11,0.26,-6.95
+2026-12-24,NYSE,Valero Energy Corporation Common Stock,VLO,91946.8,365.5199890136719,7.62,-5.7,40.35,124.53
+2026-12-24,NYSE,Blackstone Inc. Common Stock,BX,91673.6,115.66999816894531,-4.96,3.19,-1.7,-24.96
+2026-12-24,NASDAQ,Adobe Inc. Common Stock,ADBE,91380.3,209.3000030517578,-7.57,-12.77,2.09,-40.2
+2026-12-24,NASDAQ,Cintas Corporation Common Stock,CTAS,90763.4,228.32000732421875,1.12,17.05,34.24,21.4
+2026-12-24,NYSE,Corning Incorporated Common Stock,GLW,90628.0,107.11000061035156,-1.37,-30.34,-58.07,22.33
+2026-12-24,NYSE,Motorola Solutions Inc. Common Stock,MSI,90255.8,568.7000122070312,4.01,27.52,36.94,48.36
+2026-12-24,NYSE,PNC Financial Services Group Inc. (The) Common Stock,PNC,88402.1,203.0,-7.74,-8.67,-17.55,-2.75
+2026-12-24,NYSE,Trane Technologies plc,TT,89029.1,397.3299865722656,-3.76,-12.09,-19.1,2.09
+2026-12-24,NYSE,Sherwin-Williams Company (The) Common Stock,SHW,87839.0,346.8299865722656,-3.54,7.29,0.73,7.04
+2026-12-24,NYSE,Quanta Services Inc. Common Stock,PWR,87444.0,667.8499755859375,12.01,3.94,-7.25,58.24
+2026-12-24,NYSE,Ecolab Inc. Common Stock,ECL,87410.6,306.82000732421875,-0.94,11.74,10.13,16.87
+2026-12-24,NYSE,ING Group N.V. Common Stock,ING,86957.0,29.3799991607666,-2.07,-17.24,-6.37,4.93
+2026-12-24,NASDAQ,Mondelez International Inc. Class A Common Stock,MDLZ,85785.9,63.88999938964844,-4.58,10.5,10.46,18.69
+2026-12-24,NYSE,American Tower Corporation (REIT) Common Stock,AMT,85763.8,204.2899932861328,10.68,24.8,24.89,16.36
+2026-12-24,NYSE,Emerson Electric Company Common Stock,EMR,89048.8,164.38999938964844,1.03,5.99,14.84,23.86
+2026-12-24,NYSE,Brookfield Asset Management Inc Class A Limited Voting Shares,BAM,85646.3,52.349998474121094,-3.59,17.43,16.72,-0.08
+2026-12-24,NYSE,Agnico Eagle Mines Limited Common Stock,AEM,87732.5,171.4499969482422,0.88,-6.45,10.52,1.13
+2026-12-24,NYSE,KKR & Co. Inc. Common Stock,KKR,85484.8,94.18000030517578,-2.33,3.15,2.61,-26.12
+2026-12-24,NYSE,Itau Unibanco Banco Holding SA American Depositary Shares (Each repstg 500 Preferred shares),ITUB,84631.2,6.96999979019165,-10.76,-18.29,-14.69,-2.65
+2026-12-24,NYSE,Royal Caribbean Cruises Ltd. Common Stock,RCL,84437.9,309.44000244140625,-3.58,16.39,-2.55,10.94
+2026-12-24,NYSE,National Grid Transco PLC National Grid PLC (NEW) American Depositary Shares,NGG,86853.2,81.61000061035156,-0.29,7.64,-1.52,5.51
+2026-12-24,NYSE,Howmet Aerospace Inc. Common Stock,HWM,86618.4,249.83999633789062,12.9,10.46,-7.07,21.86
+2026-12-24,NYSE,Moody's Corporation Common Stock,MCO,84226.0,485.5,0.58,6.91,7.19,-4.96
+2026-12-24,NYSE,ENI S.p.A. Common Stock,E,84018.6,52.33000183105469,-2.59,-3.63,11.67,37.93
+2026-12-24,NASDAQ,Constellation Energy Corporation Common Stock,CEG,83718.0,280.6549987792969,17.09,10.49,13.0,-20.56
+2026-12-24,NYSE,The Travelers Companies Inc. Common Stock,TRV,83532.0,385.9800109863281,-4.38,8.27,16.92,33.07
+2026-12-24,NASDAQ,Cadence Design Systems Inc. Common Stock,CDNS,83386.5,279.6199951171875,-8.89,-15.32,-25.5,-10.54
+2026-12-24,NASDAQ,Monster Beverage Corporation,MNST,83370.4,44.52000045776367,5.07,6.97,-7.37,16.13
+2026-12-24,NYSE,Johnson Controls International plc Ordinary Share,JCI,82635.5,142.3699951171875,1.86,-4.22,-2.56,18.89
+2026-12-24,NYSE,Canadian Pacific Kansas City Limited Common Shares,CP,81642.5,93.20999908447266,0.03,9.53,7.57,26.59
+2026-12-24,NYSE,Illinois Tool Works Inc. Common Stock,ITW,80854.9,281.1099853515625,-1.35,9.26,3.93,14.13
+2026-12-24,NYSE,Elevance Health Inc. Common Stock,ELV,85034.2,387.5299987792969,-0.72,-0.33,0.21,10.55
+2026-12-24,NASDAQ,Synopsys Inc. Common Stock,SNPS,80500.8,425.7300109863281,-0.39,-2.12,-4.56,-9.37
+2026-12-24,NYSE,Northrop Grumman Corporation Common Stock,NOC,79738.0,582.239990234375,4.23,20.43,14.32,2.11
+2026-12-24,NYSE,Colgate-Palmolive Company Common Stock,CL,79404.6,96.30999755859375,-2.42,12.88,5.05,21.88
+2026-12-24,NYSE,Enterprise Products Partners L.P. Common Stock,EPD,78241.6,38.16999816894531,4.6,7.19,3.84,19.06
+2026-12-24,NYSE,Target Corporation Common Stock,TGT,78034.6,157.9499969482422,-7.63,0.8,20.93,61.59
+2026-12-24,NASDAQ,MercadoLibre Inc. Common Stock,MELI,77714.1,1529.800048828125,-0.79,-11.5,-9.87,-24.05
+2026-12-24,NYSE,Carvana Co. Class A Common Stock,CVNA,77426.9,80.6500015258789,13.61,28.96,22.53,-4.45
+2026-12-24,NYSE,Republic Services Inc. Common Stock,RSG,77241.4,248.44000244140625,-1.31,18.38,16.59,17.23
+2026-12-24,NASDAQ,O'Reilly Automotive Inc. Common Stock,ORLY,77221.3,89.66999816894531,-5.21,4.99,-2.63,-1.69
+2026-12-24,NYSE,EOG Resources Inc. Common Stock,EOG,77134.9,147.72000122070312,-2.51,7.23,13.87,40.67
+2026-12-24,NYSE,Simon Property Group Inc. Common Stock,SPG,75922.4,223.6199951171875,-4.12,11.39,-0.01,20.8
+2026-12-24,NYSE,Canadian National Railway Company Common Stock,CNI,75568.2,123.3499984741211,-2.34,3.74,3.45,24.79
+2026-12-24,NYSE,Lloyds Banking Group Plc American Depositary Shares,LYG,75068.4,4.800000190734863,-3.61,-14.74,-17.67,-9.43
+2026-12-24,NASDAQ,Hilton Worldwide Holdings Inc. Common Stock,HLT,82313.3,357.2799987792969,-3.14,12.31,8.12,24.38
+2026-12-24,NYSE,Arthur J. Gallagher & Co. Common Stock,AJG,74938.0,286.6700134277344,-1.22,25.67,24.87,10.77
+2026-12-24,NYSE,Suncor Energy  Inc. Common Stock,SU,74656.9,67.80000305175781,3.13,-0.1,26.3,52.84
+2026-12-24,NYSE,America Movil S.A.B. de C.V. American Depositary Shares (each representing the right to receive twenty (20) Series B Shares,AMX,74611.7,25.489999771118164,3.16,20.29,-1.92,23.32
+2026-12-24,NYSE,Aon plc Class A Ordinary Shares (Ireland),AON,73943.1,328.79998779296875,-3.96,18.8,-0.87,-6.82
+2026-12-24,NYSE,Norfolk Southern Corporation Common Stock,NSC,73674.3,332.45001220703125,1.69,7.59,5.68,15.15
+2026-12-24,NYSE,SLB Limited Common Shares,SLB,73255.3,47.029998779296875,-4.84,-3.47,1.16,22.54
+2026-12-24,NASDAQ,DoorDash Inc. Class A Common Stock,DASH,73200.4,177.33999633789062,5.48,-3.38,-3.9,-21.7
+2026-12-24,NYSE,FedEx Corporation Common Stock,FDX,73070.2,311.5,-1.44,9.26,-0.52,33.83
+2026-12-24,NYSE,Freeport-McMoRan Inc. Common Stock,FCX,72923.4,51.18000030517578,0.93,-26.89,-18.62,0.77
+2026-12-24,NYSE,Takeda Pharmaceutical Company Limited American Depositary Shares (each representing 1/2 of a share of Common Stock),TAK,72739.6,21.670000076293945,-4.37,19.13,35.18,39.0
+2026-12-24,NYSE,Apollo Global Management Inc. (New) Common Stock,APO,72700.0,116.70999908447266,-5.56,0.56,-1.35,-19.38
+2026-12-24,NYSE,Barclays PLC Common Stock,BCS,72615.4,21.020000457763672,-2.0,-13.39,-21.74,-17.41
+2026-12-24,NASDAQ,Honeywell International Inc. Common Stock,HON,72510.1,234.47999572753906,2.76,11.16,4.73,14.6
+2026-12-24,NASDAQ,General Motors Company Common Stock,GM,71870.4,91.66999816894531,8.58,19.05,18.93,12.73
+2026-12-24,NASDAQ,Intuit Inc. Common Stock,INTU,71796.2,284.4100036621094,5.13,3.16,8.97,-57.07
+2026-12-24,NYSE,The Cigna Group Common Stock,CI,71691.1,264.7099914550781,-2.43,-2.62,-3.98,-3.82
+2026-12-24,NASDAQ,Ross Stores Inc. Common Stock,ROST,71624.6,193.74000549316406,-10.52,-16.99,-8.98,7.55
+2026-12-24,NYSE,Kinder Morgan Inc. Common Stock,KMI,71465.1,34.060001373291016,6.5,12.97,6.54,23.9
+2026-12-24,NYSE,RELX PLC PLC American Depositary Shares (Each representing One Ordinary Share),RELX,71178.1,42.880001068115234,7.12,29.23,35.4,6.09
+2026-12-24,NYSE,Air Products and Chemicals Inc. Common Stock,APD,71048.1,296.1600036621094,-6.93,6.44,1.02,19.89
+2026-12-24,NYSE,Manulife Financial Corporation Common Stock,MFC,70340.4,41.02000045776367,-3.09,-3.69,1.26,13.07
+2026-12-24,NYSE,ASE Technology Holding Co. Ltd. American Depositary Shares (each representing Two Common Shares),ASX,69991.4,30.889999389648438,-7.15,-30.52,-31.54,91.86
+2026-12-24,NYSE,Vertiv Holdings LLC Class A Common Stock,VRT,68898.9,185.5500030517578,-1.17,-23.11,-44.58,14.53
+2026-12-24,NASDAQ,American Electric Power Company Inc. Common Stock,AEP,69519.7,126.7300033569336,-0.23,6.82,-7.37,9.9
+2026-12-24,NYSE,Allstate Corporation (The) Common Stock,ALL,67483.2,264.2699890136719,-0.63,19.12,11.07,26.96
+2026-12-24,NYSE,Cencora Inc. Common Stock,COR,67468.7,363.2799987792969,4.14,20.99,28.38,7.56
+2026-12-24,NYSE,W.W. Grainger Inc. Common Stock,GWW,67097.3,1433.1600341796875,0.05,15.04,5.35,42.03
+2026-12-24,NYSE,Boston Scientific Corporation Common Stock,BSX,65690.1,47.04999923706055,5.02,7.79,10.24,-50.66
+2026-12-24,NYSE,CRH PLC Ordinary Shares,CRH,65305.7,88.5,-8.27,6.88,-17.29,-29.09
+2026-12-24,NYSE,Cardinal Health Inc. Common Stock,CAH,65386.2,278.8500061035156,-0.7,25.33,17.38,35.69
+2026-12-24,NYSE,United Rentals Inc. Common Stock,URI,64654.5,1139.31005859375,5.52,13.84,0.57,40.77
+2026-12-24,NASDAQ,NXP Semiconductors N.V. Common Stock,NXPI,63817.3,267.5199890136719,3.79,12.63,-4.81,23.25
+2026-12-24,NYSE,MetLife Inc. Common Stock,MET,63598.3,92.18000030517578,-8.61,-2.1,8.95,16.77
+2026-12-24,NYSE,TC Energy Corporation Common Stock,TRP,63390.0,68.9000015258789,7.12,19.25,3.94,25.25
+2026-12-24,NYSE,Digital Realty Trust Inc. Common Stock,DLR,63346.9,174.64999389648438,6.44,-0.5,-2.75,12.89
+2026-12-24,NASDAQ,NetEase Inc. American Depositary Shares,NTES,68184.0,112.54000091552734,6.56,-7.11,-12.17,-18.22
+2026-12-24,NYSE,Public Storage Common Stock,PSA,63252.1,327.17999267578125,-1.79,15.68,2.79,26.08
+2026-12-24,NYSE,AFLAC Incorporated Common Stock,AFL,63082.2,116.30000305175781,-7.9,4.04,-0.81,5.47
+2026-12-24,NASDAQ,Kimberly-Clark Corporation Common Stock,KMB,66958.1,103.3499984741211,-4.13,6.08,-5.85,2.44
+2026-12-24,NYSE,Deutsche Bank AG Common Stock,DB,62784.3,32.900001525878906,-1.02,-8.33,-2.55,-14.68
+2026-12-24,NYSE,TE Connectivity plc Ordinary Shares,TEL,62499.5,220.36000061035156,2.62,4.4,9.3,-3.14
+2026-12-24,NYSE,NatWest Group plc American Depositary Shares (each representing two (2) Ordinary Shares),NWG,62368.3,15.329999923706055,-1.35,-15.54,-13.05,-12.4
+2026-12-24,NYSE,Cheniere Energy Inc. Common Stock,LNG,62336.3,314.6000061035156,1.11,16.94,31.63,61.84
+2026-12-24,NYSE,Transdigm Group Incorporated Common Stock,TDG,64135.7,1298.2900390625,9.6,19.92,-2.53,-2.37
+2026-12-24,NASDAQ,argenx SE American Depositary Shares,ARGX,61724.0,1157.2750244140625,15.98,20.69,24.74,37.62
+2026-12-24,NASDAQ,Monolithic Power Systems Inc. Common Stock,MPWR,61692.5,1435.27001953125,9.08,6.54,3.83,58.36
+2026-12-24,NASDAQ,Fastenal Company Common Stock,FAST,61277.4,52.43000030517578,-0.81,5.86,9.16,30.65
+2026-12-24,NASDAQ,Robinhood Markets Inc. Class A Common Stock,HOOD,61161.4,76.63999938964844,10.58,-31.88,-23.57,-32.24
+2026-12-24,NYSE,Edwards Lifesciences Corporation Common Stock,EW,61030.5,106.12000274658203,1.12,22.94,17.31,24.48
+2026-12-24,NYSE,Targa Resources Inc. Common Stock,TRGP,60253.2,316.5199890136719,9.21,17.1,18.04,71.56
+2026-12-24,NASDAQ,Nasdaq Inc. Common Stock,NDAQ,60568.6,115.11000061035156,5.24,25.11,46.04,18.51
+2026-12-24,NASDAQ,Datadog Inc. Class A Common Stock,DDOG,59842.8,196.8300018310547,15.2,-28.12,-24.4,44.74
+2026-12-24,NYSE,Dominion Energy Inc. Common Stock,D,59845.7,66.9800033569336,-1.7,10.67,-1.92,14.32
+2026-12-24,NYSE,Barrick Mining Corporation Common Shares,B,59559.1,35.70000076293945,-0.03,-12.22,-2.8,-18.03
+2026-12-24,NYSE,Wheaton Precious Metals Corp Common Shares (Canada),WPM,59548.7,136.91000366210938,5.97,2.39,21.89,16.5
+2026-12-24,NYSE,Nu Holdings Ltd. Class A Ordinary Shares,NU,62735.3,13.40999984741211,3.39,5.92,0.37,-19.89
+2026-12-24,NYSE,Becton Dickinson and Company Common Stock,BDX,59503.0,212.41000366210938,-2.02,18.66,40.36,39.22
+2026-12-24,NYSE,Cummins Inc. Common Stock,CMI,59202.6,456.5199890136719,4.95,-11.62,-35.99,-10.57
+2026-12-24,NYSE,Truist Financial Corporation Common Stock,TFC,58126.7,42.849998474121094,-10.45,-7.45,-13.99,-12.92
+2026-12-24,NASDAQ,PACCAR Inc. Common Stock,PCAR,57899.8,107.52999877929688,-0.02,-2.08,-10.48,-1.81
+2026-12-24,NYSE,Realty Income Corporation Common Stock,O,57582.9,59.93000030517578,0.52,10.37,-3.28,6.32
+2026-12-24,NYSE,Nucor Corporation Common Stock,NUE,57875.9,275.760009765625,6.52,17.97,23.8,69.06
+2026-12-24,NYSE,MPLX LP Common Units Representing Limited Partner Interests,MPLX,57306.9,59.34000015258789,5.7,5.36,5.34,11.19
 2026-12-24,NYSE,Southern Company (The) 2025 Series A Corporate Units,SOMN,57211.8,48.380001068115234,-1.53,8.14,-2.73,-3.93
-2026-12-24,NYSE,MPLX LP Common Units Representing Limited Partner Interests,MPLX,57306.9,,,,,
-2026-12-24,NYSE,Realty Income Corporation Common Stock,O,57582.9,,,,,
-2026-12-24,NYSE,Hewlett Packard Enterprise Company Common Stock,HPE,56988.1,,,,,
-2026-12-24,NASDAQ,IDEXX Laboratories Inc. Common Stock,IDXX,56665.4,,,,,
-2026-12-24,NYSE,Delta Air Lines Inc. Common Stock,DAL,55883.1,,,,,
-2026-12-24,NYSE,Diageo plc Common Stock,DEO,56572.3,,,,,
-2026-12-24,NYSE,Garmin Ltd. Common Stock (Switzerland),GRMN,55511.7,,,,,
-2026-12-24,NYSE,Nike Inc. Common Stock,NKE,55454.0,,,,,
-2026-12-24,NYSE,AutoZone Inc. Common Stock,AZO,54734.3,,,,,
-2026-12-24,NYSE,ONEOK Inc. Common Stock,OKE,55309.4,,,,,
-2026-12-24,NASDAQ,Medline Inc. Class A Common Stock,MDLN,54178.1,,,,,
-2026-12-24,NYSE,Occidental Petroleum Corporation Common Stock,OXY,54144.3,,,,,
-2026-12-24,NASDAQ,Coca-Cola Europacific Partners plc Ordinary Shares,CCEP,53597.2,,,,,
-2026-12-24,NASDAQ,Honeywell Aerospace Inc. Common Stock,HONA,53134.5,,,,,0.0
-2026-12-24,NYSE,Infosys Limited American Depositary Shares,INFY,52894.9,,,,,
-2026-12-24,NYSE,AMETEK Inc.,AME,52814.2,,,,,
-2026-12-24,NASDAQ,Autodesk Inc. Common Stock,ADSK,52391.0,,,,,
-2026-12-24,NASDAQ,Xcel Energy Inc. Common Stock,XEL,52293.5,,,,,
-2026-12-24,NYSE,DBA Sempra Common Stock,SRE,51734.3,,,,,
-2026-12-24,NYSE,Entergy Corporation Common Stock,ETR,51643.6,,,,,
-2026-12-24,NYSE,Vivmark Residential Common Shares of Beneficial Interest,VMRK,50873.3,,,,,
-2026-12-24,NASDAQ,Diamondback Energy Inc. Common Stock,FANG,50881.1,,,,,
-2026-12-24,NYSE,Agilent Technologies Inc. Common Stock,A,50788.1,,,,,
-2026-12-24,NYSE,Ferguson Enterprises Inc. Common Stock,FERG,50735.9,,,,,
-2026-12-24,NASDAQ,Keurig Dr Pepper Inc. Common Stock,KDP,50609.0,,,,,
-2026-12-24,NYSE,Franco-Nevada Corporation,FNV,50063.5,,,,,
-2026-12-24,NASDAQ,eBay Inc. Common Stock,EBAY,49751.9,,,,,
-2026-12-24,NYSE,Westinghouse Air Brake Technologies Corporation Common Stock,WAB,49706.4,,,,,
-2026-12-24,NYSE,Cenovus Energy Inc Common Stock,CVE,49664.7,,,,,
-2026-12-24,NASDAQ,PayPal Holdings Inc. Common Stock,PYPL,49125.1,,,,,
-2026-12-24,NYSE,Ford Motor Company Common Stock,F,49216.4,,,,,
-2026-12-24,NYSE,L3Harris Technologies Inc. Common Stock,LHX,49544.3,,,,,
-2026-12-24,NYSE,Devon Energy Corporation Common Stock,DVN,48848.2,,,,,
-2026-12-24,NYSE,Humana Inc. Common Stock,HUM,48673.0,,,,,
-2026-12-24,NASDAQ,Thomson Reuters Corporation Common Shares,TRI,48426.0,,,,,
-2026-12-24,NYSE,Bloom Energy Corporation Class A Common Stock,BE,48200.9,,,,,
-2026-12-24,NASDAQ,Exelon Corporation Common Stock,EXC,48288.3,,,,,
-2026-12-24,NASDAQ,Roper Technologies Inc. Common Stock,ROP,47978.2,,,,,
-2026-12-24,NASDAQ,BeOne Medicines Ltd. American Depositary Shares,ONC,47893.9,,,,,
-2026-12-24,NYSE,Keysight Technologies Inc. Common Stock,KEYS,47484.7,,,,,
-2026-12-24,NYSE,Heico Corporation Common Stock,HEI,47893.5,,,,,
-2026-12-24,NYSE,Chipotle Mexican Grill Inc. Common Stock,CMG,47234.2,,,,,
-2026-12-24,NASDAQ,Baker Hughes Company Class A Common Stock,BKR,47141.4,,,,,
-2026-12-24,NYSE,Vylor Inc. Common Stock,VYLR,47121.6,,,0.0,0.0,0.0
-2026-12-24,NYSE,Fifth Third Bancorp Common Stock,FITB,47116.1,,,,,
-2026-12-24,NYSE,Block Inc. Class A Common Stock,XYZ,47001.6,,,,,
-2026-12-24,NYSE,Ventas Inc. Common Stock,VTR,46959.2,,,,,
-2026-12-24,NYSE,Waste Connections Inc. Common Shares,WCN,46660.2,,,,,
-2026-12-24,NASDAQ,Lumentum Holdings Inc. Common Stock,LITE,46676.9,,,,,
-2026-12-24,NYSE,Teva Pharmaceutical Industries Limited Ordinary Shares,TEVA,46626.4,,,,,
-2026-12-24,NASDAQ,iShares Bitcoin Trust ETF Shares,IBIT,46088.1,,,,,
-2026-12-24,NYSE,MSCI Inc. Common Stock,MSCI,45582.0,,,,,
-2026-12-24,NYSE,Waters Corporation Common Stock,WAT,45435.5,,,,,
-2026-12-24,NYSE,Ambev S.A. American Depositary Shares (Each representing 1 Common Share),ABEV,45472.3,,,,,
-2026-12-24,NYSE,Arcelor Mittal NY Registry Shares NEW,MT,45248.9,,,,,
-2026-12-24,NYSE,Ares Management Corporation Class A Common Stock,ARES,45200.8,,,,,
-2026-12-24,NYSE,State Street Corporation Common Stock,STT,44906.5,,,,,
-2026-12-24,NYSE,Carrier Global Corporation Common Stock,CARR,44704.3,,,,,
-2026-12-24,NYSE,Yum! Brands Inc.,YUM,44796.5,,,,,
-2026-12-24,NYSE,Viking Holdings Ltd Ordinary Shares,VIK,44393.6,,,,,
-2026-12-24,NYSE,Consolidated Edison Inc. Common Stock,ED,44565.7,,,,,
-2026-12-24,NYSE,Coherent Corp. Common Stock,COHR,44089.2,,,,,
-2026-12-24,NASDAQ,Natera Inc. Common Stock,NTRA,44085.7,,,,,
-2026-12-24,NYSE,Ameriprise Financial Inc. Common Stock,AMP,44037.4,,,,,
-2026-12-24,NYSE,VALE S.A.  American Depositary Shares Each Representing one common share,VALE,43976.0,,,,,
-2026-12-24,NYSE,Veeva Systems Inc. Class A Common Stock,VEEV,43961.5,,,,,
-2026-12-24,NYSE,Honda Motor Company Ltd. Common Stock,HMC,43726.7,,,,,
-2026-12-24,NYSE,Nokia Corporation Sponsored American Depositary Shares,NOK,43526.2,,,,,
-2026-12-24,NYSE,Fomento Economico Mexicano S.A.B. de C.V. Common Stock,FMX,43447.1,,,,,
-2026-12-24,NASDAQ,Ferrovial N.V. Ordinary Shares,FER,43347.3,,,,,
-2026-12-24,NYSE,Rockwell Automation Inc. Common Stock,ROK,43341.5,,,,,
-2026-12-24,NASDAQ,Workday Inc. Class A Common Stock,WDAY,43299.3,,,,,
-2026-12-24,NYSE,Live Nation Entertainment Inc. Common Stock,LYV,43113.6,,,,,
-2026-12-24,NASDAQ,Take-Two Interactive Software Inc. Common Stock,TTWO,43100.3,,,,,
-2026-12-24,NYSE,American International Group Inc. New Common Stock,AIG,42854.2,,,,,
-2026-12-24,NYSE,Rocket Companies Inc. Class A Common Stock,RKT,42795.5,,,,,
-2026-12-24,NYSE,Sea Limited American Depositary Shares each representing one Class A Ordinary Share,SE,42310.4,,,,,
-2026-12-24,NASDAQ,Paychex Inc. Common Stock,PAYX,42052.0,,,,,
-2026-12-24,NYSE,D.R. Horton Inc. Common Stock,DHI,41942.9,,,,,
-2026-12-24,NYSE,Prudential Financial Inc. Common Stock,PRU,41935.2,,,,,
-2026-12-24,NYSE,Vistra Corp. Common Stock,VST,41687.8,,,,,
-2026-12-24,NYSE,Haleon plc American Depositary Shares (Each representing two Ordinary Shares),HLN,41651.7,,,,,
-2026-12-24,NYSE,AngloGold Ashanti PLC Ordinary Shares,AU,41473.1,,,,,
-2026-12-24,NYSE,IQVIA Holdings Inc. Common Stock,IQV,41117.6,,,,,
-2026-12-24,NYSE,Roblox Corporation Class A Common Stock,RBLX,41074.8,,,,,
-2026-12-24,NYSE,Sysco Corporation Common Stock,SYY,41035.7,,,,,
-2026-12-24,NYSE,Kroger Company (The) Common Stock,KR,40980.9,,,,,
-2026-12-24,NASDAQ,Royalty Pharma plc Class A Ordinary Shares,RPRX,40645.7,,,,,
-2026-12-24,NYSE,Estee Lauder Companies Inc. (The) Common Stock,EL,40620.9,,,,,
-2026-12-24,NASDAQ,BrightSpring Health Services Inc. Tangible Equity Unit,BTSGU,42375.8,,,,,
-2026-12-24,NYSE,CBRE Group Inc Common Stock Class A,CBRE,40344.6,,,,,
-2026-12-24,NYSE,Ubiquiti Inc. Common Stock,UI,39779.2,,,,,
-2026-12-24,NASDAQ,Zscaler Inc. Common Stock,ZS,39306.9,,,,,
-2026-12-24,NYSE,Sun Life Financial Inc. Common Stock,SLF,39393.9,,,,,
-2026-12-24,NASDAQ,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,STRC,41770.9,,,,,
-2026-12-24,NYSE,Woodside Energy Group Limited American Depositary Shares each representing one Ordinary Share,WDS,39305.2,,,,,
-2026-12-24,NYSE,Alcon Inc. Ordinary Shares,ALC,39266.4,,,,,
-2026-12-24,NYSE,KB Financial Group Inc,KB,39168.2,,,,,
-2026-12-24,NYSE,WEC Energy Group Inc. Common Stock,WEC,39202.7,,,,,
-2026-12-24,NASDAQ,Biogen Inc. Common Stock,BIIB,39054.1,,,,,
-2026-12-24,NYSE,Pacific Gas & Electric Co. Common Stock,PCG,38634.7,,,,,
-2026-12-24,NYSE,Martin Marietta Materials Inc. Common Stock,MLM,38578.9,,,,,
-2026-12-24,NASDAQ,GE HealthCare Technologies Inc. Common Stock,GEHC,38259.9,,,,,
-2026-12-24,NYSE,Vulcan Materials Company (Holding Company) Common Stock,VMC,37895.0,,,,,
-2026-12-24,NYSE,Carnival Corporation Ltd. Common Shares,CCL,37877.7,,,,,
-2026-12-24,NASDAQ,Revolution Medicines Inc. Common Stock,RVMD,37630.5,,,,,
-2026-12-24,NYSE,ORIX Corporation American Depositary Shares,IX,37858.2,,,,,
-2026-12-24,NYSE,Public Service Enterprise Group Incorporated Common Stock,PEG,37535.7,,,,,
-2026-12-24,NYSE,Comfort Systems USA Inc. Common Stock,FIX,39444.5,,,,,
-2026-12-24,NASDAQ,Insmed Incorporated Common Stock,INSM,37391.2,,,,,
-2026-12-24,NYSE,Banco Santander Brasil SA American Depositary Shares each representing one unit,BSBR,37243.9,,,,,
-2026-12-24,NYSE,The Hartford Insurance Group Inc. Common Stock,HIG,37341.6,,,,,
-2026-12-24,NASDAQ,Fox Corporation Class A Common Stock,FOXA,37160.7,,,,,
-2026-12-24,NYSE,Chunghwa Telecom Co. Ltd.,CHT,39066.5,,,,,
+2026-12-24,NYSE,Hewlett Packard Enterprise Company Common Stock,HPE,56988.1,50.91999816894531,14.04,-20.3,12.88,111.99
+2026-12-24,NASDAQ,IDEXX Laboratories Inc. Common Stock,IDXX,56665.4,732.1400146484375,3.23,40.21,39.07,8.22
+2026-12-24,NYSE,Delta Air Lines Inc. Common Stock,DAL,55883.1,84.25,0.5,0.95,-10.05,21.4
+2026-12-24,NYSE,Garmin Ltd. Common Stock (Switzerland),GRMN,55511.7,285.7099914550781,-0.46,-0.39,20.28,40.85
+2026-12-24,NYSE,Nike Inc. Common Stock,NKE,55454.0,33.290000915527344,-8.22,-5.96,-18.9,-47.75
+2026-12-24,NYSE,ONEOK Inc. Common Stock,OKE,55309.4,94.9000015258789,7.96,11.29,9.16,29.12
+2026-12-24,NYSE,AutoZone Inc. Common Stock,AZO,54734.3,3055.06005859375,-6.47,7.95,-4.41,-9.92
+2026-12-24,NASDAQ,Medline Inc. Class A Common Stock,MDLN,54178.1,42.099998474121094,4.62,21.33,6.74,0.24
+2026-12-24,NYSE,Occidental Petroleum Corporation Common Stock,OXY,54144.3,52.540000915527344,-4.7,-5.03,8.17,27.77
+2026-12-24,NASDAQ,Coca-Cola Europacific Partners plc Ordinary Shares,CCEP,53597.2,116.31999969482422,-0.15,14.36,16.24,28.25
+2026-12-24,NASDAQ,Honeywell Aerospace Inc. Common Stock,HONA,53134.5,174.0,5.62,12.28,-21.3,0.0
+2026-12-24,NYSE,Infosys Limited American Depositary Shares,INFY,52894.9,11.930000305175781,-7.88,10.87,13.73,-33.05
+2026-12-24,NYSE,AMETEK Inc.,AME,52814.2,241.4499969482422,2.27,-2.54,-0.2,17.6
+2026-12-24,NASDAQ,Autodesk Inc. Common Stock,ADSK,52391.0,218.6699981689453,-9.48,4.63,12.47,-26.13
+2026-12-24,NASDAQ,Xcel Energy Inc. Common Stock,XEL,52293.5,80.22000122070312,-0.69,13.82,-0.1,8.61
+2026-12-24,NYSE,DBA Sempra Common Stock,SRE,51734.3,79.33999633789062,0.61,1.77,-14.42,-10.14
+2026-12-24,NASDAQ,Diamondback Energy Inc. Common Stock,FANG,50881.1,174.9499969482422,-4.34,-4.82,-0.47,16.38
+2026-12-24,NYSE,Entergy Corporation Common Stock,ETR,51643.6,106.7300033569336,-1.08,7.53,-7.08,15.47
+2026-12-24,NYSE,Vivmark Residential Common Shares of Beneficial Interest,VMRK,50873.3,68.72000122070312,5.51,13.1,1.16,9.01
+2026-12-24,NYSE,Agilent Technologies Inc. Common Stock,A,50788.1,185.35000610351562,2.26,7.57,39.54,36.22
+2026-12-24,NYSE,Diageo plc Common Stock,DEO,56572.3,98.5,-1.8,15.07,22.54,14.18
+2026-12-24,NYSE,Ferguson Enterprises Inc. Common Stock,FERG,50735.9,241.88999938964844,-5.49,8.66,1.92,8.65
+2026-12-24,NASDAQ,Keurig Dr Pepper Inc. Common Stock,KDP,50609.0,33.40999984741211,-2.05,10.12,2.08,19.28
+2026-12-24,NYSE,Franco-Nevada Corporation,FNV,50063.5,256.54998779296875,-0.83,7.74,23.08,23.77
+2026-12-24,NASDAQ,eBay Inc. Common Stock,EBAY,49751.9,98.54000091552734,-9.92,-7.08,-11.82,13.13
+2026-12-24,NYSE,Westinghouse Air Brake Technologies Corporation Common Stock,WAB,49706.4,290.8299865722656,-0.78,1.27,7.87,36.25
+2026-12-24,NYSE,Cenovus Energy Inc Common Stock,CVE,49664.7,26.350000381469727,-5.32,-15.22,6.21,55.73
+2026-12-24,NYSE,L3Harris Technologies Inc. Common Stock,LHX,49544.3,274.75,2.74,16.04,-5.45,-6.41
+2026-12-24,NASDAQ,PayPal Holdings Inc. Common Stock,PYPL,49125.1,57.16999816894531,-3.36,8.83,32.4,-2.07
+2026-12-24,NYSE,Ford Motor Company Common Stock,F,49216.4,12.75,3.57,5.72,-8.27,-2.82
+2026-12-24,NYSE,Devon Energy Corporation Common Stock,DVN,48848.2,43.59000015258789,-0.77,-5.32,5.49,19.0
+2026-12-24,NASDAQ,Thomson Reuters Corporation Common Shares,TRI,48426.0,102.19000244140625,-5.19,4.99,25.13,-22.52
+2026-12-24,NYSE,Bloom Energy Corporation Class A Common Stock,BE,48200.9,212.4199981689453,10.39,-23.31,-29.82,144.47
+2026-12-24,NYSE,Humana Inc. Common Stock,HUM,48673.0,435.1099853515625,5.33,14.03,9.54,69.88
+2026-12-24,NASDAQ,Exelon Corporation Common Stock,EXC,48288.3,44.04999923706055,-4.09,9.03,-5.51,1.06
+2026-12-24,NYSE,Keysight Technologies Inc. Common Stock,KEYS,47484.7,307.6300048828125,7.08,-15.5,-12.12,51.4
+2026-12-24,NASDAQ,Roper Technologies Inc. Common Stock,ROP,47978.2,452.1300048828125,-6.22,29.4,33.61,1.57
+2026-12-24,NASDAQ,BeOne Medicines Ltd. American Depositary Shares,ONC,47893.9,452.5299987792969,5.18,23.66,58.8,48.95
+2026-12-24,NYSE,Chipotle Mexican Grill Inc. Common Stock,CMG,47234.2,37.16999816894531,-0.13,16.34,9.32,0.46
+2026-12-24,NYSE,Heico Corporation Common Stock,HEI,47893.5,348.1400146484375,1.74,14.83,-2.26,7.59
+2026-12-24,NYSE,Vylor Inc. Common Stock,VYLR,47121.6,67.68000030517578,0.15,0.0,0.0,0.0
+2026-12-24,NYSE,Fifth Third Bancorp Common Stock,FITB,47116.1,47.27000045776367,-7.96,-6.54,-16.14,0.98
+2026-12-24,NYSE,Ventas Inc. Common Stock,VTR,46959.2,93.12999725341797,6.36,9.54,4.88,20.35
+2026-12-24,NASDAQ,Lumentum Holdings Inc. Common Stock,LITE,46676.9,632.3300170898438,14.81,-34.9,-26.31,71.55
+2026-12-24,NYSE,Waste Connections Inc. Common Shares,WCN,46660.2,174.82000732421875,-4.82,13.57,4.88,-0.31
+2026-12-24,NASDAQ,iShares Bitcoin Trust ETF Shares,IBIT,46088.1,28.100000381469727,-14.64,-40.64,-15.59,-43.4
+2026-12-24,NYSE,Teva Pharmaceutical Industries Limited Ordinary Shares,TEVA,46626.4,40.83000183105469,1.77,3.11,20.51,30.82
+2026-12-24,NYSE,MSCI Inc. Common Stock,MSCI,45582.0,654.0499877929688,2.49,21.42,16.79,14.0
+2026-12-24,NYSE,Waters Corporation Common Stock,WAT,45435.5,486.1199951171875,3.23,10.64,29.62,27.98
+2026-12-24,NYSE,Ambev S.A. American Depositary Shares (Each representing 1 Common Share),ABEV,45472.3,2.5999999046325684,-8.45,-10.96,-17.2,5.26
+2026-12-24,NYSE,Arcelor Mittal NY Registry Shares NEW,MT,45248.9,61.619998931884766,2.12,-7.67,2.32,35.22
+2026-12-24,NYSE,Ares Management Corporation Class A Common Stock,ARES,45200.8,132.30999755859375,-4.04,13.89,18.87,-18.14
+2026-12-24,NYSE,State Street Corporation Common Stock,STT,44906.5,158.82000732421875,-3.05,-9.03,-6.36,23.11
+2026-12-24,NYSE,Yum! Brands Inc.,YUM,44796.5,167.8800048828125,1.98,23.13,5.02,10.97
+2026-12-24,NASDAQ,Baker Hughes Company Class A Common Stock,BKR,47141.4,48.81999969482422,1.94,-11.07,-12.04,7.2
+2026-12-24,NYSE,Carrier Global Corporation Common Stock,CARR,44704.3,50.97999954223633,-6.46,-7.07,-30.5,-3.52
+2026-12-24,NYSE,Block Inc. Class A Common Stock,XYZ,47001.6,74.3499984741211,-3.49,1.12,-2.17,14.23
+2026-12-24,NYSE,Consolidated Edison Inc. Common Stock,ED,44565.7,118.08999633789062,-0.84,15.54,6.74,18.9
+2026-12-24,NYSE,Viking Holdings Ltd Ordinary Shares,VIK,44393.6,96.94000244140625,-2.64,23.76,-7.39,35.75
+2026-12-24,NYSE,Coherent Corp. Common Stock,COHR,44089.2,257.3999938964844,6.08,-10.57,-34.75,39.46
+2026-12-24,NASDAQ,Natera Inc. Common Stock,NTRA,44085.7,313.8900146484375,-1.91,-24.05,15.63,37.02
+2026-12-24,NYSE,Ameriprise Financial Inc. Common Stock,AMP,44037.4,484.9800109863281,-3.85,-1.5,5.72,-1.09
+2026-12-24,NYSE,Veeva Systems Inc. Class A Common Stock,VEEV,43961.5,274.3800048828125,3.6,-3.88,54.61,22.91
+2026-12-24,NYSE,VALE S.A.  American Depositary Shares Each Representing one common share,VALE,43976.0,9.710000038146973,-6.0,-27.59,-35.44,-25.48
+2026-12-24,NYSE,Honda Motor Company Ltd. Common Stock,HMC,43726.7,35.36000061035156,4.49,11.9,30.43,19.95
+2026-12-24,NYSE,Nokia Corporation Sponsored American Depositary Shares,NOK,43526.2,8.279999732971191,4.68,-18.34,-37.65,27.98
+2026-12-24,NYSE,Fomento Economico Mexicano S.A.B. de C.V. Common Stock,FMX,43447.1,121.66000366210938,-5.15,2.61,-4.88,20.37
+2026-12-24,NASDAQ,Ferrovial N.V. Ordinary Shares,FER,43347.3,62.630001068115234,2.55,15.77,-8.72,-3.06
+2026-12-24,NASDAQ,Workday Inc. Class A Common Stock,WDAY,43299.3,167.0399932861328,-5.95,-12.3,36.45,-22.23
+2026-12-24,NYSE,Rockwell Automation Inc. Common Stock,ROK,43341.5,404.3299865722656,2.19,-7.12,-18.33,3.92
+2026-12-24,NYSE,Live Nation Entertainment Inc. Common Stock,LYV,43113.6,197.5,7.46,16.66,7.86,38.6
+2026-12-24,NASDAQ,Take-Two Interactive Software Inc. Common Stock,TTWO,43100.3,211.25,-11.09,1.81,-15.49,-17.49
+2026-12-24,NYSE,American International Group Inc. New Common Stock,AIG,42854.2,77.43000030517578,-5.5,4.04,3.89,-9.49
+2026-12-24,NYSE,Rocket Companies Inc. Class A Common Stock,RKT,42795.5,15.640000343322754,7.05,35.88,-0.7,-19.21
+2026-12-24,NASDAQ,BrightSpring Health Services Inc. Tangible Equity Unit,BTSGU,42375.8,227.52000427246094,6.02,20.72,-0.62,80.27
+2026-12-24,NYSE,Sea Limited American Depositary Shares each representing one Class A Ordinary Share,SE,42310.4,76.80999755859375,9.2,-21.11,-19.85,-39.79
+2026-12-24,NASDAQ,Paychex Inc. Common Stock,PAYX,42052.0,112.91999816894531,-2.06,14.64,14.84,0.66
+2026-12-24,NYSE,D.R. Horton Inc. Common Stock,DHI,41942.9,131.49000549316406,-13.33,-3.78,-19.27,-8.71
+2026-12-24,NYSE,Prudential Financial Inc. Common Stock,PRU,41935.2,111.30000305175781,-8.3,-2.01,3.12,-1.4
+2026-12-24,NASDAQ,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,STRC,41770.9,98.76000213623047,0.84,-0.59,16.38,-0.04
+2026-12-24,NYSE,Vistra Corp. Common Stock,VST,41687.8,148.74000549316406,17.24,7.51,-6.23,-7.8
+2026-12-24,NYSE,Haleon plc American Depositary Shares (Each representing two Ordinary Shares),HLN,41651.7,9.4399995803833,0.11,4.89,1.18,-6.63
+2026-12-24,NYSE,IQVIA Holdings Inc. Common Stock,IQV,41117.6,276.6700134277344,8.63,2.91,43.19,22.74
+2026-12-24,NYSE,Roblox Corporation Class A Common Stock,RBLX,41074.8,77.61000061035156,36.9,83.17,42.72,-4.22
+2026-12-24,NYSE,Kroger Company (The) Common Stock,KR,40980.9,69.16999816894531,3.15,18.0,24.56,10.71
+2026-12-24,NASDAQ,Royalty Pharma plc Class A Ordinary Shares,RPRX,40645.7,67.37000274658203,-3.06,15.44,20.15,74.35
+2026-12-24,NYSE,CBRE Group Inc Common Stock Class A,CBRE,40344.6,139.8000030517578,1.38,8.82,3.79,-13.05
+2026-12-24,NYSE,Comfort Systems USA Inc. Common Stock,FIX,39444.5,1191.3299560546875,3.32,-27.98,-39.89,27.65
+2026-12-24,NYSE,Sun Life Financial Inc. Common Stock,SLF,39393.9,68.98999786376953,-2.74,-11.52,-12.02,10.56
+2026-12-24,NYSE,AngloGold Ashanti PLC Ordinary Shares,AU,41473.1,76.19000244140625,-4.02,-18.9,-5.81,-10.66
+2026-12-24,NASDAQ,Zscaler Inc. Common Stock,ZS,39306.9,289.4200134277344,11.12,45.13,105.04,28.68
+2026-12-24,NYSE,Sysco Corporation Common Stock,SYY,41035.7,78.58000183105469,-3.44,0.8,-5.98,6.64
+2026-12-24,NYSE,Woodside Energy Group Limited American Depositary Shares each representing one Ordinary Share,WDS,39305.2,21.549999237060547,3.31,-2.8,11.54,38.23
+2026-12-24,NYSE,Estee Lauder Companies Inc. (The) Common Stock,EL,40620.9,104.06999969482422,-9.46,12.18,31.82,-0.62
+2026-12-24,NYSE,Alcon Inc. Ordinary Shares,ALC,39266.4,78.83000183105469,3.49,21.75,17.48,0.03
+2026-12-24,NYSE,WEC Energy Group Inc. Common Stock,WEC,39202.7,117.86000061035156,-0.03,16.95,0.93,11.76
+2026-12-24,NYSE,Ubiquiti Inc. Common Stock,UI,39779.2,842.1500244140625,25.16,48.39,57.7,52.19
+2026-12-24,NYSE,KB Financial Group Inc,KB,39168.2,107.72000122070312,-2.71,-12.49,2.63,25.2
+2026-12-24,NYSE,Chunghwa Telecom Co. Ltd.,CHT,39066.5,52.220001220703125,3.59,14.82,17.98,25.2
+2026-12-24,NASDAQ,Biogen Inc. Common Stock,BIIB,39054.1,304.42999267578125,16.69,34.78,40.9,72.98
+2026-12-24,NYSE,Pacific Gas & Electric Co. Common Stock,PCG,38634.7,15.010000228881836,4.82,22.53,-10.76,-6.6
+2026-12-24,NASDAQ,GE HealthCare Technologies Inc. Common Stock,GEHC,38259.9,79.62999725341797,-4.29,21.81,24.4,-2.91
+2026-12-24,NYSE,Vulcan Materials Company (Holding Company) Common Stock,VMC,37895.0,286.239990234375,-1.61,17.01,-2.97,0.36
+2026-12-24,NYSE,Carnival Corporation Ltd. Common Shares,CCL,37877.7,30.510000228881836,6.53,24.33,6.79,-0.1
+2026-12-24,NYSE,ORIX Corporation American Depositary Shares,IX,37858.2,33.34000015258789,-5.61,-11.59,-12.36,14.1
+2026-12-24,NASDAQ,Revolution Medicines Inc. Common Stock,RVMD,37630.5,184.72000122070312,2.98,-10.01,-1.37,131.91
+2026-12-24,NYSE,Public Service Enterprise Group Incorporated Common Stock,PEG,37535.7,75.58000183105469,1.26,12.24,-6.88,-5.88
+2026-12-24,NYSE,The Hartford Insurance Group Inc. Common Stock,HIG,37341.6,129.27999877929688,-5.75,5.66,-2.44,-6.18
+2026-12-24,NYSE,Banco Santander Brasil SA American Depositary Shares each representing one unit,BSBR,37243.9,4.820000171661377,-2.63,-13.46,-8.19,-21.11
+2026-12-24,NASDAQ,Fox Corporation Class A Common Stock,FOXA,37160.7,74.12999725341797,10.92,18.32,42.12,1.45
 2026-12-24,NASDAQ,Huntington Bancshares Incorporated Depositary Shares each representing a 1/1000th interest in a share of Huntington Series I Preferred Stock,HBANM,36942.0,17.739999771118164,-2.42,-11.74,-14.13,-19.66
-2026-12-24,NASDAQ,JD.com Inc. American Depositary Shares,JD,36758.4,,,,,
-2026-12-24,NYSE,The Hershey Company Common Stock,HSY,36725.1,,,,,
-2026-12-24,NYSE,TKO Group Holdings Inc. Class A Common Stock,TKO,36625.9,,,,,
-2026-12-24,NYSE,Ciena Corporation Common Stock,CIEN,36459.0,,,,,
-2026-12-24,NASDAQ,Okta Inc. Class A Common Stock,OKTA,36268.3,,,,,
-2026-12-24,NASDAQ,Old Dominion Freight Line Inc. Common Stock,ODFL,36265.1,,,,,
-2026-12-24,NASDAQ,Astera Labs Inc. Common Stock,ALAB,36151.9,,,,,
-2026-12-24,NASDAQ,Genmab A/S ADS,GMAB,36039.4,,,,,
-2026-12-24,NASDAQ,Arch Capital Group Ltd. Common Stock,ACGL,35915.2,,,,,
-2026-12-24,NYSE,Crown Castle Inc. Common Stock,CCI,35868.1,,,,,
-2026-12-24,NASDAQ,Interactive Brokers Group Inc. Class A Common Stock,IBKR,35446.3,,,,,
-2026-12-24,NASDAQ,Ericsson American Depositary Shares,ERIC,35298.1,,,,,
-2026-12-24,NASDAQ,United Airlines Holdings Inc. Common Stock,UAL,35117.8,,,,,
-2026-12-24,NASDAQ,Teradyne Inc. Common Stock,TER,34809.6,,,,,
+2026-12-24,NASDAQ,JD.com Inc. American Depositary Shares,JD,36758.4,27.31999969482422,2.71,2.71,7.22,-4.81
+2026-12-24,NASDAQ,Atlassian Corporation Class A Common Stock,TEAM,36757.9,128.67999267578125,-11.24,-28.23,65.42,-20.64
+2026-12-24,NYSE,The Hershey Company Common Stock,HSY,36725.1,174.74000549316406,-1.86,10.87,-0.4,-3.98
+2026-12-24,NYSE,TKO Group Holdings Inc. Class A Common Stock,TKO,36625.9,227.0500030517578,14.88,26.34,12.79,8.64
+2026-12-24,NYSE,Martin Marietta Materials Inc. Common Stock,MLM,38578.9,566.030029296875,4.03,17.97,-1.85,-9.09
+2026-12-24,NYSE,STMicroelectronics N.V. Common Stock,STM,36586.0,44.83000183105469,7.58,-15.99,-40.14,72.82
+2026-12-24,NYSE,Ciena Corporation Common Stock,CIEN,36459.0,267.3500061035156,-3.28,-24.01,-45.5,14.32
+2026-12-24,NASDAQ,Okta Inc. Class A Common Stock,OKTA,36268.3,230.47000122070312,6.6,10.21,68.9,166.53
+2026-12-24,NASDAQ,Old Dominion Freight Line Inc. Common Stock,ODFL,36265.1,172.1999969482422,-2.1,-0.94,-20.5,9.82
+2026-12-24,NASDAQ,Genmab A/S ADS,GMAB,36039.4,53.04999923706055,-8.36,48.7,93.12,72.24
+2026-12-24,NASDAQ,Insmed Incorporated Common Stock,INSM,37391.2,169.85000610351562,-0.41,48.81,59.3,-2.41
+2026-12-24,NASDAQ,Arch Capital Group Ltd. Common Stock,ACGL,35915.2,103.31999969482422,-5.31,11.87,6.45,7.71
+2026-12-24,NYSE,Crown Castle Inc. Common Stock,CCI,35868.1,91.88999938964844,8.02,37.87,21.34,3.4
+2026-12-24,NASDAQ,Interactive Brokers Group Inc. Class A Common Stock,IBKR,35446.3,82.87000274658203,4.83,-2.99,-4.79,28.86
+2026-12-24,NASDAQ,Ericsson American Depositary Shares,ERIC,35298.1,10.770000457763672,4.26,17.7,-3.41,11.61
+2026-12-24,NASDAQ,United Airlines Holdings Inc. Common Stock,UAL,35117.8,108.29000091552734,1.4,-2.4,-20.37,-3.16
+2026-12-24,NASDAQ,Teradyne Inc. Common Stock,TER,34809.6,220.35000610351562,-6.87,-45.04,-54.46,13.84
 2026-12-24,NYSE,PPL Corporation Corporate Units,PPLC,34671.6,44.869998931884766,-2.48,-0.31,-8.56,0.0
-2026-12-24,NASDAQ,Atlassian Corporation Class A Common Stock,TEAM,36757.9,,,,,
-2026-12-24,NYSE,Restaurant Brands International Inc. Common Shares,QSR,34594.9,,,,,
-2026-12-24,NASDAQ,Strategy Inc Common Stock Class A,MSTR,34472.6,,,,,
-2026-12-24,NYSE,STMicroelectronics N.V. Common Stock,STM,36586.0,,,,,
-2026-12-24,NYSE,ResMed Inc. Common Stock,RMD,34244.4,,,,,
-2026-12-24,NYSE,United Microelectronics Corporation (NEW) Common Stock,UMC,33988.0,,,,,
-2026-12-24,NYSE,Everpure Inc. Class A common stock,P,33854.2,,,,,
-2026-12-24,NASDAQ,NetApp Inc. Common Stock,NTAP,33915.7,,,,,
-2026-12-24,NYSE,Extra Space Storage Inc Common Stock,EXR,33793.8,,,,,
-2026-12-24,NYSE,Skydance Corporation Class B Common Stock,SKYD,33569.3,,,,,
-2026-12-24,NYSE,Zoetis Inc. Class A Common Stock,ZTS,33553.6,,,,,
-2026-12-24,NYSE,SharkNinja Inc. Ordinary Shares,SN,33390.4,,,,,
-2026-12-24,NYSE,Mettler-Toledo International Inc. Common Stock,MTD,33481.3,,,,,
-2026-12-24,NASDAQ,Willis Towers Watson Public Limited Company Ordinary Shares,WTW,33184.0,,,,,
-2026-12-24,NYSE,Ingersoll Rand Inc. Common Stock,IR,32722.3,,,,,
-2026-12-24,NASDAQ,Microchip Technology Incorporated Common Stock,MCHP,32854.8,,,,,
-2026-12-24,NASDAQ,Fiserv Inc. Common Stock,FISV,32715.6,,,,,
-2026-12-24,NYSE,Gold Fields Limited American Depositary Shares,GFI,32650.5,,,,,
-2026-12-24,NYSE,Centene Corporation Common Stock,CNC,32595.3,,,,,
-2026-12-24,NYSE,EQT Corporation Common Stock,EQT,32472.2,,,,,
-2026-12-24,NYSE,Archer-Daniels-Midland Company Common Stock,ADM,32300.6,,,,,
-2026-12-24,NYSE,Nutrien Ltd. Common Shares,NTR,32217.2,,,,,
-2026-12-24,NASDAQ,Rocket Lab Corporation Common Stock,RKLB,32157.2,,,,,
-2026-12-24,NYSE,Prudential Public Limited Company Common Stock,PUK,32107.3,,,,,
-2026-12-24,NASDAQ,Elbit Systems Ltd. Ordinary Shares,ESLT,31877.2,,,,,
-2026-12-24,NYSE,Ameren Corporation Common Stock,AEE,31828.4,,,,,
-2026-12-24,NASDAQ,DexCom Inc. Common Stock,DXCM,31756.8,,,,,
-2026-12-24,NYSE,Raymond James Financial Inc. Common Stock,RJF,31613.6,,,,,
-2026-12-24,NASDAQ,Steel Dynamics Inc.,STLD,31573.7,,,,,
-2026-12-24,NYSE,Banco Bradesco Sa American Depositary Shares,BBD,31463.2,,,,,
-2026-12-24,NASDAQ,Vodafone Group Plc American Depositary Shares,VOD,31511.2,,,,,
-2026-12-24,NYSE,Sunbelt Rentals Holdings Inc. Common Stock,SUNB,31404.4,,,,,0.0
-2026-12-24,NYSE,The Kraft Heinz Company Common Stock,KHC,31371.5,,,,,
-2026-12-24,NASDAQ,Roivant Sciences Ltd. Common Shares,ROIV,31337.3,,,,,
-2026-12-24,NASDAQ,Bending Spoons S.p.A. Ordinary Shares,BSP,31272.4,,,,0.0,0.0
-2026-12-24,NASDAQ,Illumina Inc. Common Stock,ILMN,31107.9,,,,,
-2026-12-24,NASDAQ,Copart Inc. (DE) Common Stock,CPRT,30755.8,,,,,
-2026-12-24,NYSE,Iron Mountain Incorporated (Delaware)Common Stock REIT,IRM,31073.0,,,,,
-2026-12-24,NYSE,Dollar General Corporation Common Stock,DG,30661.3,,,,,
-2026-12-24,NYSE,American Water Works Company Inc. Common Stock,AWK,30616.3,,,,,
-2026-12-24,NYSE,Fortis Inc. Common Shares,FTS,30396.1,,,,,
-2026-12-24,NYSE,Venture Global Inc. Class A common stock,VG,30337.7,,,,,
-2026-12-24,NYSE,Otis Worldwide Corporation Common Stock,OTIS,30300.7,,,,,
-2026-12-24,NASDAQ,Ryanair Holdings plc American Depositary Shares,RYAAY,30226.9,,,,,
-2026-12-24,NYSE,Labcorp Holdings Inc. Common Stock,LH,30122.0,,,,,
-2026-12-24,NYSE,Shinhan Financial Group Co Ltd American Depositary Shares,SHG,29958.0,,,,,
-2026-12-24,NYSE,Tenaris S.A. American Depositary Shares,TS,30046.3,,,,,
-2026-12-24,NYSE,Brookfield Infrastructure Partners Inc. Class A Subordinate Voting Shares,BIP,29819.2,,,,,
-2026-12-24,NYSE,Teledyne Technologies Incorporated Common Stock,TDY,29708.2,,,,,
-2026-12-24,NYSE,M&T Bank Corporation Common Stock,MTB,31128.1,,,,,
-2026-12-24,NASDAQ,Cincinnati Financial Corporation Common Stock,CINF,29645.9,,,,,
-2026-12-24,NASDAQ,Northern Trust Corporation Common Stock,NTRS,30672.3,,,,,
-2026-12-24,NYSE,Koninklijke Philips N.V. NY Registry Shares,PHG,29604.5,,,,,
-2026-12-24,NASDAQ,Axon Enterprise Inc. Common Stock,AXON,29599.2,,,,,
-2026-12-24,NYSE,Atmos Energy Corporation Common Stock,ATO,29485.6,,,,,
-2026-12-24,NYSE,Corpay Inc. Common Stock,CPAY,29309.0,,,,,
-2026-12-24,NYSE,W.R. Berkley Corporation Common Stock,WRB,29479.8,,,,,
-2026-12-24,NYSE,Coupang Inc. Class A Common Stock,CPNG,29268.2,,,,,
-2026-12-24,NASDAQ,Expedia Group Inc. Common Stock,EXPE,29242.8,,,,,
-2026-12-24,NYSE,Veralto Corp Common Stock,VLTO,29220.8,,,,,
-2026-12-24,NYSE,Cheniere Energy Partners LP Common Units,CQP,29096.7,,,,,
-2026-12-24,NYSE,HP Inc. Common Stock,HPQ,29055.7,,,,,
-2026-12-24,NYSE,Quest Diagnostics Incorporated Common Stock,DGX,28999.9,,,,,
-2026-12-24,NYSE,Pembina Pipeline Corp. Ordinary Shares (Canada),PBA,28806.1,,,,,
-2026-12-24,NASDAQ,VeriSign Inc. Common Stock,VRSN,28721.9,,,,,
-2026-12-24,NYSE,Twilio Inc. Class A Common Stock,TWLO,28721.7,,,,,
-2026-12-24,NASDAQ,Tradeweb Markets Inc. Class A Common Stock,TW,29794.4,,,,,
-2026-12-24,NYSE,DTE Energy Company Common Stock,DTE,28690.1,,,,,
-2026-12-24,NYSE,Credicorp Ltd. Common Stock,BAP,28686.3,,,,,
-2026-12-24,NASDAQ,Coinbase Global Inc. Class A Common Stock,COIN,28340.3,,,,,
-2026-12-24,NYSE,Nomura Holdings Inc ADR American Depositary Shares,NMR,27936.0,,,,,
-2026-12-24,NYSE,Cameco Corporation Common Stock,CCJ,27895.9,,,,,
-2026-12-24,NYSE,EMCOR Group Inc. Common Stock,EME,27800.3,,,,,
-2026-12-24,NYSE,Ecopetrol S.A. American Depositary Shares,EC,27733.2,,,,,
-2026-12-24,NASDAQ,Dollar Tree Inc. Common Stock,DLTR,27614.6,,,,,
-2026-12-24,NYSE,PPG Industries Inc. Common Stock,PPG,27610.3,,,,,
-2026-12-24,NYSE,Dover Corporation Common Stock,DOV,27559.2,,,,,
-2026-12-24,NYSE,Darden Restaurants Inc. Common Stock,DRI,27548.1,,,,,
-2026-12-24,NASDAQ,Ulta Beauty Inc. Common Stock,ULTA,27471.7,,,,,
-2026-12-24,NYSE,Eversource Energy (D/B/A) Common Stock,ES,27534.3,,,,,
-2026-12-24,NASDAQ,Cognizant Technology Solutions Corporation Class A Common Stock,CTSH,28350.7,,,,,
-2026-12-24,NYSE,VICI Properties Inc. Common Stock,VICI,27670.3,,,,,
+2026-12-24,NASDAQ,Strategy Inc Common Stock Class A,MSTR,34472.6,65.9000015258789,-17.16,-56.95,-24.19,-56.63
+2026-12-24,NYSE,Restaurant Brands International Inc. Common Shares,QSR,34594.9,80.37000274658203,5.46,13.07,10.84,17.79
+2026-12-24,NYSE,ResMed Inc. Common Stock,RMD,34244.4,243.2100067138672,1.68,10.0,24.8,0.97
+2026-12-24,NYSE,United Microelectronics Corporation (NEW) Common Stock,UMC,33988.0,12.520000457763672,-9.28,-48.88,-53.99,59.29
+2026-12-24,NASDAQ,NetApp Inc. Common Stock,NTAP,33915.7,206.17999267578125,21.86,-1.86,33.23,92.53
+2026-12-24,NYSE,Everpure Inc. Class A common stock,P,33854.2,140.69000244140625,32.54,7.58,78.56,109.95
+2026-12-24,NYSE,Extra Space Storage Inc Common Stock,EXR,33793.8,159.1300048828125,-0.39,21.0,9.52,22.2
+2026-12-24,NYSE,Skydance Corporation Class B Common Stock,SKYD,33569.3,8.770000457763672,34.1,-15.1,-11.05,-34.55
+2026-12-24,NYSE,Zoetis Inc. Class A Common Stock,ZTS,33553.6,84.3499984741211,3.69,20.79,17.38,-32.96
+2026-12-24,NASDAQ,Astera Labs Inc. Common Stock,ALAB,36151.9,207.0500030517578,-5.56,-41.83,-57.13,24.46
+2026-12-24,NYSE,Mettler-Toledo International Inc. Common Stock,MTD,33481.3,1692.52001953125,-0.64,12.02,32.49,21.4
+2026-12-24,NYSE,SharkNinja Inc. Ordinary Shares,SN,33390.4,245.92999267578125,4.34,36.54,61.51,119.78
+2026-12-24,NASDAQ,Willis Towers Watson Public Limited Company Ordinary Shares,WTW,33184.0,355.69000244140625,-0.13,23.4,36.09,8.24
+2026-12-24,NYSE,Ingersoll Rand Inc. Common Stock,IR,32722.3,85.41000366210938,-0.29,13.71,4.17,7.81
+2026-12-24,NASDAQ,Microchip Technology Incorporated Common Stock,MCHP,32854.8,67.30000305175781,8.65,-13.46,-26.21,5.62
+2026-12-24,NASDAQ,Fiserv Inc. Common Stock,FISV,32715.6,50.650001525878906,-13.55,12.11,3.26,-24.59
+2026-12-24,NYSE,Gold Fields Limited American Depositary Shares,GFI,32650.5,37.189998626708984,4.47,2.96,10.72,-14.82
+2026-12-24,NYSE,Centene Corporation Common Stock,CNC,32595.3,64.3499984741211,-3.31,3.59,0.25,56.38
+2026-12-24,NYSE,Nutrien Ltd. Common Shares,NTR,32217.2,67.02999877929688,-0.46,-4.58,6.48,8.6
+2026-12-24,NYSE,EQT Corporation Common Stock,EQT,32472.2,48.75,-6.23,0.39,-8.31,-9.05
+2026-12-24,NYSE,Archer-Daniels-Midland Company Common Stock,ADM,32300.6,61.88999938964844,-7.63,-22.03,-18.99,7.65
+2026-12-24,NASDAQ,Rocket Lab Corporation Common Stock,RKLB,32157.2,56.439998626708984,4.0,-19.0,-44.48,-19.09
+2026-12-24,NYSE,Prudential Public Limited Company Common Stock,PUK,32107.3,24.610000610351562,-2.69,-0.53,-8.21,-20.92
+2026-12-24,NASDAQ,Elbit Systems Ltd. Ordinary Shares,ESLT,31877.2,833.97998046875,19.11,22.28,9.92,44.36
+2026-12-24,NYSE,Ameren Corporation Common Stock,AEE,31828.4,109.7300033569336,-3.74,10.41,-2.93,9.88
+2026-12-24,NASDAQ,DexCom Inc. Common Stock,DXCM,31756.8,81.62000274658203,-1.08,-5.41,21.19,22.98
+2026-12-24,NYSE,Raymond James Financial Inc. Common Stock,RJF,31613.6,154.8800048828125,-5.24,-1.99,1.87,-3.56
+2026-12-24,NASDAQ,Steel Dynamics Inc.,STLD,31573.7,222.75999450683594,1.5,0.52,-2.92,31.46
+2026-12-24,NYSE,Sunbelt Rentals Holdings Inc. Common Stock,SUNB,31404.4,82.47000122070312,3.36,12.65,10.24,0.0
+2026-12-24,NYSE,Banco Bradesco Sa American Depositary Shares,BBD,31463.2,2.5199999809265137,-12.2,-28.41,-27.38,-24.32
+2026-12-24,NASDAQ,Vodafone Group Plc American Depositary Shares,VOD,31511.2,16.350000381469727,20.4,1.24,23.58,23.77
+2026-12-24,NYSE,The Kraft Heinz Company Common Stock,KHC,31371.5,24.56999969482422,-3.08,8.14,4.02,1.32
+2026-12-24,NASDAQ,Roivant Sciences Ltd. Common Shares,ROIV,31337.3,43.619998931884766,-2.13,19.28,23.26,101.01
+2026-12-24,NASDAQ,Bending Spoons S.p.A. Ordinary Shares,BSP,31272.4,41.29999923706055,-4.2,23.95,0.0,0.0
+2026-12-24,NASDAQ,Illumina Inc. Common Stock,ILMN,31107.9,232.75,9.28,-14.96,32.37,77.46
+2026-12-24,NASDAQ,Copart Inc. (DE) Common Stock,CPRT,30755.8,34.13999938964844,6.85,25.15,21.11,-12.8
+2026-12-24,NYSE,Iron Mountain Incorporated (Delaware)Common Stock REIT,IRM,31073.0,115.55999755859375,9.92,4.16,-8.51,39.31
+2026-12-24,NYSE,Dollar General Corporation Common Stock,DG,30661.3,139.50999450683594,1.12,16.67,21.2,5.08
+2026-12-24,NASDAQ,Northern Trust Corporation Common Stock,NTRS,30672.3,156.5399932861328,-7.4,-7.57,-9.95,14.61
+2026-12-24,NYSE,American Water Works Company Inc. Common Stock,AWK,30616.3,153.7899932861328,0.83,18.78,16.88,17.85
+2026-12-24,NYSE,Fortis Inc. Common Shares,FTS,30396.1,59.470001220703125,1.43,12.59,3.91,14.5
+2026-12-24,NYSE,Venture Global Inc. Class A common stock,VG,30337.7,11.5600004196167,-5.86,-8.54,3.86,69.5
+2026-12-24,NYSE,Otis Worldwide Corporation Common Stock,OTIS,30300.7,71.33999633789062,-9.32,10.91,-0.36,-18.33
+2026-12-24,NASDAQ,Ryanair Holdings plc American Depositary Shares,RYAAY,30226.9,59.5,7.07,8.16,-8.11,-17.58
+2026-12-24,NYSE,Labcorp Holdings Inc. Common Stock,LH,30122.0,381.2699890136719,2.92,23.74,36.17,51.97
+2026-12-24,NYSE,Tenaris S.A. American Depositary Shares,TS,30046.3,62.470001220703125,9.29,13.21,12.58,62.47
+2026-12-24,NYSE,Brookfield Infrastructure Partners Inc. Class A Subordinate Voting Shares,BIP,29819.2,50.939998626708984,5.03,43.29,39.6,46.63
+2026-12-24,NYSE,Teledyne Technologies Incorporated Common Stock,TDY,29708.2,667.25,2.85,9.96,0.05,30.65
+2026-12-24,NASDAQ,Tradeweb Markets Inc. Class A Common Stock,TW,29794.4,126.2300033569336,-1.58,25.18,26.66,17.38
+2026-12-24,NYSE,M&T Bank Corporation Common Stock,MTB,31128.1,192.07000732421875,-10.3,-11.73,-19.3,-4.67
+2026-12-24,NASDAQ,Cincinnati Financial Corporation Common Stock,CINF,29645.9,180.5500030517578,-4.92,13.29,-2.48,10.55
+2026-12-24,NASDAQ,Axon Enterprise Inc. Common Stock,AXON,29599.2,440.5299987792969,20.21,4.26,-21.42,-22.43
+2026-12-24,NYSE,Koninklijke Philips N.V. NY Registry Shares,PHG,29604.5,29.200000762939453,-1.12,19.53,7.39,7.83
+2026-12-24,NYSE,Atmos Energy Corporation Common Stock,ATO,29485.6,166.9499969482422,-2.54,6.72,-3.09,-0.41
+2026-12-24,NYSE,W.R. Berkley Corporation Common Stock,WRB,29479.8,74.86000061035156,-3.72,10.84,6.14,6.76
+2026-12-24,NYSE,Corpay Inc. Common Stock,CPAY,29309.0,470.8500061035156,3.92,21.17,41.28,56.46
+2026-12-24,NASDAQ,Expedia Group Inc. Common Stock,EXPE,29242.8,235.8800048828125,-5.15,-10.43,-7.82,-16.74
+2026-12-24,NYSE,Veralto Corp Common Stock,VLTO,29220.8,117.6500015258789,-1.21,24.73,32.67,17.91
+2026-12-24,NYSE,Cheniere Energy Partners LP Common Units,CQP,29096.7,61.97999954223633,4.47,1.84,1.69,15.89
+2026-12-24,NYSE,Shinhan Financial Group Co Ltd American Depositary Shares,SHG,29958.0,64.05000305175781,-0.3,-17.54,1.26,19.43
+2026-12-24,NYSE,Quest Diagnostics Incorporated Common Stock,DGX,28999.9,271.2099914550781,3.13,16.36,27.96,56.29
+2026-12-24,NYSE,Pembina Pipeline Corp. Ordinary Shares (Canada),PBA,28806.1,52.540000915527344,5.21,17.86,13.6,38.05
+2026-12-24,NYSE,HP Inc. Common Stock,HPQ,29055.7,32.939998626708984,7.44,5.31,50.14,47.85
+2026-12-24,NASDAQ,VeriSign Inc. Common Stock,VRSN,28721.9,342.3699951171875,5.91,21.4,36.1,40.92
+2026-12-24,NYSE,Twilio Inc. Class A Common Stock,TWLO,28721.7,176.22000122070312,-6.01,-39.75,-14.59,23.89
+2026-12-24,NYSE,Credicorp Ltd. Common Stock,BAP,28686.3,349.0799865722656,-4.01,-8.11,-10.4,21.63
+2026-12-24,NYSE,DTE Energy Company Common Stock,DTE,28690.1,137.7899932861328,0.25,13.13,-9.57,6.83
+2026-12-24,NASDAQ,Cognizant Technology Solutions Corporation Class A Common Stock,CTSH,28350.7,60.63999938964844,-4.34,5.57,56.57,-26.94
+2026-12-24,NASDAQ,Coinbase Global Inc. Class A Common Stock,COIN,28340.3,101.72000122070312,-2.11,-45.43,-30.42,-55.02
+2026-12-24,NYSE,Cameco Corporation Common Stock,CCJ,27895.9,67.6500015258789,3.06,-21.95,-33.59,-26.06
+2026-12-24,NYSE,Coupang Inc. Class A Common Stock,CPNG,29268.2,18.440000534057617,12.78,32.95,6.16,-21.83
+2026-12-24,NYSE,EMCOR Group Inc. Common Stock,EME,27800.3,690.0900268554688,5.98,-8.54,-16.84,12.8
+2026-12-24,NYSE,Ecopetrol S.A. American Depositary Shares,EC,27733.2,12.380000114440918,-8.77,-24.88,-13.06,23.55
+2026-12-24,NYSE,VICI Properties Inc. Common Stock,VICI,27670.3,24.09000015258789,-2.03,4.88,-9.27,-14.33
+2026-12-24,NYSE,PPG Industries Inc. Common Stock,PPG,27610.3,116.9800033569336,-5.82,12.12,-3.55,14.17
+2026-12-24,NYSE,Dover Corporation Common Stock,DOV,27559.2,196.19000244140625,-4.34,4.89,-12.52,0.49
+2026-12-24,NASDAQ,Ulta Beauty Inc. Common Stock,ULTA,27471.7,612.4600219726562,-5.74,12.14,35.81,1.23
+2026-12-24,NYSE,Eversource Energy (D/B/A) Common Stock,ES,27534.3,70.30999755859375,-2.75,9.59,-2.71,4.43
+2026-12-24,NYSE,Nomura Holdings Inc ADR American Depositary Shares,NMR,27936.0,8.850000381469727,-3.91,-9.51,0.8,5.48
+2026-12-24,NASDAQ,Dollar Tree Inc. Common Stock,DLTR,27614.6,147.30999755859375,0.0,29.2,21.79,19.75
+2026-12-24,NYSE,Darden Restaurants Inc. Common Stock,DRI,27548.1,244.86000061035156,0.25,26.71,18.86,33.06

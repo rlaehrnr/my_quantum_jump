@@ -1,502 +1,502 @@
 ﻿기준일,시장,종목명,종목코드,시가총액,종가,1개월(%),3개월(%),6개월(%),12개월(%)
-2026-12-24,US,Accenture,ACN,0,,,,,
-2026-12-24,US,Adobe Inc.,ADBE,0,,,,,
-2026-12-24,US,Airbnb,ABNB,0,,,,,
-2026-12-24,US,A. O. Smith,AOS,0,,,,,
-2026-12-24,US,3M,MMM,0,,,,,
-2026-12-24,US,Align Technology,ALGN,0,,,,,
-2026-12-24,US,Akamai Technologies,AKAM,0,,,,,
+2026-12-24,US,Airbnb,ABNB,0,184.6199951171875,3.66,14.92,29.01,36.03
+2026-12-24,US,Adobe Inc.,ADBE,0,209.3000030517578,-7.57,-12.77,2.09,-40.2
+2026-12-24,US,Accenture,ACN,0,225.75999450683594,-5.28,23.12,81.42,-15.86
+2026-12-24,US,A. O. Smith,AOS,0,61.63999938964844,-6.28,9.35,-1.72,-7.83
+2026-12-24,US,3M,MMM,0,186.99000549316406,-1.6,13.91,15.49,16.8
+2026-12-24,US,Abbott Laboratories,ABT,0,108.02999877929688,1.69,9.31,19.05,-13.78
+2026-12-24,US,Akamai Technologies,AKAM,0,118.58999633789062,26.03,11.51,0.32,35.92
 2026-12-24,US,AES Corporation,AES,0,15.039999961853027,0.0,0.0,0.0,0.0
-2026-12-24,US,AbbVie,ABBV,0,,,,,
-2026-12-24,US,Abbott Laboratories,ABT,0,,,,,
-2026-12-24,US,Advanced Micro Devices,AMD,0,,,,,
-2026-12-24,US,Aflac,AFL,0,,,,,
-2026-12-24,US,Alexandria Real Estate Equities,ARE,0,,,,,
-2026-12-24,US,Air Products,APD,0,,,,,
-2026-12-24,US,Albemarle Corporation,ALB,0,,,,,
-2026-12-24,US,Alphabet Inc. (Class C),GOOG,0,,,,,
-2026-12-24,US,Allstate,ALL,0,,,,,
-2026-12-24,US,Allegion,ALLE,0,,,,,
-2026-12-24,US,Amazon,AMZN,0,,,,,
-2026-12-24,US,Agilent Technologies,A,0,,,,,
-2026-12-24,US,Alliant Energy,LNT,0,,,,,
-2026-12-24,US,Altria,MO,0,,,,,
-2026-12-24,US,Amcor,AMCR,0,,,,,
-2026-12-24,US,Alphabet Inc. (Class A),GOOGL,0,,,,,
-2026-12-24,US,American Electric Power,AEP,0,,,,,
-2026-12-24,US,American Tower,AMT,0,,,,,
-2026-12-24,US,American Water Works,AWK,0,,,,,
-2026-12-24,US,Amgen,AMGN,0,,,,,
-2026-12-24,US,Ameren,AEE,0,,,,,
-2026-12-24,US,Ameriprise Financial,AMP,0,,,,,
-2026-12-24,US,Ametek,AME,0,,,,,
-2026-12-24,US,Arch Capital Group,ACGL,0,,,,,
-2026-12-24,US,Analog Devices,ADI,0,,,,,
-2026-12-24,US,AppLovin,APP,0,,,,,
-2026-12-24,US,Amphenol,APH,0,,,,,
-2026-12-24,US,Aptiv,APTV,0,,,,,
-2026-12-24,US,American International Group,AIG,0,,,,,
-2026-12-24,US,Applied Materials,AMAT,0,,,,,
-2026-12-24,US,American Express,AXP,0,,,,,
-2026-12-24,US,APA Corporation,APA,0,,,,,
-2026-12-24,US,Arista Networks,ANET,0,,,,,
-2026-12-24,US,Aon plc,AON,0,,,,,
-2026-12-24,US,Autodesk,ADSK,0,,,,,
-2026-12-24,US,Archer Daniels Midland,ADM,0,,,,,
-2026-12-24,US,Assurant,AIZ,0,,,,,
-2026-12-24,US,Apple Inc.,AAPL,0,,,,,
-2026-12-24,US,Ares Management,ARES,0,,,,,
-2026-12-24,US,Arthur J. Gallagher & Co.,AJG,0,,,,,
-2026-12-24,US,AT&T,T,0,,,,,
-2026-12-24,US,Axon Enterprise,AXON,0,,,,,
-2026-12-24,US,AutoZone,AZO,0,,,,,
-2026-12-24,US,Automatic Data Processing,ADP,0,,,,,
-2026-12-24,US,Atmos Energy,ATO,0,,,,,
-2026-12-24,US,Avery Dennison,AVY,0,,,,,
-2026-12-24,US,Bank of America,BAC,0,,,,,
-2026-12-24,US,Baker Hughes,BKR,0,,,,,
+2026-12-24,US,AbbVie,ABBV,0,292.6199951171875,0.52,11.86,16.29,28.07
+2026-12-24,US,Align Technology,ALGN,0,147.22999572753906,-8.95,1.29,-12.71,-5.71
+2026-12-24,US,Advanced Micro Devices,AMD,0,481.1000061035156,12.46,-21.36,-17.18,124.65
+2026-12-24,US,Alexandria Real Estate Equities,ARE,0,40.15999984741211,-6.78,-15.38,-24.01,-17.94
+2026-12-24,US,Air Products,APD,0,296.1600036621094,-6.93,6.44,1.02,19.89
+2026-12-24,US,Aflac,AFL,0,116.30000305175781,-7.9,4.04,-0.81,5.47
+2026-12-24,US,Albemarle Corporation,ALB,0,82.70999908447266,0.32,-21.81,-38.75,-41.52
+2026-12-24,US,Alphabet Inc. (Class C),GOOG,0,289.20001220703125,-0.88,-15.13,-18.15,-7.84
+2026-12-24,US,Allegion,ALLE,0,182.75999450683594,-4.38,18.85,30.09,14.78
+2026-12-24,US,Allstate,ALL,0,264.2699890136719,-0.63,19.12,11.07,26.96
+2026-12-24,US,Amazon,AMZN,0,274.2099914550781,5.98,10.06,15.05,18.8
+2026-12-24,US,Agilent Technologies,A,0,185.35000610351562,2.26,7.57,39.54,36.22
+2026-12-24,US,Alliant Energy,LNT,0,71.30999755859375,-1.75,12.65,-6.53,9.69
+2026-12-24,US,Amcor,AMCR,0,41.38999938964844,-9.07,-1.12,-4.52,-0.74
+2026-12-24,US,Alphabet Inc. (Class A),GOOGL,0,292.9100036621094,-0.76,-14.87,-18.04,-6.42
+2026-12-24,US,Altria,MO,0,77.41999816894531,1.3,14.97,7.6,34.27
+2026-12-24,US,American Electric Power,AEP,0,126.7300033569336,-0.23,6.82,-7.37,9.9
+2026-12-24,US,American Tower,AMT,0,204.2899932861328,10.68,24.8,24.89,16.36
+2026-12-24,US,American Water Works,AWK,0,153.7899932861328,0.83,18.78,16.88,17.85
+2026-12-24,US,Amgen,AMGN,0,476.44000244140625,2.13,13.03,31.57,45.56
+2026-12-24,US,Ameren,AEE,0,109.7300033569336,-3.74,10.41,-2.93,9.88
+2026-12-24,US,Ameriprise Financial,AMP,0,484.9800109863281,-3.85,-1.5,5.72,-1.09
+2026-12-24,US,Ametek,AME,0,241.4499969482422,2.27,-2.54,-0.2,17.6
+2026-12-24,US,AppLovin,APP,0,505.6499938964844,23.66,74.1,-1.86,-24.96
+2026-12-24,US,Analog Devices,ADI,0,359.32000732421875,2.41,-9.43,-9.53,32.49
+2026-12-24,US,Amphenol,APH,0,78.47000122070312,-1.02,-6.92,-10.99,16.13
+2026-12-24,US,Arch Capital Group,ACGL,0,103.31999969482422,-5.31,11.87,6.45,7.71
+2026-12-24,US,Aptiv,APTV,0,37.58000183105469,-0.34,-12.65,-38.77,-50.61
+2026-12-24,US,Applied Materials,AMAT,0,297.5199890136719,-10.29,-41.82,-58.85,15.77
+2026-12-24,US,American International Group,AIG,0,77.43000030517578,-5.5,4.04,3.89,-9.49
+2026-12-24,US,American Express,AXP,0,306.6600036621094,-2.91,0.84,-9.34,-17.11
+2026-12-24,US,APA Corporation,APA,0,41.90999984741211,-10.39,0.89,28.68,71.34
+2026-12-24,US,Aon plc,AON,0,328.79998779296875,-3.96,18.8,-0.87,-6.82
+2026-12-24,US,Arista Networks,ANET,0,234.5399932861328,28.78,15.2,38.06,79.0
+2026-12-24,US,Autodesk,ADSK,0,218.6699981689453,-9.48,4.63,12.47,-26.13
+2026-12-24,US,Archer Daniels Midland,ADM,0,61.88999938964844,-7.63,-22.03,-18.99,7.65
+2026-12-24,US,Assurant,AIZ,0,305.4100036621094,-5.75,15.91,13.73,26.81
+2026-12-24,US,Apple Inc.,AAPL,0,345.6700134277344,-2.35,3.8,19.46,27.15
+2026-12-24,US,Arthur J. Gallagher & Co.,AJG,0,286.6700134277344,-1.22,25.67,24.87,10.77
+2026-12-24,US,Ares Management,ARES,0,132.30999755859375,-4.04,13.89,18.87,-18.14
+2026-12-24,US,Axon Enterprise,AXON,0,440.5299987792969,20.21,4.26,-21.42,-22.43
+2026-12-24,US,AT&T,T,0,24.440000534057617,5.8,0.16,18.07,-1.61
+2026-12-24,US,AutoZone,AZO,0,3055.06005859375,-6.47,7.95,-4.41,-9.92
+2026-12-24,US,Automatic Data Processing,ADP,0,317.5899963378906,0.77,23.07,41.81,23.47
+2026-12-24,US,Atmos Energy,ATO,0,166.9499969482422,-2.54,6.72,-3.09,-0.41
+2026-12-24,US,Avery Dennison,AVY,0,176.0399932861328,-7.07,3.15,8.43,-3.21
+2026-12-24,US,Bank of America,BAC,0,47.45000076293945,-2.45,-12.82,-16.73,-13.73
 2026-12-24,US,Bio-Techne,TECH,0,72.98999786376953,0.0,0.0,0.0,0.0
-2026-12-24,US,Ball Corporation,BALL,0,,,,,
-2026-12-24,US,Biogen,BIIB,0,,,,,
-2026-12-24,US,Becton Dickinson,BDX,0,,,,,
-2026-12-24,US,"Block, Inc.",XYZ,0,,,,,
-2026-12-24,US,Best Buy,BBY,0,,,,,
-2026-12-24,US,Blackstone Inc.,BX,0,,,,,
-2026-12-24,US,Booking Holdings,BKNG,0,,,,,
-2026-12-24,US,Baxter International,BAX,0,,,,,
-2026-12-24,US,Bloom Energy,BE,0,,,,,
-2026-12-24,US,BlackRock,BLK,0,,,,,
-2026-12-24,US,Broadcom,AVGO,0,,,,,
-2026-12-24,US,Boston Scientific,BSX,0,,,,,
-2026-12-24,US,Apollo Global Management,APO,0,,,,,
-2026-12-24,US,Broadridge Financial Solutions,BR,0,,,,,
-2026-12-24,US,BNY Mellon,BNY,0,,,,,
-2026-12-24,US,Bristol Myers Squibb,BMY,0,,,,,
-2026-12-24,US,Cadence Design Systems,CDNS,0,,,,,
-2026-12-24,US,Boeing,BA,0,,,,,
-2026-12-24,US,"BXP, Inc.",BXP,0,,,,,
-2026-12-24,US,Bunge Global,BG,0,,,,,
-2026-12-24,US,Brown & Brown,BRO,0,,,,,
-2026-12-24,US,C.H. Robinson,CHRW,0,,,,,
-2026-12-24,US,Camden Property Trust,CPT,0,,,,,
-2026-12-24,US,Carrier Global,CARR,0,,,,,
-2026-12-24,US,Capital One,COF,0,,,,,
-2026-12-24,US,CBRE Group,CBRE,0,,,,,
-2026-12-24,US,Carnival Corporation,CCL,0,,,,,
-2026-12-24,US,Carvana,CVNA,0,,,,,
-2026-12-24,US,Centene Corporation,CNC,0,,,,,
-2026-12-24,US,Cardinal Health,CAH,0,,,,,
-2026-12-24,US,CDW Corporation,CDW,0,,,,,
-2026-12-24,US,Charter Communications,CHTR,0,,,,,
-2026-12-24,US,Cencora,COR,0,,,,,
-2026-12-24,US,Cboe Global Markets,CBOE,0,,,,,
-2026-12-24,US,Caterpillar Inc.,CAT,0,,,,,
-2026-12-24,US,Charles River Laboratories,CRL,0,,,,,
-2026-12-24,US,Chubb Limited,CB,0,,,,,
-2026-12-24,US,Charles Schwab Corporation,SCHW,0,,,,,
-2026-12-24,US,Chipotle Mexican Grill,CMG,0,,,,,
-2026-12-24,US,Chevron Corporation,CVX,0,,,,,
-2026-12-24,US,CenterPoint Energy,CNP,0,,,,,
-2026-12-24,US,Church & Dwight,CHD,0,,,,,
-2026-12-24,US,CF Industries,CF,0,,,,,
-2026-12-24,US,Cigna,CI,0,,,,,
-2026-12-24,US,Ciena,CIEN,0,,,,,
-2026-12-24,US,Cincinnati Financial,CINF,0,,,,,
-2026-12-24,US,Citizens Financial Group,CFG,0,,,,,
-2026-12-24,US,Cintas,CTAS,0,,,,,
-2026-12-24,US,Cognizant,CTSH,0,,,,,
-2026-12-24,US,Cisco,CSCO,0,,,,,
-2026-12-24,US,Citigroup,C,0,,,,,
-2026-12-24,US,CME Group,CME,0,,,,,
-2026-12-24,US,Clorox,CLX,0,,,,,
-2026-12-24,US,Coinbase,COIN,0,,,,,
-2026-12-24,US,Coherent Corp.,COHR,0,,,,,
-2026-12-24,US,Coca-Cola Company (The),KO,0,,,,,
-2026-12-24,US,Comcast,CMCSA,0,,,,,
-2026-12-24,US,CMS Energy,CMS,0,,,,,
-2026-12-24,US,Colgate-Palmolive,CL,0,,,,,
-2026-12-24,US,ConocoPhillips,COP,0,,,,,
-2026-12-24,US,Constellation Energy,CEG,0,,,,,
-2026-12-24,US,Constellation Brands,STZ,0,,,,,
-2026-12-24,US,Copart,CPRT,0,,,,,
-2026-12-24,US,Comfort Systems USA,FIX,0,,,,,
-2026-12-24,US,Corning Inc.,GLW,0,,,,,
-2026-12-24,US,CoStar Group,CSGP,0,,,,,
-2026-12-24,US,Cooper Companies (The),COO,0,,,,,
-2026-12-24,US,Consolidated Edison,ED,0,,,,,
-2026-12-24,US,Corpay,CPAY,0,,,,,
-2026-12-24,US,CrowdStrike,CRWD,0,,,,,
-2026-12-24,US,Costco,COST,0,,,,,
-2026-12-24,US,CRH plc,CRH,0,,,,,
-2026-12-24,US,DaVita,DVA,0,,,,,
-2026-12-24,US,CSX Corporation,CSX,0,,,,,
-2026-12-24,US,Casey's,CASY,0,,,,,
-2026-12-24,US,Deckers Brands,DECK,0,,,,,
-2026-12-24,US,Darden Restaurants,DRI,0,,,,,
-2026-12-24,US,Dell Technologies,DELL,0,,,,,
-2026-12-24,US,Datadog,DDOG,0,,,,,
-2026-12-24,US,CVS Health,CVS,0,,,,,
-2026-12-24,US,Danaher Corporation,DHR,0,,,,,
-2026-12-24,US,Crown Castle,CCI,0,,,,,
-2026-12-24,US,Delta Air Lines,DAL,0,,,,,
-2026-12-24,US,Cummins,CMI,0,,,,,
-2026-12-24,US,Deere & Company,DE,0,,,,,
-2026-12-24,US,Devon Energy,DVN,0,,,,,
-2026-12-24,US,Diamondback Energy,FANG,0,,,,,
-2026-12-24,US,Dollar General,DG,0,,,,,
-2026-12-24,US,Dollar Tree,DLTR,0,,,,,
-2026-12-24,US,Dexcom,DXCM,0,,,,,
-2026-12-24,US,DoorDash,DASH,0,,,,,
-2026-12-24,US,Digital Realty,DLR,0,,,,,
-2026-12-24,US,Domino's,DPZ,0,,,,,
-2026-12-24,US,Dover Corporation,DOV,0,,,,,
-2026-12-24,US,Dominion Energy,D,0,,,,,
-2026-12-24,US,EchoStar,ECHO,0,,,,,
-2026-12-24,US,Dow Inc.,DOW,0,,,,,
-2026-12-24,US,D. R. Horton,DHI,0,,,,,
-2026-12-24,US,eBay Inc.,EBAY,0,,,,,
-2026-12-24,US,Duke Energy,DUK,0,,,,,
-2026-12-24,US,Ecolab,ECL,0,,,,,
-2026-12-24,US,Elevance Health,ELV,0,,,,,
-2026-12-24,US,DTE Energy,DTE,0,,,,,
-2026-12-24,US,Eaton Corporation,ETN,0,,,,,
-2026-12-24,US,EOG Resources,EOG,0,,,,,
-2026-12-24,US,DuPont,DD,0,,,,,
-2026-12-24,US,Equinix,EQIX,0,,,,,
-2026-12-24,US,Emerson Electric,EMR,0,,,,,
-2026-12-24,US,Edwards Lifesciences,EW,0,,,,,
-2026-12-24,US,EQT Corporation,EQT,0,,,,,
-2026-12-24,US,Erie Indemnity,ERIE,0,,,,,
-2026-12-24,US,Everest Group,EG,0,,,,,
-2026-12-24,US,Estée Lauder Companies (The),EL,0,,,,,
-2026-12-24,US,Edison International,EIX,0,,,,,
-2026-12-24,US,Emcor,EME,0,,,,,
-2026-12-24,US,Everpure,P,0,,,,,
-2026-12-24,US,Expedia Group,EXPE,0,,,,,
-2026-12-24,US,Evergy,EVRG,0,,,,,
-2026-12-24,US,Expand Energy,EXE,0,,,,,
-2026-12-24,US,"F5, Inc.",FFIV,0,,,,,
-2026-12-24,US,Essex Property Trust,ESS,0,,,,,
-2026-12-24,US,Eversource Energy,ES,0,,,,,
-2026-12-24,US,Exelon,EXC,0,,,,,
-2026-12-24,US,FactSet,FDS,0,,,,,
-2026-12-24,US,Entergy,ETR,0,,,,,
-2026-12-24,US,Fair Isaac,FICO,0,,,,,
-2026-12-24,US,Expeditors International,EXPD,0,,,,,
-2026-12-24,US,ExxonMobil,XOM,0,,,,,
-2026-12-24,US,FedEx,FDX,0,,,,,
-2026-12-24,US,FedEx Freight,FDXF,0,,,,,0.0
-2026-12-24,US,Fastenal,FAST,0,,,,,
-2026-12-24,US,Equifax,EFX,0,,,,,
-2026-12-24,US,Fidelity National Information Services,FIS,0,,,,,
-2026-12-24,US,Ferguson Enterprises,FERG,0,,,,,
-2026-12-24,US,Extra Space Storage,EXR,0,,,,,
-2026-12-24,US,Flex Ltd.,FLEX,0,,,,,
-2026-12-24,US,Federal Realty Investment Trust,FRT,0,,,,,
-2026-12-24,US,First Solar,FSLR,0,,,,,
-2026-12-24,US,Fiserv,FISV,0,,,,,
-2026-12-24,US,FirstEnergy,FE,0,,,,,
-2026-12-24,US,Fifth Third Bancorp,FITB,0,,,,,
-2026-12-24,US,Fox Corporation (Class A),FOXA,0,,,,,
-2026-12-24,US,Fortive,FTV,0,,,,,
-2026-12-24,US,Fortinet,FTNT,0,,,,,
-2026-12-24,US,Fox Corporation (Class B),FOX,0,,,,,
-2026-12-24,US,GE HealthCare,GEHC,0,,,,,
-2026-12-24,US,Gartner,IT,0,,,,,
-2026-12-24,US,GE Vernova,GEV,0,,,,,
-2026-12-24,US,Franklin Resources,BEN,0,,,,,
-2026-12-24,US,Garmin,GRMN,0,,,,,
-2026-12-24,US,Gen Digital,GEN,0,,,,,
-2026-12-24,US,Freeport-McMoRan,FCX,0,,,,,
-2026-12-24,US,Ford Motor Company,F,0,,,,,
-2026-12-24,US,GE Aerospace,GE,0,,,,,
-2026-12-24,US,General Motors,GM,0,,,,,
-2026-12-24,US,GoDaddy,GDDY,0,,,,,
-2026-12-24,US,Generac,GNRC,0,,,,,
-2026-12-24,US,Gilead Sciences,GILD,0,,,,,
-2026-12-24,US,General Mills,GIS,0,,,,,
-2026-12-24,US,Global Payments,GPN,0,,,,,
-2026-12-24,US,Goldman Sachs,GS,0,,,,,
-2026-12-24,US,General Dynamics,GD,0,,,,,
-2026-12-24,US,Genuine Parts Company,GPC,0,,,,,
-2026-12-24,US,Henry Schein,HSIC,0,,,,,
-2026-12-24,US,Globe Life,GL,0,,,,,
-2026-12-24,US,Hartford (The),HIG,0,,,,,
-2026-12-24,US,Hewlett Packard Enterprise,HPE,0,,,,,
-2026-12-24,US,Hasbro,HAS,0,,,,,
-2026-12-24,US,Halliburton,HAL,0,,,,,
-2026-12-24,US,HCA Healthcare,HCA,0,,,,,
-2026-12-24,US,Healthpeak Properties,DOC,0,,,,,
-2026-12-24,US,Hilton Worldwide,HLT,0,,,,,
-2026-12-24,US,Honeywell Aerospace,HONA,0,,,,,0.0
-2026-12-24,US,Hershey Company (The),HSY,0,,,,,
-2026-12-24,US,Hormel Foods,HRL,0,,,,,
-2026-12-24,US,Honeywell Technologies,HON,0,,,,,
-2026-12-24,US,Huntington Ingalls Industries,HII,0,,,,,
-2026-12-24,US,Howmet Aerospace,HWM,0,,,,,
-2026-12-24,US,Host Hotels & Resorts,HST,0,,,,,
-2026-12-24,US,HP Inc.,HPQ,0,,,,,
-2026-12-24,US,Idexx Laboratories,IDXX,0,,,,,
-2026-12-24,US,Humana,HUM,0,,,,,
-2026-12-24,US,IDEX Corporation,IEX,0,,,,,
-2026-12-24,US,"Illumina, Inc.",ILMN,0,,,,,
-2026-12-24,US,IBM,IBM,0,,,,,
-2026-12-24,US,Home Depot (The),HD,0,,,,,
-2026-12-24,US,Huntington Bancshares,HBAN,0,,,,,
-2026-12-24,US,Insulet Corporation,PODD,0,,,,,
-2026-12-24,US,Ingersoll Rand,IR,0,,,,,
-2026-12-24,US,Hubbell Incorporated,HUBB,0,,,,,
-2026-12-24,US,Interactive Brokers,IBKR,0,,,,,
-2026-12-24,US,Intuitive Surgical,ISRG,0,,,,,
-2026-12-24,US,Incyte,INCY,0,,,,,
-2026-12-24,US,International Flavors & Fragrances,IFF,0,,,,,
-2026-12-24,US,Intuit,INTU,0,,,,,
-2026-12-24,US,Intel,INTC,0,,,,,
-2026-12-24,US,Illinois Tool Works,ITW,0,,,,,
-2026-12-24,US,Intercontinental Exchange,ICE,0,,,,,
-2026-12-24,US,Invesco,IVZ,0,,,,,
-2026-12-24,US,Invitation Homes,INVH,0,,,,,
-2026-12-24,US,Jabil,JBL,0,,,,,
-2026-12-24,US,Jacobs Solutions,J,0,,,,,
-2026-12-24,US,International Paper,IP,0,,,,,
-2026-12-24,US,Keysight Technologies,KEYS,0,,,,,
-2026-12-24,US,Keurig Dr Pepper,KDP,0,,,,,
-2026-12-24,US,Jack Henry & Associates,JKHY,0,,,,,
-2026-12-24,US,Johnson Controls,JCI,0,,,,,
-2026-12-24,US,IQVIA,IQV,0,,,,,
-2026-12-24,US,Iron Mountain,IRM,0,,,,,
-2026-12-24,US,J.B. Hunt,JBHT,0,,,,,
-2026-12-24,US,KKR & Co.,KKR,0,,,,,
-2026-12-24,US,Kraft Heinz,KHC,0,,,,,
-2026-12-24,US,JPMorgan Chase,JPM,0,,,,,
-2026-12-24,US,Kinder Morgan,KMI,0,,,,,
-2026-12-24,US,Kimco Realty,KIM,0,,,,,
-2026-12-24,US,Johnson & Johnson,JNJ,0,,,,,
-2026-12-24,US,KeyCorp,KEY,0,,,,,
-2026-12-24,US,KLA Corporation,KLAC,0,,,,,
-2026-12-24,US,Kroger,KR,0,,,,,
-2026-12-24,US,Leidos,LDOS,0,,,,,
-2026-12-24,US,Kimberly-Clark,KMB,0,,,,,
-2026-12-24,US,L3Harris,LHX,0,,,,,
-2026-12-24,US,Las Vegas Sands,LVS,0,,,,,
-2026-12-24,US,Lam Research,LRCX,0,,,,,
-2026-12-24,US,Labcorp,LH,0,,,,,
-2026-12-24,US,Live Nation Entertainment,LYV,0,,,,,
-2026-12-24,US,Lennar,LEN,0,,,,,
-2026-12-24,US,Lilly (Eli),LLY,0,,,,,
-2026-12-24,US,Lululemon Athletica,LULU,0,,,,,
-2026-12-24,US,Lennox International,LII,0,,,,,
-2026-12-24,US,Loews Corporation,L,0,,,,,
-2026-12-24,US,Marathon Petroleum,MPC,0,,,,,
-2026-12-24,US,Lumentum,LITE,0,,,,,
-2026-12-24,US,Linde plc,LIN,0,,,,,
-2026-12-24,US,LyondellBasell,LYB,0,,,,,
-2026-12-24,US,Marvell Technology,MRVL,0,,,,,
-2026-12-24,US,Lockheed Martin,LMT,0,,,,,
-2026-12-24,US,Marriott International,MAR,0,,,,,
-2026-12-24,US,Lowe's,LOW,0,,,,,
-2026-12-24,US,M&T Bank,MTB,0,,,,,
-2026-12-24,US,Martin Marietta Materials,MLM,0,,,,,
-2026-12-24,US,Masco,MAS,0,,,,,
-2026-12-24,US,Mastercard,MA,0,,,,,
-2026-12-24,US,McCormick & Company,MKC,0,,,,,
-2026-12-24,US,Marsh McLennan,MRSH,0,,,,,
-2026-12-24,US,McKesson,MCK,0,,,,,
-2026-12-24,US,Meta Platforms,META,0,,,,,
-2026-12-24,US,McDonald's,MCD,0,,,,,
-2026-12-24,US,Mettler Toledo,MTD,0,,,,,
-2026-12-24,US,Medtronic,MDT,0,,,,,
-2026-12-24,US,Moderna,MRNA,0,,,,,
-2026-12-24,US,Monster Beverage,MNST,0,,,,,
-2026-12-24,US,MGM Resorts,MGM,0,,,,,
-2026-12-24,US,Mid-America Apartment Communities,MAA,0,,,,,
-2026-12-24,US,MetLife,MET,0,,,,,
-2026-12-24,US,Microchip Technology,MCHP,0,,,,,
-2026-12-24,US,Mondelez International,MDLZ,0,,,,,
-2026-12-24,US,Microsoft,MSFT,0,,,,,
-2026-12-24,US,MSCI,MSCI,0,,,,,
-2026-12-24,US,Merck & Co.,MRK,0,,,,,
-2026-12-24,US,Micron Technology,MU,0,,,,,
-2026-12-24,US,Netflix,NFLX,0,,,,,
-2026-12-24,US,Morgan Stanley,MS,0,,,,,
-2026-12-24,US,Moody's Corporation,MCO,0,,,,,
-2026-12-24,US,Monolithic Power Systems,MPWR,0,,,,,
-2026-12-24,US,Mosaic Company (The),MOS,0,,,,,
-2026-12-24,US,"Nasdaq, Inc.",NDAQ,0,,,,,
-2026-12-24,US,NetApp,NTAP,0,,,,,
-2026-12-24,US,News Corp (Class A),NWSA,0,,,,,
-2026-12-24,US,Newmont,NEM,0,,,,,
-2026-12-24,US,News Corp (Class B),NWS,0,,,,,
-2026-12-24,US,"Nike, Inc.",NKE,0,,,,,
-2026-12-24,US,Motorola Solutions,MSI,0,,,,,
-2026-12-24,US,NiSource,NI,0,,,,,
-2026-12-24,US,NextEra Energy,NEE,0,,,,,
-2026-12-24,US,Nordson Corporation,NDSN,0,,,,,
-2026-12-24,US,Norfolk Southern,NSC,0,,,,,
-2026-12-24,US,O'Reilly Automotive,ORLY,0,,,,,
-2026-12-24,US,NRG Energy,NRG,0,,,,,
-2026-12-24,US,Norwegian Cruise Line Holdings,NCLH,0,,,,,
-2026-12-24,US,NXP Semiconductors,NXPI,0,,,,,
-2026-12-24,US,ON Semiconductor,ON,0,,,,,
-2026-12-24,US,Nvidia,NVDA,0,,,,,
-2026-12-24,US,Northern Trust,NTRS,0,,,,,
-2026-12-24,US,"NVR, Inc.",NVR,0,,,,,
-2026-12-24,US,Old Dominion,ODFL,0,,,,,
-2026-12-24,US,Nucor,NUE,0,,,,,
-2026-12-24,US,Oracle Corporation,ORCL,0,,,,,
-2026-12-24,US,Occidental Petroleum,OXY,0,,,,,
-2026-12-24,US,Packaging Corporation of America,PKG,0,,,,,
-2026-12-24,US,Omnicom Group,OMC,0,,,,,
-2026-12-24,US,Northrop Grumman,NOC,0,,,,,
-2026-12-24,US,Otis Worldwide,OTIS,0,,,,,
-2026-12-24,US,Paccar,PCAR,0,,,,,
-2026-12-24,US,Oneok,OKE,0,,,,,
-2026-12-24,US,"Okta, Inc.",OKTA,0,,,,,
-2026-12-24,US,PayPal,PYPL,0,,,,,
-2026-12-24,US,Palantir Technologies,PLTR,0,,,,,
-2026-12-24,US,Palo Alto Networks,PANW,0,,,,,
-2026-12-24,US,Parker Hannifin,PH,0,,,,,
-2026-12-24,US,Paychex,PAYX,0,,,,,
-2026-12-24,US,Philip Morris International,PM,0,,,,,
-2026-12-24,US,Pentair,PNR,0,,,,,
-2026-12-24,US,PepsiCo,PEP,0,,,,,
-2026-12-24,US,PG&E Corporation,PCG,0,,,,,
-2026-12-24,US,Principal Financial Group,PFG,0,,,,,
-2026-12-24,US,Pfizer,PFE,0,,,,,
-2026-12-24,US,Pinnacle West Capital,PNW,0,,,,,
-2026-12-24,US,Progressive Corporation,PGR,0,,,,,
-2026-12-24,US,PNC Financial Services,PNC,0,,,,,
-2026-12-24,US,PTC Inc.,PTC,0,,,,,
-2026-12-24,US,Prologis,PLD,0,,,,,
-2026-12-24,US,Qnity Electronics,Q,0,,,,,
-2026-12-24,US,Procter & Gamble,PG,0,,,,,
-2026-12-24,US,Phillips 66,PSX,0,,,,,
-2026-12-24,US,Quanta Services,PWR,0,,,,,
-2026-12-24,US,PulteGroup,PHM,0,,,,,
-2026-12-24,US,Prudential Financial,PRU,0,,,,,
-2026-12-24,US,Public Storage,PSA,0,,,,,
-2026-12-24,US,Reddit,RDDT,0,,,,,
-2026-12-24,US,Quest Diagnostics,DGX,0,,,,,
-2026-12-24,US,PPL Corporation,PPL,0,,,,,
-2026-12-24,US,Public Service Enterprise Group,PEG,0,,,,,
-2026-12-24,US,Qualcomm,QCOM,0,,,,,
-2026-12-24,US,Realty Income,O,0,,,,,
-2026-12-24,US,PPG Industries,PPG,0,,,,,
-2026-12-24,US,Regeneron Pharmaceuticals,REGN,0,,,,,
-2026-12-24,US,Raymond James Financial,RJF,0,,,,,
-2026-12-24,US,Regions Financial Corporation,RF,0,,,,,
-2026-12-24,US,Ralph Lauren Corporation,RL,0,,,,,
-2026-12-24,US,Republic Services,RSG,0,,,,,
-2026-12-24,US,Regency Centers,REG,0,,,,,
-2026-12-24,US,ResMed,RMD,0,,,,,
-2026-12-24,US,Robinhood Markets,HOOD,0,,,,,
-2026-12-24,US,"Rollins, Inc.",ROL,0,,,,,
-2026-12-24,US,Ross Stores,ROST,0,,,,,
-2026-12-24,US,Roper Technologies,ROP,0,,,,,
-2026-12-24,US,Royal Caribbean Group,RCL,0,,,,,
-2026-12-24,US,Revvity,RVTY,0,,,,,
-2026-12-24,US,SBA Communications,SBAC,0,,,,,
-2026-12-24,US,Seagate Technology,STX,0,,,,,
-2026-12-24,US,S&P Global,SPGI,0,,,,,
-2026-12-24,US,Sandisk,SNDK,0,,,,,
-2026-12-24,US,RTX Corporation,RTX,0,,,,,
-2026-12-24,US,Salesforce,CRM,0,,,,,
-2026-12-24,US,ServiceNow,NOW,0,,,,,
-2026-12-24,US,Rockwell Automation,ROK,0,,,,,
-2026-12-24,US,Skydance,SKYD,0,,,,,
-2026-12-24,US,Skyworks Solutions,SWKS,0,,,,,
-2026-12-24,US,Solventum,SOLV,0,,,,,
-2026-12-24,US,Sempra,SRE,0,,,,,
-2026-12-24,US,J.M. Smucker Company (The),SJM,0,,,,,
-2026-12-24,US,Schlumberger,SLB,0,,,,,
-2026-12-24,US,Simon Property Group,SPG,0,,,,,
-2026-12-24,US,Sherwin-Williams,SHW,0,,,,,
-2026-12-24,US,Smurfit Westrock,SW,0,,,,,
-2026-12-24,US,Southern Company,SO,0,,,,,
-2026-12-24,US,Snap-on,SNA,0,,,,,
-2026-12-24,US,Steel Dynamics,STLD,0,,,,,
-2026-12-24,US,Southwest Airlines,LUV,0,,,,,
-2026-12-24,US,Synchrony Financial,SYF,0,,,,,
-2026-12-24,US,Supermicro,SMCI,0,,,,,
-2026-12-24,US,Stryker Corporation,SYK,0,,,,,
-2026-12-24,US,Starbucks,SBUX,0,,,,,
-2026-12-24,US,Stanley Black & Decker,SWK,0,,,,,
-2026-12-24,US,Synopsys,SNPS,0,,,,,
-2026-12-24,US,State Street Corporation,STT,0,,,,,
-2026-12-24,US,Take-Two Interactive,TTWO,0,,,,,
-2026-12-24,US,Steris,STE,0,,,,,
-2026-12-24,US,Teledyne Technologies,TDY,0,,,,,
-2026-12-24,US,T-Mobile US,TMUS,0,,,,,
-2026-12-24,US,TE Connectivity,TEL,0,,,,,
-2026-12-24,US,"Tesla, Inc.",TSLA,0,,,,,
-2026-12-24,US,Targa Resources,TRGP,0,,,,,
-2026-12-24,US,Target Corporation,TGT,0,,,,,
-2026-12-24,US,T. Rowe Price,TROW,0,,,,,
-2026-12-24,US,Teradyne,TER,0,,,,,
-2026-12-24,US,"Tapestry, Inc.",TPR,0,,,,,
-2026-12-24,US,Sysco,SYY,0,,,,,
-2026-12-24,US,Texas Instruments,TXN,0,,,,,
-2026-12-24,US,Texas Pacific Land Corporation,TPL,0,,,,,
-2026-12-24,US,Thermo Fisher Scientific,TMO,0,,,,,
-2026-12-24,US,TransDigm Group,TDG,0,,,,,
-2026-12-24,US,TJX Companies,TJX,0,,,,,
-2026-12-24,US,Tractor Supply,TSCO,0,,,,,
-2026-12-24,US,Uber,UBER,0,,,,,
-2026-12-24,US,Textron,TXT,0,,,,,
-2026-12-24,US,Truist Financial,TFC,0,,,,,
-2026-12-24,US,Tyler Technologies,TYL,0,,,,,
-2026-12-24,US,Trane Technologies,TT,0,,,,,
-2026-12-24,US,"UDR, Inc.",UDR,0,,,,,
-2026-12-24,US,Trimble Inc.,TRMB,0,,,,,
-2026-12-24,US,Ulta Beauty,ULTA,0,,,,,
-2026-12-24,US,Tyson Foods,TSN,0,,,,,
-2026-12-24,US,TKO Group Holdings,TKO,0,,,,,
-2026-12-24,US,United Airlines Holdings,UAL,0,,,,,
-2026-12-24,US,Travelers Companies (The),TRV,0,,,,,
-2026-12-24,US,United Parcel Service,UPS,0,,,,,
-2026-12-24,US,U.S. Bancorp,USB,0,,,,,
-2026-12-24,US,United Rentals,URI,0,,,,,
-2026-12-24,US,Twilio,TWLO,0,,,,,
-2026-12-24,US,UnitedHealth Group,UNH,0,,,,,
-2026-12-24,US,Veralto,VLTO,0,,,,,
-2026-12-24,US,Ventas,VTR,0,,,,,
-2026-12-24,US,Veeva Systems,VEEV,0,,,,,
-2026-12-24,US,Universal Health Services,UHS,0,,,,,
-2026-12-24,US,Valero Energy,VLO,0,,,,,
-2026-12-24,US,Union Pacific Corporation,UNP,0,,,,,
-2026-12-24,US,Verisk Analytics,VRSK,0,,,,,
-2026-12-24,US,Vertiv,VRT,0,,,,,
-2026-12-24,US,Vertex Pharmaceuticals,VRTX,0,,,,,
-2026-12-24,US,Vici Properties,VICI,0,,,,,
-2026-12-24,US,Verizon,VZ,0,,,,,
-2026-12-24,US,Vylor,VYLR,0,,,0.0,0.0,0.0
-2026-12-24,US,Vistra Corp.,VST,0,,,,,
-2026-12-24,US,Visa Inc.,V,0,,,,,
-2026-12-24,US,Verisign,VRSN,0,,,,,
-2026-12-24,US,Viatris,VTRS,0,,,,,
-2026-12-24,US,Vivmark Residential,VMRK,0,,,,,
-2026-12-24,US,W. R. Berkley Corporation,WRB,0,,,,,
-2026-12-24,US,Vulcan Materials Company,VMC,0,,,,,
-2026-12-24,US,W. W. Grainger,GWW,0,,,,,
-2026-12-24,US,Waters Corporation,WAT,0,,,,,
-2026-12-24,US,Wabtec,WAB,0,,,,,
-2026-12-24,US,Walt Disney Company (The),DIS,0,,,,,
-2026-12-24,US,Waste Management,WM,0,,,,,
-2026-12-24,US,Walmart,WMT,0,,,,,
-2026-12-24,US,WEC Energy Group,WEC,0,,,,,
-2026-12-24,US,Wells Fargo,WFC,0,,,,,
-2026-12-24,US,Western Digital,WDC,0,,,,,
-2026-12-24,US,"Williams-Sonoma, Inc.",WSM,0,,,,,
-2026-12-24,US,Williams Companies,WMB,0,,,,,
-2026-12-24,US,Weyerhaeuser,WY,0,,,,,
-2026-12-24,US,Zebra Technologies,ZBRA,0,,,,,
-2026-12-24,US,Willis Towers Watson,WTW,0,,,,,
-2026-12-24,US,Welltower,WELL,0,,,,,
-2026-12-24,US,Zimmer Biomet,ZBH,0,,,,,
-2026-12-24,US,Zoetis,ZTS,0,,,,,
-2026-12-24,US,Wynn Resorts,WYNN,0,,,,,
-2026-12-24,US,Xylem Inc.,XYL,0,,,,,
-2026-12-24,US,"Workday, Inc.",WDAY,0,,,,,
-2026-12-24,US,Yum! Brands,YUM,0,,,,,
-2026-12-24,US,Xcel Energy,XEL,0,,,,,
-2026-12-24,US,West Pharmaceutical Services,WST,0,,,,,
+2026-12-24,US,Baker Hughes,BKR,0,48.81999969482422,1.94,-11.07,-12.04,7.2
+2026-12-24,US,Ball Corporation,BALL,0,64.77999877929688,-1.98,15.62,3.81,22.3
+2026-12-24,US,Becton Dickinson,BDX,0,212.41000366210938,-2.02,18.66,40.36,39.22
+2026-12-24,US,Biogen,BIIB,0,304.42999267578125,16.69,34.78,40.9,72.98
+2026-12-24,US,"Block, Inc.",XYZ,0,74.3499984741211,-3.49,1.12,-2.17,14.23
+2026-12-24,US,Best Buy,BBY,0,92.6500015258789,-9.83,5.0,22.1,38.43
+2026-12-24,US,Blackstone Inc.,BX,0,115.66999816894531,-4.96,3.19,-1.7,-24.96
+2026-12-24,US,Baxter International,BAX,0,26.43000030517578,-0.83,10.13,23.97,38.3
+2026-12-24,US,Booking Holdings,BKNG,0,153.0,2.07,-6.08,-14.16,-28.58
+2026-12-24,US,Bloom Energy,BE,0,212.4199981689453,10.39,-23.31,-29.82,144.47
+2026-12-24,US,BlackRock,BLK,0,1142.030029296875,-1.87,7.91,18.77,6.7
+2026-12-24,US,Broadcom,AVGO,0,398.3800048828125,22.84,13.44,5.46,15.11
+2026-12-24,US,Boston Scientific,BSX,0,47.04999923706055,5.02,7.79,10.24,-50.66
+2026-12-24,US,Apollo Global Management,APO,0,116.70999908447266,-5.56,0.56,-1.35,-19.38
+2026-12-24,US,BNY Mellon,BNY,0,142.0399932861328,-4.21,-1.79,-1.78,22.35
+2026-12-24,US,Broadridge Financial Solutions,BR,0,198.3000030517578,7.36,23.09,44.8,-11.14
+2026-12-24,US,Bristol Myers Squibb,BMY,0,56.529998779296875,-9.04,-9.41,-1.89,4.8
+2026-12-24,US,Boeing,BA,0,162.22000122070312,-5.15,-12.81,-25.06,-25.29
+2026-12-24,US,Cadence Design Systems,CDNS,0,279.6199951171875,-8.89,-15.32,-25.5,-10.54
+2026-12-24,US,Bunge Global,BG,0,87.80999755859375,-1.81,-17.9,-17.73,-1.43
+2026-12-24,US,"BXP, Inc.",BXP,0,63.849998474121094,1.46,4.48,-3.71,-5.38
+2026-12-24,US,Brown & Brown,BRO,0,74.19999694824219,-3.27,21.84,15.67,-6.9
+2026-12-24,US,Camden Property Trust,CPT,0,101.76000213623047,3.88,5.2,-11.12,-7.56
+2026-12-24,US,C.H. Robinson,CHRW,0,147.3300018310547,2.54,-0.43,-21.77,-8.35
+2026-12-24,US,Carrier Global,CARR,0,50.97999954223633,-6.46,-7.07,-30.5,-3.52
+2026-12-24,US,Capital One,COF,0,171.8800048828125,-6.52,-10.98,-14.33,-29.08
+2026-12-24,US,Carnival Corporation,CCL,0,30.510000228881836,6.53,24.33,6.79,-0.1
+2026-12-24,US,CBRE Group,CBRE,0,139.8000030517578,1.38,8.82,3.79,-13.05
+2026-12-24,US,Carvana,CVNA,0,80.6500015258789,13.61,28.96,22.53,-4.45
+2026-12-24,US,Centene Corporation,CNC,0,64.3499984741211,-3.31,3.59,0.25,56.38
+2026-12-24,US,Cardinal Health,CAH,0,278.8500061035156,-0.7,25.33,17.38,35.69
+2026-12-24,US,CDW Corporation,CDW,0,188.05999755859375,10.58,46.74,33.72,38.08
+2026-12-24,US,Charter Communications,CHTR,0,184.47000122070312,22.79,66.34,29.72,-11.63
+2026-12-24,US,Cencora,COR,0,363.2799987792969,4.14,20.99,28.38,7.56
+2026-12-24,US,Cboe Global Markets,CBOE,0,373.3699951171875,4.1,35.63,53.86,48.75
+2026-12-24,US,Caterpillar Inc.,CAT,0,588.780029296875,2.88,-27.38,-44.71,2.78
+2026-12-24,US,Charles River Laboratories,CRL,0,360.2799987792969,3.93,22.12,58.86,80.61
+2026-12-24,US,Chubb Limited,CB,0,362.9800109863281,-3.78,11.6,6.53,16.3
+2026-12-24,US,Charles Schwab Corporation,SCHW,0,95.54000091552734,1.83,-2.25,3.54,-4.37
+2026-12-24,US,Chipotle Mexican Grill,CMG,0,37.16999816894531,-0.13,16.34,9.32,0.46
+2026-12-24,US,Chevron Corporation,CVX,0,209.72999572753906,-1.07,2.7,26.53,37.61
+2026-12-24,US,CenterPoint Energy,CNP,0,40.84000015258789,1.42,10.98,-7.27,6.52
+2026-12-24,US,Church & Dwight,CHD,0,110.75,-0.6,17.54,14.32,32.08
+2026-12-24,US,CF Industries,CF,0,110.72000122070312,-6.7,-3.89,2.27,43.16
+2026-12-24,US,Ciena,CIEN,0,267.3500061035156,-3.28,-24.01,-45.5,14.32
+2026-12-24,US,Cigna,CI,0,264.7099914550781,-2.43,-2.62,-3.98,-3.82
+2026-12-24,US,Cincinnati Financial,CINF,0,180.5500030517578,-4.92,13.29,-2.48,10.55
+2026-12-24,US,Citizens Financial Group,CFG,0,55.91999816894531,-9.94,-12.3,-20.19,-4.26
+2026-12-24,US,Cintas,CTAS,0,228.32000732421875,1.12,17.05,34.24,21.4
+2026-12-24,US,Cognizant,CTSH,0,60.63999938964844,-4.34,5.57,56.57,-26.94
+2026-12-24,US,Citigroup,C,0,112.22000122070312,-4.18,-13.33,-19.82,-3.83
+2026-12-24,US,Cisco,CSCO,0,133.22999572753906,35.77,23.79,13.43,72.96
+2026-12-24,US,CME Group,CME,0,321.9599914550781,1.51,22.89,45.8,17.9
+2026-12-24,US,Clorox,CLX,0,105.83999633789062,-5.2,30.65,10.9,4.97
+2026-12-24,US,Coinbase,COIN,0,101.72000122070312,-2.11,-45.43,-30.42,-55.02
+2026-12-24,US,Coherent Corp.,COHR,0,257.3999938964844,6.08,-10.57,-34.75,39.46
+2026-12-24,US,Coca-Cola Company (The),KO,0,94.06999969482422,-1.95,9.28,15.75,34.56
+2026-12-24,US,CMS Energy,CMS,0,70.94999694824219,0.17,12.48,-7.25,1.46
+2026-12-24,US,Comcast,CMCSA,0,27.360000610351562,6.88,25.74,11.45,-2.33
+2026-12-24,US,Colgate-Palmolive,CL,0,96.30999755859375,-2.42,12.88,5.05,21.88
+2026-12-24,US,ConocoPhillips,COP,0,136.24000549316406,-1.62,8.86,31.05,45.54
+2026-12-24,US,Constellation Energy,CEG,0,280.6549987792969,17.09,10.49,13.0,-20.56
+2026-12-24,US,Constellation Brands,STZ,0,133.88999938964844,-3.93,18.42,-3.74,-2.95
+2026-12-24,US,Copart,CPRT,0,34.13999938964844,6.85,25.15,21.11,-12.8
+2026-12-24,US,Comfort Systems USA,FIX,0,1191.3299560546875,3.32,-27.98,-39.89,27.65
+2026-12-24,US,Corning Inc.,GLW,0,107.11000061035156,-1.37,-30.34,-58.07,22.33
+2026-12-24,US,Cooper Companies (The),COO,0,59.06999969482422,-2.88,4.49,-17.63,-27.93
+2026-12-24,US,CoStar Group,CSGP,0,32.15999984741211,-3.54,17.37,13.56,-52.17
+2026-12-24,US,Consolidated Edison,ED,0,118.08999633789062,-0.84,15.54,6.74,18.9
+2026-12-24,US,Corpay,CPAY,0,470.8500061035156,3.92,21.17,41.28,56.46
+2026-12-24,US,CrowdStrike,CRWD,0,259.6400146484375,10.37,-1.93,36.09,121.55
+2026-12-24,US,CRH plc,CRH,0,88.5,-8.27,6.88,-17.29,-29.09
+2026-12-24,US,Costco,COST,0,1051.81005859375,-2.59,15.54,12.44,21.97
+2026-12-24,US,DaVita,DVA,0,165.1699981689453,-0.08,-5.57,-25.76,45.38
+2026-12-24,US,CSX Corporation,CSX,0,49.5099983215332,-3.41,6.45,4.17,36.58
+2026-12-24,US,Casey's,CASY,0,783.72998046875,14.07,28.81,-1.39,41.8
+2026-12-24,US,Deckers Brands,DECK,0,76.37000274658203,-8.45,-2.27,-23.08,-26.33
+2026-12-24,US,Darden Restaurants,DRI,0,244.86000061035156,0.25,26.71,18.86,33.06
+2026-12-24,US,CVS Health,CVS,0,80.43000030517578,-2.57,-6.14,-22.25,1.35
+2026-12-24,US,Danaher Corporation,DHR,0,239.49000549316406,4.59,8.1,25.73,4.62
+2026-12-24,US,Crown Castle,CCI,0,91.88999938964844,8.02,37.87,21.34,3.4
+2026-12-24,US,Deere & Company,DE,0,641.239990234375,-2.69,-4.51,1.09,37.73
+2026-12-24,US,Devon Energy,DVN,0,43.59000015258789,-0.77,-5.32,5.49,19.0
+2026-12-24,US,Diamondback Energy,FANG,0,174.9499969482422,-4.34,-4.82,-0.47,16.38
+2026-12-24,US,Datadog,DDOG,0,196.8300018310547,15.2,-28.12,-24.4,44.74
+2026-12-24,US,Dell Technologies,DELL,0,369.7099914550781,12.58,-31.27,-14.31,193.7
+2026-12-24,US,Dollar General,DG,0,139.50999450683594,1.12,16.67,21.2,5.08
+2026-12-24,US,Dollar Tree,DLTR,0,147.30999755859375,0.0,29.2,21.79,19.75
+2026-12-24,US,Dexcom,DXCM,0,81.62000274658203,-1.08,-5.41,21.19,22.98
+2026-12-24,US,DoorDash,DASH,0,177.33999633789062,5.48,-3.38,-3.9,-21.7
+2026-12-24,US,Delta Air Lines,DAL,0,84.25,0.5,0.95,-10.05,21.4
+2026-12-24,US,Cummins,CMI,0,456.5199890136719,4.95,-11.62,-35.99,-10.57
+2026-12-24,US,Digital Realty,DLR,0,174.64999389648438,6.44,-0.5,-2.75,12.89
+2026-12-24,US,Domino's,DPZ,0,378.6099853515625,8.21,26.37,27.89,-9.17
+2026-12-24,US,Dover Corporation,DOV,0,196.19000244140625,-4.34,4.89,-12.52,0.49
+2026-12-24,US,Dow Inc.,DOW,0,26.059999465942383,-12.87,-5.37,-4.75,11.46
+2026-12-24,US,eBay Inc.,EBAY,0,98.54000091552734,-9.92,-7.08,-11.82,13.13
+2026-12-24,US,Duke Energy,DUK,0,129.13999938964844,-1.33,13.27,2.02,10.18
+2026-12-24,US,Ecolab,ECL,0,306.82000732421875,-0.94,11.74,10.13,16.87
+2026-12-24,US,EchoStar,ECHO,0,102.88999938964844,11.95,15.08,1.37,-5.34
+2026-12-24,US,Dominion Energy,D,0,66.9800033569336,-1.7,10.67,-1.92,14.32
+2026-12-24,US,D. R. Horton,DHI,0,131.49000549316406,-13.33,-3.78,-19.27,-8.71
+2026-12-24,US,Elevance Health,ELV,0,387.5299987792969,-0.72,-0.33,0.21,10.55
+2026-12-24,US,Edwards Lifesciences,EW,0,106.12000274658203,1.12,22.94,17.31,24.48
+2026-12-24,US,DTE Energy,DTE,0,137.7899932861328,0.25,13.13,-9.57,6.83
+2026-12-24,US,Eaton Corporation,ETN,0,335.2799987792969,1.46,-21.98,-21.32,5.27
+2026-12-24,US,EOG Resources,EOG,0,147.72000122070312,-2.51,7.23,13.87,40.67
+2026-12-24,US,Edison International,EIX,0,64.83999633789062,3.26,20.68,-12.91,8.03
+2026-12-24,US,DuPont,DD,0,151.8699951171875,-1.75,16.92,11.97,25.93
+2026-12-24,US,Equinix,EQIX,0,1072.9599609375,9.12,6.07,2.93,40.04
+2026-12-24,US,EQT Corporation,EQT,0,48.75,-6.23,0.39,-8.31,-9.05
+2026-12-24,US,Emerson Electric,EMR,0,164.38999938964844,1.03,5.99,14.84,23.86
+2026-12-24,US,Erie Indemnity,ERIE,0,254.0399932861328,-8.41,15.92,5.96,-11.38
+2026-12-24,US,Entergy,ETR,0,106.7300033569336,-1.08,7.53,-7.08,15.47
+2026-12-24,US,Everest Group,EG,0,403.25,-6.4,10.43,12.88,18.83
+2026-12-24,US,Estée Lauder Companies (The),EL,0,104.06999969482422,-9.46,12.18,31.82,-0.62
+2026-12-24,US,Everpure,P,0,140.69000244140625,32.54,7.58,78.56,109.95
+2026-12-24,US,Equifax,EFX,0,173.16000366210938,-3.04,26.17,9.1,-20.2
+2026-12-24,US,Expedia Group,EXPE,0,235.8800048828125,-5.15,-10.43,-7.82,-16.74
+2026-12-24,US,Expand Energy,EXE,0,86.13999938964844,-0.75,2.44,-5.54,-21.95
+2026-12-24,US,"F5, Inc.",FFIV,0,450.1000061035156,36.96,1.11,8.21,76.33
+2026-12-24,US,Essex Property Trust,ESS,0,282.1000061035156,1.45,4.72,-3.25,7.8
+2026-12-24,US,Emcor,EME,0,690.0900268554688,5.98,-8.54,-16.84,12.8
+2026-12-24,US,FactSet,FDS,0,310.44000244140625,-3.39,15.0,34.93,6.98
+2026-12-24,US,Expeditors International,EXPD,0,202.91000366210938,1.89,9.89,24.5,36.17
+2026-12-24,US,ExxonMobil,XOM,0,160.16000366210938,-0.83,-1.59,17.14,33.09
+2026-12-24,US,Evergy,EVRG,0,84.62000274658203,-2.76,7.88,-2.09,16.73
+2026-12-24,US,FedEx,FDX,0,311.5,-1.44,9.26,-0.52,33.83
+2026-12-24,US,FedEx Freight,FDXF,0,124.73999786376953,-0.77,14.04,-17.39,0.0
+2026-12-24,US,Eversource Energy,ES,0,70.30999755859375,-2.75,9.59,-2.71,4.43
+2026-12-24,US,Exelon,EXC,0,44.04999923706055,-4.09,9.03,-5.51,1.06
+2026-12-24,US,Fastenal,FAST,0,52.43000030517578,-0.81,5.86,9.16,30.65
+2026-12-24,US,Fidelity National Information Services,FIS,0,25.010000228881836,-9.38,-23.98,-35.67,-62.37
+2026-12-24,US,Extra Space Storage,EXR,0,159.1300048828125,-0.39,21.0,9.52,22.2
+2026-12-24,US,Ferguson Enterprises,FERG,0,241.88999938964844,-5.49,8.66,1.92,8.65
+2026-12-24,US,Fair Isaac,FICO,0,635.1699829101562,-10.18,7.21,-46.84,-62.43
+2026-12-24,US,Flex Ltd.,FLEX,0,85.30999755859375,13.34,-22.44,-47.36,41.19
+2026-12-24,US,Federal Realty Investment Trust,FRT,0,110.4000015258789,-2.06,1.95,-10.56,9.52
+2026-12-24,US,First Solar,FSLR,0,149.77999877929688,1.22,-14.49,-36.52,-42.66
+2026-12-24,US,Fiserv,FISV,0,50.650001525878906,-13.55,12.11,3.26,-24.59
+2026-12-24,US,FirstEnergy,FE,0,45.79999923706055,-2.49,5.7,-3.66,2.3
+2026-12-24,US,Fifth Third Bancorp,FITB,0,47.27000045776367,-7.96,-6.54,-16.14,0.98
+2026-12-24,US,Fox Corporation (Class A),FOXA,0,74.12999725341797,10.92,18.32,42.12,1.45
+2026-12-24,US,Fortinet,FTNT,0,202.13999938964844,39.97,13.08,31.58,154.55
+2026-12-24,US,Fortive,FTV,0,65.05000305175781,-2.39,18.68,6.48,17.82
+2026-12-24,US,Fox Corporation (Class B),FOX,0,66.16999816894531,11.06,17.53,41.27,1.91
+2026-12-24,US,GE HealthCare,GEHC,0,79.62999725341797,-4.29,21.81,24.4,-2.91
+2026-12-24,US,Gartner,IT,0,175.25,-4.73,-6.05,35.2,-30.53
+2026-12-24,US,GE Vernova,GEV,0,813.739990234375,4.83,-14.39,-30.74,24.51
+2026-12-24,US,Franklin Resources,BEN,0,31.389999389648438,-9.51,-2.27,-5.65,31.39
+2026-12-24,US,Garmin,GRMN,0,285.7099914550781,-0.46,-0.39,20.28,40.85
+2026-12-24,US,Gen Digital,GEN,0,32.81999969482422,9.4,49.05,31.86,20.71
+2026-12-24,US,Freeport-McMoRan,FCX,0,51.18000030517578,0.93,-26.89,-18.62,0.77
+2026-12-24,US,Ford Motor Company,F,0,12.75,3.57,5.72,-8.27,-2.82
+2026-12-24,US,GE Aerospace,GE,0,360.1199951171875,8.57,15.32,-3.64,16.91
+2026-12-24,US,General Motors,GM,0,91.66999816894531,8.58,19.05,18.93,12.73
+2026-12-24,US,GoDaddy,GDDY,0,105.16000366210938,1.81,10.1,23.89,-15.25
+2026-12-24,US,Generac,GNRC,0,239.5500030517578,9.14,15.75,-18.19,75.66
+2026-12-24,US,Gilead Sciences,GILD,0,163.3300018310547,-6.7,9.58,29.28,33.07
+2026-12-24,US,General Mills,GIS,0,30.93000030517578,-10.06,-3.82,-11.12,-33.48
+2026-12-24,US,Global Payments,GPN,0,90.33000183105469,-4.8,10.6,24.49,16.71
+2026-12-24,US,General Dynamics,GD,0,381.32000732421875,5.02,14.91,7.64,13.27
+2026-12-24,US,Goldman Sachs,GS,0,819.1900024414062,-1.37,-9.02,-19.0,-6.8
+2026-12-24,US,Henry Schein,HSIC,0,86.52999877929688,0.76,3.05,3.6,14.49
+2026-12-24,US,Genuine Parts Company,GPC,0,119.51000213623047,-2.67,-4.95,1.3,-2.81
+2026-12-24,US,Globe Life,GL,0,142.8800048828125,-7.62,-13.75,-20.04,2.16
+2026-12-24,US,Hartford (The),HIG,0,129.27999877929688,-5.75,5.66,-2.44,-6.18
+2026-12-24,US,Hewlett Packard Enterprise,HPE,0,50.91999816894531,14.04,-20.3,12.88,111.99
+2026-12-24,US,Hasbro,HAS,0,107.52999877929688,-4.04,22.64,30.2,31.13
+2026-12-24,US,Halliburton,HAL,0,31.010000228881836,-4.41,-2.48,-8.66,9.73
+2026-12-24,US,HCA Healthcare,HCA,0,515.469970703125,5.06,20.79,32.21,10.41
+2026-12-24,US,Hilton Worldwide,HLT,0,357.2799987792969,-3.14,12.31,8.12,24.38
+2026-12-24,US,Healthpeak Properties,DOC,0,20.989999771118164,2.04,5.11,-1.92,30.53
+2026-12-24,US,Hershey Company (The),HSY,0,174.74000549316406,-1.86,10.87,-0.4,-3.98
+2026-12-24,US,Honeywell Aerospace,HONA,0,174.0,5.62,12.28,-21.3,0.0
+2026-12-24,US,Hormel Foods,HRL,0,18.729999542236328,-15.9,-6.07,-24.54,-20.97
+2026-12-24,US,Huntington Ingalls Industries,HII,0,322.17999267578125,5.84,20.64,15.11,-5.26
+2026-12-24,US,Honeywell Technologies,HON,0,234.47999572753906,2.76,11.16,4.73,14.6
+2026-12-24,US,Howmet Aerospace,HWM,0,249.83999633789062,12.9,10.46,-7.07,21.86
+2026-12-24,US,Host Hotels & Resorts,HST,0,23.989999771118164,-3.77,7.15,1.18,35.31
+2026-12-24,US,HP Inc.,HPQ,0,32.939998626708984,7.44,5.31,50.14,47.85
+2026-12-24,US,Idexx Laboratories,IDXX,0,732.1400146484375,3.23,40.21,39.07,8.22
+2026-12-24,US,Humana,HUM,0,435.1099853515625,5.33,14.03,9.54,69.88
+2026-12-24,US,IDEX Corporation,IEX,0,231.4199981689453,-0.1,1.51,1.97,30.06
+2026-12-24,US,"Illumina, Inc.",ILMN,0,232.75,9.28,-14.96,32.37,77.46
+2026-12-24,US,Home Depot (The),HD,0,332.3999938964844,-6.44,16.84,-5.75,-3.4
+2026-12-24,US,IBM,IBM,0,284.5299987792969,16.02,29.37,1.18,-3.94
+2026-12-24,US,Huntington Bancshares,HBAN,0,13.59000015258789,-8.79,-10.94,-23.35,-21.67
+2026-12-24,US,Insulet Corporation,PODD,0,143.89999389648438,4.43,10.29,-5.48,-49.37
+2026-12-24,US,Ingersoll Rand,IR,0,85.41000366210938,-0.29,13.71,4.17,7.81
+2026-12-24,US,Interactive Brokers,IBKR,0,82.87000274658203,4.83,-2.99,-4.79,28.86
+2026-12-24,US,Hubbell Incorporated,HUBB,0,444.82000732421875,1.51,-1.94,-14.98,0.16
+2026-12-24,US,Intuitive Surgical,ISRG,0,438.2799987792969,2.2,7.78,10.21,-22.61
+2026-12-24,US,Incyte,INCY,0,114.94000244140625,-4.75,-5.28,1.39,16.37
+2026-12-24,US,Intuit,INTU,0,284.4100036621094,5.13,3.16,8.97,-57.07
+2026-12-24,US,Illinois Tool Works,ITW,0,281.1099853515625,-1.35,9.26,3.93,14.13
+2026-12-24,US,Intel,INTC,0,57.06999969482422,-3.6,-52.53,-59.13,54.66
+2026-12-24,US,Intercontinental Exchange,ICE,0,181.8800048828125,2.09,19.63,47.74,12.3
+2026-12-24,US,Invesco,IVZ,0,28.299999237060547,-3.31,-6.17,7.24,7.73
+2026-12-24,US,Invitation Homes,INVH,0,28.290000915527344,2.5,7.44,-6.36,1.8
+2026-12-24,US,Jabil,JBL,0,300.94000244140625,22.36,4.91,-21.93,31.98
+2026-12-24,US,Jacobs Solutions,J,0,147.57000732421875,2.01,9.09,17.12,11.41
+2026-12-24,US,Keurig Dr Pepper,KDP,0,33.40999984741211,-2.05,10.12,2.08,19.28
+2026-12-24,US,Johnson Controls,JCI,0,142.3699951171875,1.86,-4.22,-2.56,18.89
+2026-12-24,US,International Flavors & Fragrances,IFF,0,78.80999755859375,-6.91,-5.59,-0.52,16.95
+2026-12-24,US,IQVIA,IQV,0,276.6700134277344,8.63,2.91,43.19,22.74
+2026-12-24,US,J.B. Hunt,JBHT,0,224.32000732421875,-3.46,0.12,-22.5,15.43
+2026-12-24,US,International Paper,IP,0,30.100000381469727,-9.88,-9.26,-21.0,-23.58
+2026-12-24,US,Keysight Technologies,KEYS,0,307.6300048828125,7.08,-15.5,-12.12,51.4
+2026-12-24,US,Jack Henry & Associates,JKHY,0,158.8000030517578,-10.7,10.86,15.29,-12.98
+2026-12-24,US,KKR & Co.,KKR,0,94.18000030517578,-2.33,3.15,2.61,-26.12
+2026-12-24,US,Kraft Heinz,KHC,0,24.56999969482422,-3.08,8.14,4.02,1.32
+2026-12-24,US,JPMorgan Chase,JPM,0,311.5,-3.35,-5.84,-4.84,-3.33
+2026-12-24,US,Kinder Morgan,KMI,0,34.060001373291016,6.5,12.97,6.54,23.9
+2026-12-24,US,Iron Mountain,IRM,0,115.55999755859375,9.92,4.16,-8.51,39.31
+2026-12-24,US,Johnson & Johnson,JNJ,0,257.760009765625,-4.87,-2.64,1.49,24.55
+2026-12-24,US,KeyCorp,KEY,0,18.170000076293945,-10.67,-9.47,-21.17,-11.97
+2026-12-24,US,Kroger,KR,0,69.16999816894531,3.15,18.0,24.56,10.71
+2026-12-24,US,KLA Corporation,KLAC,0,138.60000610351562,-5.05,-28.9,-54.06,14.07
+2026-12-24,US,Leidos,LDOS,0,139.6300048828125,6.78,14.61,35.6,-22.6
+2026-12-24,US,Kimberly-Clark,KMB,0,103.3499984741211,-4.13,6.08,-5.85,2.44
+2026-12-24,US,L3Harris,LHX,0,274.75,2.74,16.04,-5.45,-6.41
+2026-12-24,US,Las Vegas Sands,LVS,0,36.61000061035156,-5.57,-3.17,-20.74,-43.75
+2026-12-24,US,Lam Research,LRCX,0,179.0500030517578,-9.61,-45.5,-58.68,4.6
+2026-12-24,US,Labcorp,LH,0,381.2699890136719,2.92,23.74,36.17,51.97
+2026-12-24,US,Lennar,LEN,0,63.15999984741211,-23.24,-22.59,-30.2,-38.56
+2026-12-24,US,Lilly (Eli),LLY,0,1349.81005859375,-3.19,16.66,12.54,25.6
+2026-12-24,US,Lennox International,LII,0,356.5799865722656,2.14,0.44,-37.76,-26.57
+2026-12-24,US,Kimco Realty,KIM,0,25.040000915527344,-2.03,12.74,-1.22,23.53
+2026-12-24,US,Lululemon Athletica,LULU,0,96.18000030517578,-4.83,-0.01,-15.76,-53.72
+2026-12-24,US,Marathon Petroleum,MPC,0,366.1400146484375,-1.48,-7.4,43.21,125.14
+2026-12-24,US,Loews Corporation,L,0,106.36000061035156,-3.5,1.85,-6.05,1.0
+2026-12-24,US,Lumentum,LITE,0,632.3300170898438,14.81,-34.9,-26.31,71.55
+2026-12-24,US,LyondellBasell,LYB,0,47.130001068115234,-17.86,-17.99,-10.48,8.85
+2026-12-24,US,Linde plc,LIN,0,508.25,-4.17,7.08,-2.06,19.2
+2026-12-24,US,Marvell Technology,MRVL,0,160.61000061035156,10.82,-39.21,-46.08,89.0
+2026-12-24,US,Marriott International,MAR,0,403.45001220703125,-4.16,13.43,8.87,30.04
+2026-12-24,US,Lowe's,LOW,0,219.39999389648438,-7.3,19.05,-0.49,-9.02
+2026-12-24,US,Lockheed Martin,LMT,0,624.7899780273438,2.32,22.69,22.64,29.18
+2026-12-24,US,M&T Bank,MTB,0,192.07000732421875,-10.3,-11.73,-19.3,-4.67
+2026-12-24,US,Live Nation Entertainment,LYV,0,197.5,7.46,16.66,7.86,38.6
+2026-12-24,US,Mastercard,MA,0,685.489990234375,3.27,24.3,33.47,20.08
+2026-12-24,US,Masco,MAS,0,77.62000274658203,-10.14,15.16,-4.61,22.31
+2026-12-24,US,Martin Marietta Materials,MLM,0,566.030029296875,4.03,17.97,-1.85,-9.09
+2026-12-24,US,Marsh McLennan,MRSH,0,214.2899932861328,-0.21,25.51,28.57,15.51
+2026-12-24,US,Meta Platforms,META,0,736.8900146484375,16.33,1.61,30.82,11.63
+2026-12-24,US,McKesson,MCK,0,1092.8599853515625,1.51,28.0,44.63,33.23
+2026-12-24,US,McDonald's,MCD,0,287.0299987792969,3.09,24.29,6.19,-6.09
+2026-12-24,US,Mettler Toledo,MTD,0,1692.52001953125,-0.64,12.02,32.49,21.4
+2026-12-24,US,Moderna,MRNA,0,250.86000061035156,2.9,30.27,258.22,750.66
+2026-12-24,US,Medtronic,MDT,0,94.26000213623047,-0.51,9.24,20.49,-1.87
+2026-12-24,US,MGM Resorts,MGM,0,33.2599983215332,-4.26,7.12,-30.43,-8.85
+2026-12-24,US,Monster Beverage,MNST,0,44.52000045776367,5.07,6.97,-7.37,16.13
+2026-12-24,US,Mid-America Apartment Communities,MAA,0,123.54000091552734,6.5,4.93,-11.08,-11.06
+2026-12-24,US,MetLife,MET,0,92.18000030517578,-8.61,-2.1,8.95,16.77
+2026-12-24,US,Mondelez International,MDLZ,0,63.88999938964844,-4.58,10.5,10.46,18.69
+2026-12-24,US,Microsoft,MSFT,0,466.6300048828125,-4.22,-9.02,25.1,-3.51
+2026-12-24,US,Merck & Co.,MRK,0,138.86000061035156,-2.32,-4.44,8.06,31.92
+2026-12-24,US,McCormick & Company,MKC,0,48.09000015258789,-0.1,3.64,-4.62,-29.39
+2026-12-24,US,MSCI,MSCI,0,654.0499877929688,2.49,21.42,16.79,14.0
+2026-12-24,US,Micron Technology,MU,0,760.1900024414062,10.1,-28.63,-34.14,166.35
+2026-12-24,US,Moody's Corporation,MCO,0,485.5,0.58,6.91,7.19,-4.96
+2026-12-24,US,Netflix,NFLX,0,65.58999633789062,6.51,-5.73,-8.14,-30.04
+2026-12-24,US,"Nasdaq, Inc.",NDAQ,0,115.11000061035156,5.24,25.11,46.04,18.51
+2026-12-24,US,News Corp (Class A),NWSA,0,26.8700008392334,3.99,-6.21,8.22,2.87
+2026-12-24,US,Microchip Technology,MCHP,0,67.30000305175781,8.65,-13.46,-26.21,5.62
+2026-12-24,US,NetApp,NTAP,0,206.17999267578125,21.86,-1.86,33.23,92.53
+2026-12-24,US,Newmont,NEM,0,108.69000244140625,2.97,-5.77,16.37,8.85
+2026-12-24,US,News Corp (Class B),NWS,0,30.420000076293945,7.0,-4.1,8.41,2.67
+2026-12-24,US,Motorola Solutions,MSI,0,568.7000122070312,4.01,27.52,36.94,48.36
+2026-12-24,US,Morgan Stanley,MS,0,168.66000366210938,-2.02,-10.33,-19.32,-5.0
+2026-12-24,US,Monolithic Power Systems,MPWR,0,1435.27001953125,9.08,6.54,3.83,58.36
+2026-12-24,US,"Nike, Inc.",NKE,0,33.290000915527344,-8.22,-5.96,-18.9,-47.75
+2026-12-24,US,Mosaic Company (The),MOS,0,22.420000076293945,6.61,3.56,5.8,-6.93
+2026-12-24,US,NextEra Energy,NEE,0,83.94999694824219,-1.24,10.84,-4.35,4.57
+2026-12-24,US,NiSource,NI,0,43.650001525878906,-3.04,11.92,-8.2,4.53
+2026-12-24,US,Nordson Corporation,NDSN,0,326.45001220703125,0.45,-0.43,8.21,35.78
+2026-12-24,US,"Okta, Inc.",OKTA,0,230.47000122070312,6.6,10.21,68.9,166.53
+2026-12-24,US,Norfolk Southern,NSC,0,332.45001220703125,1.69,7.59,5.68,15.15
+2026-12-24,US,NRG Energy,NRG,0,109.44999694824219,13.89,14.43,-25.07,-31.27
+2026-12-24,US,O'Reilly Automotive,ORLY,0,89.66999816894531,-5.21,4.99,-2.63,-1.69
+2026-12-24,US,Norwegian Cruise Line Holdings,NCLH,0,18.450000762939453,5.31,25.85,-12.6,-17.34
+2026-12-24,US,Nvidia,NVDA,0,141.8300018310547,-7.03,-37.9,-29.12,-23.95
+2026-12-24,US,ON Semiconductor,ON,0,68.98999786376953,1.03,-10.25,-27.03,27.41
+2026-12-24,US,Northern Trust,NTRS,0,156.5399932861328,-7.4,-7.57,-9.95,14.61
+2026-12-24,US,Old Dominion,ODFL,0,172.1999969482422,-2.1,-0.94,-20.5,9.82
+2026-12-24,US,Nucor,NUE,0,275.760009765625,6.52,17.97,23.8,69.06
+2026-12-24,US,Oracle Corporation,ORCL,0,120.04000091552734,8.69,-12.57,-18.09,-38.41
+2026-12-24,US,Packaging Corporation of America,PKG,0,232.88999938964844,-7.61,1.58,-2.26,12.93
+2026-12-24,US,Omnicom Group,OMC,0,91.25,0.83,23.93,25.29,13.0
+2026-12-24,US,Otis Worldwide,OTIS,0,71.33999633789062,-9.32,10.91,-0.36,-18.33
+2026-12-24,US,NXP Semiconductors,NXPI,0,267.5199890136719,3.79,12.63,-4.81,23.25
+2026-12-24,US,Paccar,PCAR,0,107.52999877929688,-0.02,-2.08,-10.48,-1.81
+2026-12-24,US,"NVR, Inc.",NVR,0,4857.2099609375,-17.09,-21.08,-28.71,-33.4
+2026-12-24,US,Oneok,OKE,0,94.9000015258789,7.96,11.29,9.16,29.12
+2026-12-24,US,PayPal,PYPL,0,57.16999816894531,-3.36,8.83,32.4,-2.07
+2026-12-24,US,Palantir Technologies,PLTR,0,208.16000366210938,23.62,11.29,78.42,17.11
+2026-12-24,US,Palo Alto Networks,PANW,0,500.95001220703125,24.01,26.09,46.9,171.96
+2026-12-24,US,Occidental Petroleum,OXY,0,52.540000915527344,-4.7,-5.03,8.17,27.77
+2026-12-24,US,Parker Hannifin,PH,0,955.7000122070312,2.67,0.03,-2.29,8.73
+2026-12-24,US,Paychex,PAYX,0,112.91999816894531,-2.06,14.64,14.84,0.66
+2026-12-24,US,Philip Morris International,PM,0,184.3699951171875,0.77,-3.38,1.91,14.94
+2026-12-24,US,Northrop Grumman,NOC,0,582.239990234375,4.23,20.43,14.32,2.11
+2026-12-24,US,PepsiCo,PEP,0,141.92999267578125,-0.18,12.0,4.82,-1.11
+2026-12-24,US,Pentair,PNR,0,66.56999969482422,-7.05,25.63,-13.16,-36.08
+2026-12-24,US,PG&E Corporation,PCG,0,15.010000228881836,4.82,22.53,-10.76,-6.6
+2026-12-24,US,Pfizer,PFE,0,26.709999084472656,-6.58,-6.35,10.92,7.27
+2026-12-24,US,Pinnacle West Capital,PNW,0,99.7699966430664,-3.32,7.23,-6.76,12.48
+2026-12-24,US,Progressive Corporation,PGR,0,230.4600067138672,-0.52,11.17,5.5,1.2
+2026-12-24,US,PNC Financial Services,PNC,0,203.0,-7.74,-8.67,-17.55,-2.75
+2026-12-24,US,Qnity Electronics,Q,0,107.66999816894531,-6.06,-14.37,-34.07,31.87
+2026-12-24,US,Procter & Gamble,PG,0,176.49000549316406,2.04,21.48,20.36,23.15
+2026-12-24,US,PulteGroup,PHM,0,113.93000030517578,-12.6,-1.84,-16.97,-2.84
+2026-12-24,US,Quanta Services,PWR,0,667.8499755859375,12.01,3.94,-7.25,58.24
+2026-12-24,US,Principal Financial Group,PFG,0,99.4800033569336,-9.56,-11.15,-7.7,12.78
+2026-12-24,US,Prudential Financial,PRU,0,111.30000305175781,-8.3,-2.01,3.12,-1.4
+2026-12-24,US,Prologis,PLD,0,133.0399932861328,5.02,2.46,-1.79,4.21
+2026-12-24,US,PTC Inc.,PTC,0,196.94000244140625,0.21,40.37,73.35,13.05
+2026-12-24,US,Quest Diagnostics,DGX,0,271.2099914550781,3.13,16.36,27.96,56.29
+2026-12-24,US,Reddit,RDDT,0,115.2699966430664,20.58,-19.07,-33.59,-49.85
+2026-12-24,US,Phillips 66,PSX,0,252.80999755859375,2.8,-0.98,49.55,95.92
+2026-12-24,US,PPL Corporation,PPL,0,33.459999084472656,-4.75,1.73,-7.95,-4.45
+2026-12-24,US,Public Service Enterprise Group,PEG,0,75.58000183105469,1.26,12.24,-6.88,-5.88
+2026-12-24,US,Qualcomm,QCOM,0,164.86000061035156,-3.44,-10.42,-10.79,-3.62
+2026-12-24,US,PPG Industries,PPG,0,116.9800033569336,-5.82,12.12,-3.55,14.17
+2026-12-24,US,Regeneron Pharmaceuticals,REGN,0,1049.510009765625,8.24,38.41,68.31,35.97
+2026-12-24,US,Realty Income,O,0,59.93000030517578,0.52,10.37,-3.28,6.32
+2026-12-24,US,Raymond James Financial,RJF,0,154.8800048828125,-5.24,-1.99,1.87,-3.56
+2026-12-24,US,Regions Financial Corporation,RF,0,24.549999237060547,-11.5,-8.67,-18.71,-9.41
+2026-12-24,US,Ralph Lauren Corporation,RL,0,380.82000732421875,-5.2,7.25,-5.13,7.69
+2026-12-24,US,Regency Centers,REG,0,73.56999969482422,-0.41,2.35,-7.74,6.58
+2026-12-24,US,Republic Services,RSG,0,248.44000244140625,-1.31,18.38,16.59,17.23
+2026-12-24,US,Public Storage,PSA,0,327.17999267578125,-1.79,15.68,2.79,26.08
+2026-12-24,US,ResMed,RMD,0,243.2100067138672,1.68,10.0,24.8,0.97
+2026-12-24,US,Robinhood Markets,HOOD,0,76.63999938964844,10.58,-31.88,-23.57,-32.24
+2026-12-24,US,Roper Technologies,ROP,0,452.1300048828125,-6.22,29.4,33.61,1.57
+2026-12-24,US,"Rollins, Inc.",ROL,0,38.66999816894531,3.15,28.39,-7.36,-35.57
+2026-12-24,US,Ross Stores,ROST,0,193.74000549316406,-10.52,-16.99,-8.98,7.55
+2026-12-24,US,Royal Caribbean Group,RCL,0,309.44000244140625,-3.58,16.39,-2.55,10.94
+2026-12-24,US,Revvity,RVTY,0,158.5500030517578,3.05,3.7,42.5,63.88
+2026-12-24,US,S&P Global,SPGI,0,470.1499938964844,1.75,19.19,22.02,-4.91
+2026-12-24,US,SBA Communications,SBAC,0,192.57000732421875,8.1,20.27,9.13,-0.44
+2026-12-24,US,Seagate Technology,STX,0,601.030029296875,6.64,-34.84,-37.72,118.25
+2026-12-24,US,Sandisk,SNDK,0,87.45999908447266,-2.64,-59.79,-69.23,194.75
+2026-12-24,US,RTX Corporation,RTX,0,211.3800048828125,6.21,13.86,11.41,15.26
+2026-12-24,US,Salesforce,CRM,0,156.6699981689453,-19.06,-31.76,0.01,-40.86
+2026-12-24,US,Rockwell Automation,ROK,0,404.3299865722656,2.19,-7.12,-18.33,3.92
+2026-12-24,US,ServiceNow,NOW,0,80.26000213623047,-11.49,-40.11,-19.16,-47.61
+2026-12-24,US,Skydance,SKYD,0,8.770000457763672,34.1,-15.1,-11.05,-34.55
+2026-12-24,US,Skyworks Solutions,SWKS,0,78.44000244140625,-7.85,-8.24,15.69,23.7
+2026-12-24,US,Solventum,SOLV,0,90.2300033569336,4.86,2.36,16.95,13.87
+2026-12-24,US,J.M. Smucker Company (The),SJM,0,129.92999267578125,-0.41,9.27,15.49,32.84
+2026-12-24,US,Sempra,SRE,0,79.33999633789062,0.61,1.77,-14.42,-10.14
+2026-12-24,US,Schlumberger,SLB,0,47.029998779296875,-4.84,-3.47,1.16,22.54
+2026-12-24,US,Sherwin-Williams,SHW,0,346.8299865722656,-3.54,7.29,0.73,7.04
+2026-12-24,US,Southern Company,SO,0,94.37999725341797,-0.02,13.86,-1.39,8.23
+2026-12-24,US,Snap-on,SNA,0,352.30999755859375,-1.78,-3.04,-12.45,2.24
+2026-12-24,US,Steel Dynamics,STLD,0,222.75999450683594,1.5,0.52,-2.92,31.46
+2026-12-24,US,Southwest Airlines,LUV,0,43.650001525878906,-6.15,4.83,-15.11,5.61
+2026-12-24,US,Synchrony Financial,SYF,0,64.11000061035156,-6.0,-9.67,-15.7,-23.16
+2026-12-24,US,Supermicro,SMCI,0,27.68000030517578,16.4,-32.6,-5.63,-5.43
+2026-12-24,US,Starbucks,SBUX,0,106.66000366210938,-2.38,13.52,4.37,26.66
+2026-12-24,US,Stryker Corporation,SYK,0,298.9800109863281,-8.51,8.57,-5.04,-14.93
+2026-12-24,US,Stanley Black & Decker,SWK,0,102.16999816894531,-7.23,15.33,8.55,37.55
+2026-12-24,US,Synopsys,SNPS,0,425.7300109863281,-0.39,-2.12,-4.56,-9.37
+2026-12-24,US,State Street Corporation,STT,0,158.82000732421875,-3.05,-9.03,-6.36,23.11
+2026-12-24,US,Take-Two Interactive,TTWO,0,211.25,-11.09,1.81,-15.49,-17.49
+2026-12-24,US,Simon Property Group,SPG,0,223.6199951171875,-4.12,11.39,-0.01,20.8
+2026-12-24,US,Steris,STE,0,252.39999389648438,-2.16,20.18,19.87,-0.44
+2026-12-24,US,T-Mobile US,TMUS,0,172.88999938964844,2.24,6.02,3.08,-14.85
+2026-12-24,US,Smurfit Westrock,SW,0,39.16999816894531,-9.41,-11.18,-15.33,1.29
+2026-12-24,US,TE Connectivity,TEL,0,220.36000061035156,2.62,4.4,9.3,-3.14
+2026-12-24,US,Targa Resources,TRGP,0,316.5199890136719,9.21,17.1,18.04,71.56
+2026-12-24,US,Target Corporation,TGT,0,157.9499969482422,-7.63,0.8,20.93,61.59
+2026-12-24,US,T. Rowe Price,TROW,0,95.12000274658203,-9.62,-8.58,-16.33,-7.09
+2026-12-24,US,Teradyne,TER,0,220.35000610351562,-6.87,-45.04,-54.46,13.84
+2026-12-24,US,"Tapestry, Inc.",TPR,0,129.8699951171875,-0.29,12.89,-11.28,1.64
+2026-12-24,US,Texas Pacific Land Corporation,TPL,0,279.1700134277344,4.35,-14.32,-36.21,-2.8
+2026-12-24,US,Texas Instruments,TXN,0,293.69000244140625,3.25,4.86,-1.47,69.28
+2026-12-24,US,Thermo Fisher Scientific,TMO,0,728.27001953125,5.87,7.88,45.26,25.68
+2026-12-24,US,Trimble Inc.,TRMB,0,58.290000915527344,6.23,2.07,13.89,-25.6
+2026-12-24,US,Teledyne Technologies,TDY,0,667.25,2.85,9.96,0.05,30.65
+2026-12-24,US,TKO Group Holdings,TKO,0,227.0500030517578,14.88,26.34,12.79,8.64
+2026-12-24,US,"Tesla, Inc.",TSLA,0,393.5199890136719,-4.88,10.91,-6.44,-12.5
+2026-12-24,US,TJX Companies,TJX,0,139.5800018310547,0.6,5.49,-7.87,-9.13
+2026-12-24,US,TransDigm Group,TDG,0,1298.2900390625,9.6,19.92,-2.53,-2.37
+2026-12-24,US,Tractor Supply,TSCO,0,36.529998779296875,-6.24,16.75,15.56,-26.95
+2026-12-24,US,Uber,UBER,0,61.66999816894531,-6.33,-9.98,-14.54,-24.53
+2026-12-24,US,Textron,TXT,0,82.41000366210938,-0.87,8.15,-10.16,-5.46
+2026-12-24,US,Twilio,TWLO,0,176.22000122070312,-6.01,-39.75,-14.59,23.89
+2026-12-24,US,Tyler Technologies,TYL,0,409.25,-1.43,28.45,39.93,-9.85
+2026-12-24,US,"UDR, Inc.",UDR,0,38.709999084472656,6.85,15.38,-3.03,5.53
+2026-12-24,US,Trane Technologies,TT,0,397.3299865722656,-3.76,-12.09,-19.1,2.09
+2026-12-24,US,Sysco,SYY,0,78.58000183105469,-3.44,0.8,-5.98,6.64
+2026-12-24,US,Ulta Beauty,ULTA,0,612.4600219726562,-5.74,12.14,35.81,1.23
+2026-12-24,US,Tyson Foods,TSN,0,63.68000030517578,1.4,26.02,11.23,8.63
+2026-12-24,US,Travelers Companies (The),TRV,0,385.9800109863281,-4.38,8.27,16.92,33.07
+2026-12-24,US,United Parcel Service,UPS,0,115.12999725341797,1.37,23.21,7.1,16.07
+2026-12-24,US,United Rentals,URI,0,1139.31005859375,5.52,13.84,0.57,40.77
+2026-12-24,US,U.S. Bancorp,USB,0,53.560001373291016,-8.73,-7.27,-11.32,0.37
+2026-12-24,US,UnitedHealth Group,UNH,0,350.3500061035156,-1.35,-4.56,-15.71,6.13
+2026-12-24,US,Ventas,VTR,0,93.12999725341797,6.36,9.54,4.88,20.35
+2026-12-24,US,Universal Health Services,UHS,0,198.0500030517578,6.2,13.65,33.2,-9.16
+2026-12-24,US,Truist Financial,TFC,0,42.849998474121094,-10.45,-7.45,-13.99,-12.92
+2026-12-24,US,Veeva Systems,VEEV,0,274.3800048828125,3.6,-3.88,54.61,22.91
+2026-12-24,US,Valero Energy,VLO,0,365.5199890136719,7.62,-5.7,40.35,124.53
+2026-12-24,US,Union Pacific Corporation,UNP,0,290.1000061035156,-3.0,6.6,6.65,25.41
+2026-12-24,US,Verisk Analytics,VRSK,0,215.4499969482422,6.0,28.36,20.01,-3.68
+2026-12-24,US,United Airlines Holdings,UAL,0,108.29000091552734,1.4,-2.4,-20.37,-3.16
+2026-12-24,US,Vertiv,VRT,0,185.5500030517578,-1.17,-23.11,-44.58,14.53
+2026-12-24,US,Vertex Pharmaceuticals,VRTX,0,525.4099731445312,1.48,0.5,5.77,15.89
+2026-12-24,US,Vici Properties,VICI,0,24.09000015258789,-2.03,4.88,-9.27,-14.33
+2026-12-24,US,Vylor,VYLR,0,67.68000030517578,0.15,0.0,0.0,0.0
+2026-12-24,US,Visa Inc.,V,0,447.4100036621094,4.35,24.51,30.41,27.57
+2026-12-24,US,Vistra Corp.,VST,0,148.74000549316406,17.24,7.51,-6.23,-7.8
+2026-12-24,US,Veralto,VLTO,0,117.6500015258789,-1.21,24.73,32.67,17.91
+2026-12-24,US,Verisign,VRSN,0,342.3699951171875,5.91,21.4,36.1,40.92
+2026-12-24,US,Viatris,VTRS,0,19.579999923706055,-3.26,10.5,23.3,57.27
+2026-12-24,US,Vivmark Residential,VMRK,0,68.72000122070312,5.51,13.1,1.16,9.01
+2026-12-24,US,W. R. Berkley Corporation,WRB,0,74.86000061035156,-3.72,10.84,6.14,6.76
+2026-12-24,US,W. W. Grainger,GWW,0,1433.1600341796875,0.05,15.04,5.35,42.03
+2026-12-24,US,Vulcan Materials Company,VMC,0,286.239990234375,-1.61,17.01,-2.97,0.36
+2026-12-24,US,Wabtec,WAB,0,290.8299865722656,-0.78,1.27,7.87,36.25
+2026-12-24,US,Waters Corporation,WAT,0,486.1199951171875,3.23,10.64,29.62,27.98
+2026-12-24,US,Waste Management,WM,0,241.52000427246094,-1.46,18.44,8.36,9.93
+2026-12-24,US,Walt Disney Company (The),DIS,0,136.27000427246094,5.97,29.9,41.58,19.78
+2026-12-24,US,Walmart,WMT,0,124.70999908447266,-4.09,20.01,10.11,11.94
+2026-12-24,US,Verizon,VZ,0,51.290000915527344,8.55,11.82,21.14,25.93
+2026-12-24,US,WEC Energy Group,WEC,0,117.86000061035156,-0.03,16.95,0.93,11.76
+2026-12-24,US,Western Digital,WDC,0,359.7699890136719,11.86,-20.84,-43.67,108.84
+2026-12-24,US,Wells Fargo,WFC,0,79.83999633789062,-1.9,-0.26,-3.39,-14.33
+2026-12-24,US,"Williams-Sonoma, Inc.",WSM,0,177.0800018310547,-14.33,-22.31,-24.03,-0.85
+2026-12-24,US,Weyerhaeuser,WY,0,19.360000610351562,-6.97,1.63,-19.13,-18.28
+2026-12-24,US,Willis Towers Watson,WTW,0,355.69000244140625,-0.13,23.4,36.09,8.24
+2026-12-24,US,Zebra Technologies,ZBRA,0,325.9200134277344,-1.13,-12.69,23.8,34.22
+2026-12-24,US,Williams Companies,WMB,0,74.80999755859375,10.57,10.06,0.63,24.46
+2026-12-24,US,Zimmer Biomet,ZBH,0,106.62999725341797,-1.9,20.04,23.86,18.58
+2026-12-24,US,Zoetis,ZTS,0,84.3499984741211,3.69,20.79,17.38,-32.96
+2026-12-24,US,Xylem Inc.,XYL,0,98.51000213623047,2.8,-2.73,-16.67,-27.66
+2026-12-24,US,Wynn Resorts,WYNN,0,80.87000274658203,-7.23,1.81,-16.71,-32.79
+2026-12-24,US,"Workday, Inc.",WDAY,0,167.0399932861328,-5.95,-12.3,36.45,-22.23
+2026-12-24,US,Yum! Brands,YUM,0,167.8800048828125,1.98,23.13,5.02,10.97
+2026-12-24,US,Xcel Energy,XEL,0,80.22000122070312,-0.69,13.82,-0.1,8.61
+2026-12-24,US,West Pharmaceutical Services,WST,0,383.55999755859375,3.45,3.45,6.84,39.41
+2026-12-24,US,Welltower,WELL,0,266.80999755859375,8.75,15.88,17.55,43.75
