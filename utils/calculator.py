@@ -33,65 +33,71 @@ def _load_kospi_index():
     return load_kr_index('KOSPI', '2000-01-01', datetime.today())
 
 
+def _kospi_ma_values(target_date_str, market):
+    """특정 날짜 기준 KOSPI/KOSDAQ 현재가와 이동평균선. 실패하면 예외를 던진다."""
+    target_date = pd.to_datetime(target_date_str)
+    start_date = target_date - timedelta(days=450)
+    df = load_kr_index(market, start_date, target_date)
+    if df.empty:
+        raise ValueError(f"{market} 지수 데이터가 비어 있습니다")
+    curr_p = df['Close'].iloc[-1]
+    mas = {
+        4: round(df['Close'].rolling(80).mean().iloc[-1], 2),
+        5: round(df['Close'].rolling(100).mean().iloc[-1], 2),
+        # 6개월선만 기존 동작 유지: KOSPI는 반올림 없이, KOSDAQ은 2자리 반올림
+        6: (round(df['Close'].rolling(120).mean().iloc[-1], 2) if market == 'KOSDAQ'
+            else df['Close'].rolling(120).mean().iloc[-1]),
+        10: round(df['Close'].rolling(200).mean().iloc[-1], 2),
+        12: round(df['Close'].rolling(240).mean().iloc[-1], 2),
+    }
+    return curr_p, mas
+
+
+# ⚠️ 실패(예외)는 st.cache_data가 저장하지 않는다. 조회 실패를 0.00으로 캐시해
+#    한 시간 내내 0.00이 보이는 일이 없도록, 캐시되는 함수는 실패 시 예외를 던지고
+#    아래 공개 함수(get_*_all / get_idx_kr)가 그 예외를 받아 (0, {})로 바꿔 준다.
 @st.cache_data(ttl=3600, show_spinner=False)
+def _get_kospi_ma_all_cached(target_date_str):
+    return _kospi_ma_values(target_date_str, 'KOSPI')
+
+
+@st.cache_data(ttl=3600, show_spinner=False)
+def _get_kosdaq_ma_all_cached(target_date_str):
+    return _kospi_ma_values(target_date_str, 'KOSDAQ')
+
+
 def get_kospi_ma_all(target_date_str):
     """
     특정 날짜 기준 KOSPI 현재가와 여러 이동평균선 값을 반환.
-    
+
     Returns:
         (현재가, {4: 80일선, 5: 100일선, 6: 120일선, 10: 200일선, 12: 240일선})
-        에러 시 (0, {})
+        에러 시 (0, {}) — 이 실패 결과는 캐시하지 않는다.
     """
-    target_date = pd.to_datetime(target_date_str)
-    start_date = target_date - timedelta(days=450)
     try:
-        df = load_kr_index('KOSPI', start_date, target_date)
-        if df.empty: return 0, {}
-        curr_p = df['Close'].iloc[-1]
-        mas = {
-            4: round(df['Close'].rolling(80).mean().iloc[-1], 2), 
-            5: round(df['Close'].rolling(100).mean().iloc[-1], 2), 
-            6: df['Close'].rolling(120).mean().iloc[-1],
-            10: round(df['Close'].rolling(200).mean().iloc[-1], 2), 
-            12: round(df['Close'].rolling(240).mean().iloc[-1], 2)
-        }
-        return curr_p, mas
+        return _get_kospi_ma_all_cached(target_date_str)
     except Exception as e:
         print(f"⚠️ get_kospi_ma_all({target_date_str}) 오류: {e}")
         return 0, {}
 
 
 # 💡 [중복 제거] page1, page2에 각각 정의되어 있던 KOSDAQ MA 계산을 utils로 이동.
-@st.cache_data(ttl=3600, show_spinner=False)
 def get_kosdaq_ma_all(target_date_str):
     """
     특정 날짜 기준 KOSDAQ 현재가와 이동평균선 값들을 반환.
-    get_kospi_ma_all과 동일한 구조 (대상 지수만 KOSDAQ).
+    get_kospi_ma_all과 동일한 구조 (대상 지수만 KOSDAQ). 에러 시 (0, {}).
     """
-    target_date = pd.to_datetime(target_date_str)
-    start_date = target_date - timedelta(days=450)
     try:
-        df = load_kr_index('KOSDAQ', start_date, target_date)
-        if df.empty: return 0, {}
-        curr_p = df['Close'].iloc[-1]
-        mas = {
-            4: round(df['Close'].rolling(80).mean().iloc[-1], 2),
-            5: round(df['Close'].rolling(100).mean().iloc[-1], 2),
-            6: round(df['Close'].rolling(120).mean().iloc[-1], 2),
-            10: round(df['Close'].rolling(200).mean().iloc[-1], 2),
-            12: round(df['Close'].rolling(240).mean().iloc[-1], 2)
-        }
-        return curr_p, mas
+        return _get_kosdaq_ma_all_cached(target_date_str)
     except Exception as e:
         print(f"⚠️ get_kosdaq_ma_all({target_date_str}) 오류: {e}")
         return 0, {}
 
 
-@st.cache_data(ttl=3600, show_spinner=False)
-def get_idx_kr(target_date_str):
+def _idx_kr_returns(target_date_str):
     """
-    KOSPI 지수의 1개월/3개월 수익률 반환.
-    
+    KOSPI 지수의 1개월/3개월 수익률 계산. 실패하면 예외를 던진다.
+
     정의:
     - 1개월 수익률: 전월 말일 종가 대비 (예: 5월 21일 기준 → 4월 말 대비)
     - 3개월 수익률: "3개월 전 월말" 종가 대비
@@ -101,26 +107,41 @@ def get_idx_kr(target_date_str):
     target_date = pd.to_datetime(target_date_str)
     # 3개월 전 월말까지 커버하려면 약 5개월 = 150일 이상 데이터 필요
     start_date = target_date - timedelta(days=180)
+    df = load_kr_index('KOSPI', start_date, target_date)
+    if df.empty:
+        raise ValueError("KOSPI 지수 데이터가 비어 있습니다")
+
+    curr_p = df['Close'].iloc[-1]
+    first_day_of_this_month = target_date.replace(day=1)
+
+    # 1M 기준: 전월 말일 (이번 달 1일 직전 거래일)
+    df_1m_ref = df[df.index < first_day_of_this_month]
+    if df_1m_ref.empty:
+        raise ValueError("전월 말 종가가 없습니다")
+    ret_1m = round(((curr_p / df_1m_ref['Close'].iloc[-1]) - 1) * 100, 2)
+
+    # 3M 기준: "3개월 전 월말 거래일"을 정확히 잡으려면
+    #   = (이번달 1일 - 2개월) 직전 거래일
+    # 예: 5월 기준 → 5/1 - 2개월 = 3/1 → 3/1 직전 거래일 = 2월 말 거래일 ✓
+    # ※ 5/1 - 3개월 = 2/1 → 2/1 직전 거래일 = 1월 말. 1월 말은 4개월 전이므로 틀림.
+    ref_anchor = first_day_of_this_month - pd.DateOffset(months=2)
+    df_3m_ref = df[df.index < ref_anchor]
+    if df_3m_ref.empty:
+        raise ValueError("3개월 전 월말 종가가 없습니다")
+    ret_3m = round(((curr_p / df_3m_ref['Close'].iloc[-1]) - 1) * 100, 2)
+
+    return ret_1m, ret_3m
+
+
+@st.cache_data(ttl=3600, show_spinner=False)
+def _get_idx_kr_cached(target_date_str):
+    return _idx_kr_returns(target_date_str)
+
+
+def get_idx_kr(target_date_str):
+    """KOSPI 1개월/3개월 수익률(%). 에러 시 (0.0, 0.0) — 실패 결과는 캐시하지 않는다."""
     try:
-        df = load_kr_index('KOSPI', start_date, target_date)
-        if df.empty: return 0.0, 0.0
-        
-        curr_p = df['Close'].iloc[-1]
-        first_day_of_this_month = target_date.replace(day=1)
-        
-        # 1M 기준: 전월 말일 (이번 달 1일 직전 거래일)
-        df_1m_ref = df[df.index < first_day_of_this_month]
-        ret_1m = round(((curr_p / df_1m_ref['Close'].iloc[-1]) - 1) * 100, 2) if not df_1m_ref.empty else 0.0
-            
-        # 3M 기준: "3개월 전 월말 거래일"을 정확히 잡으려면
-        #   = (이번달 1일 - 2개월) 직전 거래일
-        # 예: 5월 기준 → 5/1 - 2개월 = 3/1 → 3/1 직전 거래일 = 2월 말 거래일 ✓
-        # ※ 5/1 - 3개월 = 2/1 → 2/1 직전 거래일 = 1월 말. 1월 말은 4개월 전이므로 틀림.
-        ref_anchor = first_day_of_this_month - pd.DateOffset(months=2)
-        df_3m_ref = df[df.index < ref_anchor]
-        ret_3m = round(((curr_p / df_3m_ref['Close'].iloc[-1]) - 1) * 100, 2) if not df_3m_ref.empty else 0.0
-            
-        return ret_1m, ret_3m
+        return _get_idx_kr_cached(target_date_str)
     except Exception as e:
         print(f"⚠️ get_idx_kr({target_date_str}) 오류: {e}")
         return 0.0, 0.0
@@ -395,7 +416,7 @@ def get_kospi_inverse_returns():
             sessions = market.index[market.index.to_period("M") == monthly.index[-1]]
             if len(sessions) and sessions.max() > last_day:
                 monthly.iloc[-1] = float("nan")
-        except (OSError, ValueError, AttributeError):
+        except Exception:
             pass
     full_index = pd.period_range(monthly.index[0], monthly.index[-1], freq="M")
     returns = monthly.reindex(full_index).pct_change(fill_method=None).dropna() * 100

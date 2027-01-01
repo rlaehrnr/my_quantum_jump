@@ -28,10 +28,33 @@ from utils.three_strategy_preferences import PAGE, STRATEGY_TAB_PARAM
 inject_custom_css()
 
 def _fmt_ma(v, is_gold=False):
-    """MA 셀 표시 문자열. 금(원/g)은 자연수, 지수(코스피/코스닥)는 소수 2자리."""
-    if v is None or (isinstance(v, (int, float)) and pd.isna(v)):
+    """MA·현재가 표시 문자열. 금(원/g)은 자연수, 지수(코스피/코스닥)는 소수 2자리.
+    값이 없거나 0 이하(조회 실패)면 '-' — 0.00으로 보이지 않게 한다."""
+    if v is None:
         return "-"
-    return f"{v:,.0f}" if is_gold else f"{v:,.2f}"
+    try:
+        num = float(v)
+    except (TypeError, ValueError):
+        return "-"
+    if pd.isna(num) or num <= 0:
+        return "-"
+    return f"{num:,.0f}" if is_gold else f"{num:,.2f}"
+
+def _idx_base_price(v):
+    """MA 표 색상 비교용 현재가. 조회 실패(0 이하·NaN)면 NaN → 색칠 없음."""
+    try:
+        num = float(v)
+    except (TypeError, ValueError):
+        return float("nan")
+    return round(num, 2) if pd.notna(num) and num > 0 else float("nan")
+
+def _fmt_ret(v):
+    """KOSPI 1M/3M 표시. 조회 실패(0·NaN)는 '0.0%' 대신 '-'."""
+    try:
+        num = float(v)
+    except (TypeError, ValueError):
+        return "-"
+    return f"{v}%" if pd.notna(num) and num != 0 else "-"
 
 # 💡 [중복 제거] get_kosdaq_ma_all, generate_excel_report_cached, render_vix_widget 모두 utils로 이동됨
 
@@ -97,12 +120,14 @@ with tab1:
         kosdaq_curr, kosdaq_mas = get_kosdaq_ma_all(base_date)
         gold_curr, gold_mas = mkt['gold_curr'], mkt['gold_mas']
         ma_df = pd.DataFrame([
-            {'지수_L': "https://m.stock.naver.com/domestic/index/KOSPI/total#KOSPI", '현재가_L': f"https://m.stock.naver.com/fchart/domestic/index/KOSPI#{kospi_curr:,.2f}", 'base_price': round(kospi_curr, 2), '4개월선': _fmt_ma(kospi_mas.get(4, 0)), '5개월선': _fmt_ma(kospi_mas.get(5, 0)), '6개월선': _fmt_ma(kospi_mas.get(6, 0)), '10개월선': _fmt_ma(kospi_mas.get(10, 0)), '12개월선': _fmt_ma(kospi_mas.get(12, 0))},
-            {'지수_L': "https://m.stock.naver.com/domestic/index/KOSDAQ/total#KOSDAQ", '현재가_L': f"https://m.stock.naver.com/fchart/domestic/index/KOSDAQ#{kosdaq_curr:,.2f}", 'base_price': round(kosdaq_curr, 2), '4개월선': _fmt_ma(kosdaq_mas.get(4, 0)), '5개월선': _fmt_ma(kosdaq_mas.get(5, 0)), '6개월선': _fmt_ma(kosdaq_mas.get(6, 0)), '10개월선': _fmt_ma(kosdaq_mas.get(10, 0)), '12개월선': _fmt_ma(kosdaq_mas.get(12, 0))},
+            {'지수_L': "https://m.stock.naver.com/domestic/index/KOSPI/total#KOSPI", '현재가_L': f"https://m.stock.naver.com/fchart/domestic/index/KOSPI#{_fmt_ma(kospi_curr)}", 'base_price': _idx_base_price(kospi_curr), '4개월선': _fmt_ma(kospi_mas.get(4)), '5개월선': _fmt_ma(kospi_mas.get(5)), '6개월선': _fmt_ma(kospi_mas.get(6)), '10개월선': _fmt_ma(kospi_mas.get(10)), '12개월선': _fmt_ma(kospi_mas.get(12))},
+            {'지수_L': "https://m.stock.naver.com/domestic/index/KOSDAQ/total#KOSDAQ", '현재가_L': f"https://m.stock.naver.com/fchart/domestic/index/KOSDAQ#{_fmt_ma(kosdaq_curr)}", 'base_price': _idx_base_price(kosdaq_curr), '4개월선': _fmt_ma(kosdaq_mas.get(4)), '5개월선': _fmt_ma(kosdaq_mas.get(5)), '6개월선': _fmt_ma(kosdaq_mas.get(6)), '10개월선': _fmt_ma(kosdaq_mas.get(10)), '12개월선': _fmt_ma(kosdaq_mas.get(12))},
             {'지수_L': "https://m.stock.naver.com/marketindex/metals/M04020000#국내 금(KRX)", '현재가_L': get_gold_chart_link(f"{gold_curr:,.0f}"), 'base_price': round(gold_curr, 0), '4개월선': _fmt_ma(gold_mas.get(4, 0), True), '5개월선': _fmt_ma(gold_mas.get(5, 0), True), '6개월선': _fmt_ma(gold_mas.get(6, 0), True), '10개월선': _fmt_ma(gold_mas.get(10, 0), True), '12개월선': _fmt_ma(gold_mas.get(12, 0), True)}
         ])
         st.dataframe(style_ma_with_gold(ma_df), use_container_width=True, hide_index=True, column_config=ma_cfg_gold)
         st.caption("금 이동평균은 월말 종가 기준입니다.")
+        if kospi_curr <= 0 or kosdaq_curr <= 0:
+            st.warning("⚠️ KOSPI/KOSDAQ 지수를 불러오지 못해 '-'로 표시했습니다. 새로고침하면 다시 조회합니다.")
         
         df_korea_t1, df_perf_t1, df_spec_t1 = get_strategy_stocks_korea(df_monthly)
         kospi_1m, kospi_3m = get_idx_kr(base_date)
@@ -122,8 +147,8 @@ with tab1:
         box_c, text_c = ("#FFEBEE", "#C62828") if mkt['stop'] else ("#E8F5E9", "#2E7D32")
 
         col1, col2, col3, col4, col5, col6 = st.columns([0.9, 0.9, 1.0, 1.0, 1.4, 1.6])
-        with col1: st.metric("📈 KOSPI 1M", f"{kospi_1m}%")
-        with col2: st.metric("📈 KOSPI 3M", f"{kospi_3m}%")
+        with col1: st.metric("📈 KOSPI 1M", _fmt_ret(kospi_1m))
+        with col2: st.metric("📈 KOSPI 3M", _fmt_ret(kospi_3m))
         with col3: st.metric("📉 1개월 하락", f"{neg_1m_cnt}개")
         with col4: st.metric("📉 3개월 하락", f"{neg_3m_cnt}개")
         with col5: st.markdown(f'<div style="background-color: #f0f2f6; padding: 10px; border-radius: 10px; text-align: center; border: 1px solid #d1d5db; height: 95px; display: flex; flex-direction: column; justify-content: center;"><div style="font-size: 12px; font-weight: bold; color: #64748b; margin-bottom: 2px;">🇺🇸대통령 <span style="color:#0047AB;">{cycle_year_t1}년차</span> ({selected_year}년)</div><div style="font-size: 16px; color: #D84315; font-weight:900;">🚨 위험달: {bad_m_str_t1}</div></div>', unsafe_allow_html=True)
@@ -238,12 +263,14 @@ with tab2:
         kosdaq_curr_d, kosdaq_mas_d = get_kosdaq_ma_all(safe_date)
         gold_curr_d, gold_mas_d = mkt_d['gold_curr'], mkt_d['gold_mas']
         ma_df_d = pd.DataFrame([
-            {'지수_L': "https://m.stock.naver.com/domestic/index/KOSPI/total#KOSPI", '현재가_L': f"https://m.stock.naver.com/fchart/domestic/index/KOSPI#{kospi_curr_d:,.2f}", 'base_price': round(kospi_curr_d, 2), '4개월선': _fmt_ma(kospi_mas_d.get(4, 0)), '5개월선': _fmt_ma(kospi_mas_d.get(5, 0)), '6개월선': _fmt_ma(kospi_mas_d.get(6, 0)), '10개월선': _fmt_ma(kospi_mas_d.get(10, 0)), '12개월선': _fmt_ma(kospi_mas_d.get(12, 0))},
-            {'지수_L': "https://m.stock.naver.com/domestic/index/KOSDAQ/total#KOSDAQ", '현재가_L': f"https://m.stock.naver.com/fchart/domestic/index/KOSDAQ#{kosdaq_curr_d:,.2f}", 'base_price': round(kosdaq_curr_d, 2), '4개월선': _fmt_ma(kosdaq_mas_d.get(4, 0)), '5개월선': _fmt_ma(kosdaq_mas_d.get(5, 0)), '6개월선': _fmt_ma(kosdaq_mas_d.get(6, 0)), '10개월선': _fmt_ma(kosdaq_mas_d.get(10, 0)), '12개월선': _fmt_ma(kosdaq_mas_d.get(12, 0))},
+            {'지수_L': "https://m.stock.naver.com/domestic/index/KOSPI/total#KOSPI", '현재가_L': f"https://m.stock.naver.com/fchart/domestic/index/KOSPI#{_fmt_ma(kospi_curr_d)}", 'base_price': _idx_base_price(kospi_curr_d), '4개월선': _fmt_ma(kospi_mas_d.get(4)), '5개월선': _fmt_ma(kospi_mas_d.get(5)), '6개월선': _fmt_ma(kospi_mas_d.get(6)), '10개월선': _fmt_ma(kospi_mas_d.get(10)), '12개월선': _fmt_ma(kospi_mas_d.get(12))},
+            {'지수_L': "https://m.stock.naver.com/domestic/index/KOSDAQ/total#KOSDAQ", '현재가_L': f"https://m.stock.naver.com/fchart/domestic/index/KOSDAQ#{_fmt_ma(kosdaq_curr_d)}", 'base_price': _idx_base_price(kosdaq_curr_d), '4개월선': _fmt_ma(kosdaq_mas_d.get(4)), '5개월선': _fmt_ma(kosdaq_mas_d.get(5)), '6개월선': _fmt_ma(kosdaq_mas_d.get(6)), '10개월선': _fmt_ma(kosdaq_mas_d.get(10)), '12개월선': _fmt_ma(kosdaq_mas_d.get(12))},
             {'지수_L': "https://m.stock.naver.com/marketindex/metals/M04020000#국내 금(KRX)", '현재가_L': get_gold_chart_link(f"{gold_curr_d:,.0f}"), 'base_price': round(gold_curr_d, 0), '4개월선': _fmt_ma(gold_mas_d.get(4, 0), True), '5개월선': _fmt_ma(gold_mas_d.get(5, 0), True), '6개월선': _fmt_ma(gold_mas_d.get(6, 0), True), '10개월선': _fmt_ma(gold_mas_d.get(10, 0), True), '12개월선': _fmt_ma(gold_mas_d.get(12, 0), True)}
         ])
         st.dataframe(style_ma_with_gold(ma_df_d), use_container_width=True, hide_index=True, column_config=ma_cfg_gold)
         st.caption("금 이동평균은 데일리 기준일의 종가를 이번 달 월말 종가로 가정해 계산합니다.")
+        if kospi_curr_d <= 0 or kosdaq_curr_d <= 0:
+            st.warning("⚠️ KOSPI/KOSDAQ 지수를 불러오지 못해 '-'로 표시했습니다. 새로고침하면 다시 조회합니다.")
         
         df_korea_d, df_perf_d, df_spec_d = get_strategy_stocks_korea(df_daily)
         kospi_1m_d, kospi_3m_d = get_idx_kr(safe_date)
@@ -260,8 +287,8 @@ with tab2:
         box_d, text_d = ("#FFEBEE", "#C62828") if mkt_d['stop'] else ("#E8F5E9", "#2E7D32")
 
         col1d, col2d, col3d, col4d, col5d, col6d = st.columns([0.9, 0.9, 1.0, 1.0, 1.4, 1.6])
-        with col1d: st.metric("📈 KOSPI 1M", f"{kospi_1m_d}%")
-        with col2d: st.metric("📈 KOSPI 3M", f"{kospi_3m_d}%")
+        with col1d: st.metric("📈 KOSPI 1M", _fmt_ret(kospi_1m_d))
+        with col2d: st.metric("📈 KOSPI 3M", _fmt_ret(kospi_3m_d))
         with col3d: st.metric("📉 1개월 하락", f"{neg_1m_d}개")
         with col4d: st.metric("📉 3개월 하락", f"{neg_3m_d}개")
         with col5d: st.markdown(render_vix_widget(safe_date), unsafe_allow_html=True)
