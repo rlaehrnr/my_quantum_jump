@@ -137,6 +137,12 @@ def fetch_screener_stockanalysis():
         })
         out = out[out['시장'].isin(['NASDAQ', 'NYSE']) & (out['시가총액_raw'] > 0)]
         out = out[out['종목코드'].str.fullmatch(r'[A-Z][A-Z0-9\-]{0,6}', na=False)]
+        # 같은 회사의 '-V' 티커(예: FLEX-V)는 기본 티커(FLEX)가 함께 있을 때만 중복이자
+        # 시세 공급처가 가격을 주지 못하므로 기본 티커만 남긴다.
+        bases = set(out['종목코드'])
+        dup_v = [c for c in out.loc[out['종목코드'].str.endswith('-V'), '종목코드'] if c[:-2] in bases]
+        if dup_v:
+            out = out[~out['종목코드'].isin(dup_v)]
         print(f"✅ [stockanalysis] 스크리너 폴백 — {len(out)}종목 (NASDAQ+NYSE)")
         return out
     except Exception as e:
