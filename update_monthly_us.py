@@ -95,6 +95,55 @@ def fetch_screener_exchange(exchange):
         print(f"🚨 [{exchange}] 스크리너 실패: {e}")
         return pd.DataFrame()
 
+_STOCKANALYSIS_HEADERS = {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36',
+    'Accept': 'application/json, text/plain, */*',
+    'Referer': 'https://stockanalysis.com/stocks/screener/',
+}
+_STOCKANALYSIS_SCREENER_URL = ('https://stockanalysis.com/_api/endpoints/screener/initial'
+                               '?type=stock&countryCode=&format=compact')
+_STOCKANALYSIS_EXCHANGE_URL = ('https://stockanalysis.com/_api/endpoints/screener/data-points'
+                               '?type=stock&ids=exchange&format=compact')
+
+
+def fetch_screener_stockanalysis():
+    """Nasdaq 스크리너가 막힐 때(2027-01-01 Read timed out) stockanalysis.com 스크리너로 대신 읽는다.
+
+    같은 범위(NASDAQ+NYSE, 시가총액 달러 → 백만달러 반올림)로 정리해 돌려준다.
+    """
+    try:
+        r = requests.get(_STOCKANALYSIS_SCREENER_URL, headers=_STOCKANALYSIS_HEADERS, timeout=30)
+        r.raise_for_status()
+        data = r.json().get('data') or {}
+        columns = data.get('columns') or []
+        rows = data.get('rows') or []
+        if not rows:
+            print("⚠️ [stockanalysis] 스크리너 응답에 rows 없음")
+            return pd.DataFrame()
+        df = pd.DataFrame(rows, columns=columns)
+
+        rx = requests.get(_STOCKANALYSIS_EXCHANGE_URL, headers=_STOCKANALYSIS_HEADERS, timeout=30)
+        rx.raise_for_status()
+        ex_rows = (rx.json().get('data') or {}).get('rows') or []
+        exchange = {str(code): str(ex).upper() for code, ex in ex_rows}
+
+        cap_usd = pd.to_numeric(df['marketCap'], errors='coerce').fillna(0)
+        symbols = df['s'].astype(str).str.strip()
+        out = pd.DataFrame({
+            '종목코드': symbols.str.replace('/', '-', regex=False).str.replace('.', '-', regex=False),
+            '종목명': df['n'].astype(str).str.strip(),
+            '시장': symbols.map(exchange),
+            '시가총액_raw': (cap_usd / 1_000_000.0).round(1),
+        })
+        out = out[out['시장'].isin(['NASDAQ', 'NYSE']) & (out['시가총액_raw'] > 0)]
+        out = out[out['종목코드'].str.fullmatch(r'[A-Z][A-Z0-9\-]{0,6}', na=False)]
+        print(f"✅ [stockanalysis] 스크리너 폴백 — {len(out)}종목 (NASDAQ+NYSE)")
+        return out
+    except Exception as e:
+        print(f"🚨 [stockanalysis] 스크리너 폴백 실패: {e}")
+        return pd.DataFrame()
+
+
 def _company_key(name):
     """복수 클래스(GOOGL/GOOG, BRK-A/BRK-B 등)를 한 회사로 묶기 위한 정규화 키."""
     n = str(name)
@@ -130,6 +179,11 @@ def _drop_dupes_and_junk(all_us):
 def generate_usa500(base_date, dates, start_date, base_date_str, invest_year, invest_month_str, invest_month_dash, top_n=500):
     print(f"\n📌 [USA 500] 유니버스 추출 시작 (Nasdaq 스크리너, NASDAQ+NYSE 통합 시총 상위 {top_n})...")
     parts = [p for p in [fetch_screener_exchange('NASDAQ'), fetch_screener_exchange('NYSE')] if not p.empty]
+    if not parts:
+        print("⚠️ [USA 500] Nasdaq 스크리너 실패 → stockanalysis.com 스크리너로 대체")
+        fallback = fetch_screener_stockanalysis()
+        if not fallback.empty:
+            parts = [fallback]
     if not parts:
         print("🚨 [USA 500] 유니버스 소스를 불러오지 못해 생성을 건너뜁니다(기존 파일 유지).")
         return
