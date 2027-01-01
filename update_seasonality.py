@@ -23,7 +23,7 @@ from datetime import date
 
 import FinanceDataReader as fdr
 
-from utils.kr_index import KR_INDEX_SYMBOLS
+from utils.kr_index import KR_INDEX_SYMBOLS, load_kr_index
 
 CSV_PATH = os.path.join("data", "seasonality_monthly.csv")
 SRC = {
@@ -60,7 +60,11 @@ def fetch(ticker, from_year, to_year):
     대상 월의 마지막 거래일이 들어온다. 직전 12월 종가가 필요하므로
     시작도 한 해 앞에서 끊는다.
     """
-    px = fdr.DataReader(ticker, f"{from_year - 1}-01-01", f"{to_year + 1}-12-31")
+    start, end = f"{from_year - 1}-01-01", f"{to_year + 1}-12-31"
+    if ticker in (KR_INDEX_SYMBOLS["KOSPI"], KR_INDEX_SYMBOLS["KOSDAQ"]):
+        px = load_kr_index(ticker.split(":")[-1], start, end)
+    else:
+        px = fdr.DataReader(ticker, start, end)
     px = px["Close"].dropna()
     if px.empty:
         raise RuntimeError("데이터가 비어 있습니다")
