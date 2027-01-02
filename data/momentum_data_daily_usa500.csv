@@ -1,501 +1,501 @@
 ﻿기준일,시장,종목명,종목코드,시가총액,종가,1개월(%),3개월(%),6개월(%),12개월(%)
-2026-12-31,NASDAQ,Amazon.com Inc. Common Stock,AMZN,2747834.7,,,,,
-2026-12-31,NASDAQ,Alphabet Inc. Class A Common Stock,GOOGL,3380358.2,,,,,
-2026-12-31,NASDAQ,NVIDIA Corporation Common Stock,NVDA,3626809.0,,,,,
-2026-12-31,NASDAQ,Microsoft Corporation Common Stock,MSFT,3660000.0,,,,,
-2026-12-31,NASDAQ,Apple Inc. Common Stock,AAPL,5210368.5,,,,,
-2026-12-31,NASDAQ,Space Exploration Technologies Corp. Class A Common Stock,SPCX,1814294.3,,,,,0.0
-2026-12-31,NASDAQ,Tesla Inc. Common Stock,TSLA,1581103.2,,,,,
-2026-12-31,NASDAQ,Meta Platforms Inc. Class A Common Stock,META,1607773.5,,,,,
-2026-12-31,NYSE,Taiwan Semiconductor Manufacturing Company Ltd.,TSM,1834311.2,,,,,
-2026-12-31,NASDAQ,Anthropic PBC Class A Common Stock,ANT,1214620.7,,,0.0,0.0,0.0
-2026-12-31,NYSE,Berkshire Hathaway Inc.,BRK-A,1284031.1,,,,,
-2026-12-31,NYSE,Eli Lilly and Company Common Stock,LLY,1312094.7,,,,,
-2026-12-31,NASDAQ,Walmart Inc. Common Stock,WMT,1056219.6,,,,,
-2026-12-31,NASDAQ,SK hynix Inc. American Depositary Shares,SKHY,870994.3,,,,0.0,0.0
-2026-12-31,NYSE,JP Morgan Chase & Co. Common Stock,JPM,858717.9,,,,,
-2026-12-31,NASDAQ,Micron Technology Inc. Common Stock,MU,732831.9,,,,,
-2026-12-31,NYSE,Visa Inc.,V,776963.0,,,,,
-2026-12-31,NASDAQ,Advanced Micro Devices Inc. Common Stock,AMD,703173.0,,,,,
-2026-12-31,NYSE,Johnson & Johnson Common Stock,JNJ,664369.5,,,,,
-2026-12-31,NYSE,Mastercard Incorporated Common Stock,MA,581963.1,,,,,
-2026-12-31,NYSE,ExxonMobil Holdings Corporation Common Stock,XOM,654390.9,,,,,
-2026-12-31,NYSE,AbbVie Inc. Common Stock,ABBV,516126.3,,,,,
-2026-12-31,NASDAQ,ASML Holding N.V. New York Registry Shares,ASML,510994.4,,,,,
-2026-12-31,NASDAQ,Costco Wholesale Corporation Common Stock,COST,486471.8,,,,,
-2026-12-31,NYSE,Coca-Cola Company (The) Common Stock,KO,419564.5,,,,,
-2026-12-31,NYSE,Chevron Corporation Common Stock,CVX,417848.7,,,,,
-2026-12-31,NASDAQ,Palantir Technologies Inc. Class A Common Stock,PLTR,414843.2,,,,,
-2026-12-31,NASDAQ,Cisco Systems Inc. Common Stock (DE),CSCO,382575.2,,,,,
-2026-12-31,NASDAQ,Broadcom Inc. Common Stock,AVGO,1490995.6,,,,,
-2026-12-31,NYSE,Home Depot Inc. (The) Common Stock,HD,361621.7,,,,,
-2026-12-31,NYSE,Bank of America Corporation Common Stock,BAC,339007.3,,,,,
-2026-12-31,NYSE,Procter & Gamble Company (The) Common Stock,PG,400976.5,,,,,
-2026-12-31,NYSE,Merck & Company Inc. Common Stock (new),MRK,348659.7,,,,,
-2026-12-31,NASDAQ,Intel Corporation Common Stock,INTC,305081.0,,,,,
-2026-12-31,NYSE,Oracle Corporation Common Stock,ORCL,324779.5,,,,,
-2026-12-31,NYSE,GE Aerospace Common Stock,GE,335074.7,,,,,
-2026-12-31,NASDAQ,Palo Alto Networks Inc. Common Stock,PANW,301110.0,,,,,
-2026-12-31,NYSE,Philip Morris International Inc Common Stock,PM,292887.0,,,,,
-2026-12-31,NYSE,UnitedHealth Group Incorporated Common Stock (DE),UNH,315624.0,,,,,
-2026-12-31,NYSE,HSBC Holdings plc. Common Stock,HSBC,286168.8,,,,,
-2026-12-31,NYSE,AstraZeneca PLC Ordinary Shares,AZN,284791.1,,,,,
-2026-12-31,NYSE,Toyota Motor Corporation Common Stock,TM,279877.6,,,,,
-2026-12-31,NYSE,Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares),SHEL,269731.0,,,,,
-2026-12-31,NYSE,RTX Corporation Common Stock,RTX,267850.5,,,,,
-2026-12-31,NYSE,Morgan Stanley Common Stock,MS,267677.6,,,,,
-2026-12-31,NYSE,Royal Bank Of Canada Common Stock,RY,262031.0,,,,,
-2026-12-31,NYSE,Caterpillar Inc. Common Stock,CAT,257685.0,,,,,
-2026-12-31,NASDAQ,Texas Instruments Incorporated Common Stock,TXN,257546.2,,,,,
-2026-12-31,NASDAQ,Applied Materials Inc. Common Stock,AMAT,255570.1,,,,,
-2026-12-31,NYSE,Thermo Fisher Scientific Inc Common Stock,TMO,253032.7,,,,,
-2026-12-31,NYSE,Wells Fargo & Company Common Stock,WFC,247232.4,,,,,
-2026-12-31,NYSE,Novartis AG Common Stock,NVS,294122.5,,,,,
-2026-12-31,NASDAQ,Lam Research Corporation Common Stock,LRCX,240702.8,,,,,
-2026-12-31,NYSE,Goldman Sachs Group Inc. (The) Common Stock,GS,234555.0,,,,,
-2026-12-31,NYSE,SAP  SE ADS,SAP,262617.3,,,,,
-2026-12-31,NYSE,International Business Machines Corporation Common Stock,IBM,234550.6,,,,,
-2026-12-31,NASDAQ,Amgen Inc. Common Stock,AMGN,256435.3,,,,,
-2026-12-31,NYSE,Mitsubishi UFJ Financial Group Inc. Common Stock,MUFG,225914.1,,,,,
-2026-12-31,NASDAQ,CrowdStrike Holdings Inc. Class A Common Stock,CRWD,223845.6,,,,,
-2026-12-31,NYSE,Arista Networks Inc. Common Stock,ANET,221044.9,,,,,
-2026-12-31,NASDAQ,Gilead Sciences Inc. Common Stock,GILD,219539.9,,,,,
-2026-12-31,NASDAQ,Netflix Inc. Common Stock,NFLX,250198.4,,,,,
-2026-12-31,NYSE,Comcast Holdings ZONES,CCZ,218812.3,61.025001525878906,,-2.98,-8.23,1.69
-2026-12-31,NYSE,Walt Disney Company (The) Common Stock,DIS,217739.6,,,,,
-2026-12-31,NYSE,American Express Company Common Stock,AXP,212176.1,,,,,
-2026-12-31,NYSE,Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share,BABA,217490.8,,,,,
-2026-12-31,NYSE,Dell Technologies Inc. Class C Common Stock,DELL,201527.2,,,,,
-2026-12-31,NYSE,Coca Cola Femsa S.A.B. de C.V.  American Depositary Shares each representing 10 Units (each Unit consists of 3 Series B Shares and 5 Series L Shares),KOF,200898.4,,,,,
-2026-12-31,NASDAQ,Linde plc Ordinary Shares,LIN,244512.6,,,,,
-2026-12-31,NYSE,McDonald's Corporation Common Stock,MCD,199588.9,,,,,
-2026-12-31,NASDAQ,PepsiCo Inc. Common Stock,PEP,199324.8,,,,,
-2026-12-31,NYSE,GE Vernova Inc. Common Stock,GEV,195172.9,,,,,
-2026-12-31,NASDAQ,QUALCOMM Incorporated Common Stock,QCOM,191818.9,,,,,
-2026-12-31,NYSE,Toronto Dominion Bank (The) Common Stock,TD,190913.0,,,,,
-2026-12-31,NYSE,TotalEnergies SE Ordinary Shares,TTE,187465.6,,,,,
-2026-12-31,NYSE,BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares),BHP,187453.8,,,,,
-2026-12-31,NYSE,Verizon Communications Inc. Common Stock,VZ,197365.8,,,,,
-2026-12-31,NYSE,Citigroup Inc. Common Stock,C,191539.7,,,,,
-2026-12-31,NYSE,Welltower Inc. Common Stock,WELL,183255.7,,,,,
-2026-12-31,NYSE,Amphenol Corporation Common Stock,APH,185737.8,,,,,
-2026-12-31,NYSE,Abbott Laboratories Common Stock,ABT,187292.2,,,,,
-2026-12-31,NASDAQ,KLA Corporation Common Stock,KLAC,183535.3,,,,,
-2026-12-31,NYSE,BlackRock Inc. Common Stock,BLK,180487.0,,,,,
-2026-12-31,NASDAQ,T-Mobile US Inc. Common Stock,TMUS,180277.6,,,,,
-2026-12-31,NYSE,Union Pacific Corporation Common Stock,UNP,177229.2,,,,,
-2026-12-31,NASDAQ,Arm Holdings plc American Depositary Shares,ARM,182560.0,,,,,
-2026-12-31,NASDAQ,Shopify Inc. Class A Subordinate Voting Shares,SHOP,182403.1,,,,,
-2026-12-31,NYSE,Banco Santander S.A. Sponsored ADR (Spain),SAN,172393.8,,,,,
-2026-12-31,NYSE,Novo Nordisk A/S Common Stock,NVO,182120.8,,,,,
-2026-12-31,NYSE,Williams Companies Inc. (The) Common Stock,WMB,170747.6,,,,,
-2026-12-31,NYSE,Sony Group Corporation American Depositary Shares,SONY,164824.1,,,,,
-2026-12-31,NYSE,Salesforce Inc. Common Stock,CRM,163303.8,,,,,
-2026-12-31,NYSE,NextEra Energy Inc. Common Stock,NEE,178218.6,,,,,
-2026-12-31,NASDAQ,Analog Devices Inc. Common Stock,ADI,167006.0,,,,,
-2026-12-31,NYSE,Pfizer Inc. Common Stock,PFE,162673.8,,,,,
-2026-12-31,NYSE,Charles Schwab Corporation (The) Common Stock,SCHW,162641.7,,,,,
-2026-12-31,NYSE,ConocoPhillips Common Stock,COP,161767.1,,,,,
-2026-12-31,NYSE,Accenture plc Class A Ordinary Shares (Ireland),ACN,161864.4,,,,,
-2026-12-31,NYSE,Deere & Company Common Stock,DE,176507.6,,,,,
-2026-12-31,NYSE,Danaher Corporation Common Stock,DHR,161094.5,,,,,
-2026-12-31,NYSE,TJX Companies Inc. (The) Common Stock,TJX,158220.3,,,,,
-2026-12-31,NYSE,Anheuser-Busch Inbev SA Sponsored ADR (Belgium),BUD,154832.2,,,,,
-2026-12-31,NYSE,AT&T Inc.,T,156555.6,,,,,
-2026-12-31,NYSE,Chubb Limited  Common Stock,CB,145625.7,,,,,
-2026-12-31,NYSE,Unilever PLC American Depositary Shares (each representing One Ordinary Share),UL,143068.9,,,,,
-2026-12-31,NYSE,Lockheed Martin Corporation Common Stock,LMT,140051.2,,,,,
-2026-12-31,NYSE,Progressive Corporation (The) Common Stock,PGR,138612.4,,,,,
-2026-12-31,NASDAQ,Intuitive Surgical Inc. Common Stock,ISRG,149119.2,,,,,
-2026-12-31,NYSE,Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan),SMFG,147198.7,,,,,
-2026-12-31,NYSE,HDFC Bank Limited Common Stock,HDB,146493.6,,,,,
-2026-12-31,NASDAQ,Vertex Pharmaceuticals Incorporated Common Stock,VRTX,135533.6,,,,,
-2026-12-31,NYSE,UBS Group AG Registered Ordinary Shares,UBS,141609.8,,,,,
-2026-12-31,NYSE,Lowe's Companies Inc. Common Stock,LOW,132934.7,,,,,
-2026-12-31,NYSE,Boeing Company (The) Common Stock,BA,132553.1,,,,,
-2026-12-31,NASDAQ,Applovin Corporation Class A Common Stock,APP,132267.1,,,,,
-2026-12-31,NYSE,Spotify Technology S.A. Ordinary Shares,SPOT,130699.6,,,,,
-2026-12-31,NASDAQ,Sanofi ADS,SNY,130088.5,,,,,
-2026-12-31,NYSE,Banco Bilbao Vizcaya Argentaria S.A. Common Stock,BBVA,138374.5,,,,,
-2026-12-31,NYSE,Uber Technologies Inc. Common Stock,UBER,136358.0,,,,,
-2026-12-31,NYSE,Stryker Corporation Common Stock,SYK,127482.0,,,,,
-2026-12-31,NYSE,S&P Global Inc. Common Stock,SPGI,133832.3,,,,,
-2026-12-31,NYSE,Eaton Corporation PLC Ordinary Shares,ETN,126794.7,,,,,
-2026-12-31,NASDAQ,PDD Holdings Inc. American Depositary Shares,PDD,125870.9,,,,,
-2026-12-31,NYSE,British American Tobacco  Industries p.l.c. Common Stock ADR,BTI,130549.0,,,,,
-2026-12-31,NYSE,Bristol-Myers Squibb Company Common Stock,BMY,124995.8,,,,,
-2026-12-31,NYSE,McKesson Corporation Common Stock,MCK,124278.7,,,,,
-2026-12-31,NYSE,ICICI Bank Limited Common Stock,IBN,129741.2,,,,,
-2026-12-31,NYSE,Altria Group Inc.,MO,127951.6,,,,,
-2026-12-31,NASDAQ,Starbucks Corporation Common Stock,SBUX,124042.9,,,,,
-2026-12-31,NASDAQ,Marvell Technology Inc. Common Stock,MRVL,123239.5,,,,,
-2026-12-31,NYSE,Medtronic plc. Ordinary Shares,MDT,122132.1,,,,,
-2026-12-31,NYSE,Prologis Inc. Common Stock,PLD,120872.0,,,,,
-2026-12-31,NASDAQ,Automatic Data Processing Inc. Common Stock,ADP,126098.0,,,,,
-2026-12-31,NASDAQ,Seagate Technology Holdings PLC Ordinary Shares (Ireland),STX,116998.1,,,,,
-2026-12-31,NYSE,Mizuho Financial Group Inc. Sponosred ADR (Japan),MFG,120135.2,,,,,
-2026-12-31,NASDAQ,Booking Holdings Inc. Common Stock,BKNG,111845.2,,,,,
-2026-12-31,NASDAQ,CME Group Inc. Class A Common Stock,CME,112068.3,,,,,
-2026-12-31,NYSE,BP p.l.c. Common Stock,BP,113330.2,,,,,
-2026-12-31,NYSE,Southern Company (The) Common Stock,SO,110628.1,,,,,
-2026-12-31,NYSE,Southern Copper Corporation Common Stock,SCCO,124198.7,,,,,
-2026-12-31,NASDAQ,Western Digital Corporation Common Stock,WDC,109343.6,,,,,
-2026-12-31,NASDAQ,Sandisk Corporation Common Stock,SNDK,109312.5,,,,,
-2026-12-31,NYSE,Parker-Hannifin Corporation Common Stock,PH,115116.3,,,,,
-2026-12-31,NYSE,Petroleo Brasileiro S.A. Petrobras ADS,PBR,108587.6,,,,,
-2026-12-31,NASDAQ,Marriott International Class A Common Stock,MAR,108411.9,,,,,
-2026-12-31,NYSE,Cloudflare Inc. Class A Common Stock,NET,106386.9,,,,,
-2026-12-31,NYSE,Capital One Financial Corporation Common Stock,COF,111403.9,,,,,
-2026-12-31,NYSE,Newmont Corporation,NEM,111172.9,,,,,
-2026-12-31,NYSE,CVS Health Corporation Common Stock,CVS,105748.5,,,,,
-2026-12-31,NASDAQ,Airbnb Inc. Class A Common Stock,ABNB,105264.1,,,,,
-2026-12-31,NYSE,Bank Of Montreal Common Stock,BMO,110589.2,,,,,
-2026-12-31,NYSE,HCA Healthcare Inc. Common Stock,HCA,104761.7,,,,,
-2026-12-31,NYSE,Enbridge Inc Common Stock,ENB,104780.0,,,,,
-2026-12-31,NYSE,Bank Nova Scotia Halifax Pfd 3 Ordinary Shares,BNS,104215.6,,,,,
-2026-12-31,NYSE,Marsh Common Stock,MRSH,103838.1,,,,,
-2026-12-31,NYSE,GSK plc American Depositary Shares (Each representing two Ordinary Shares),GSK,103067.0,,,,,
-2026-12-31,NASDAQ,Regeneron Pharmaceuticals Inc. Common Stock,REGN,102634.8,,,,,
-2026-12-31,NYSE,The Bank of New York Mellon Corporation Common Stock,BNY,100773.3,,,,,
-2026-12-31,NYSE,3M Company Common Stock,MMM,98938.2,,,,,
-2026-12-31,NYSE,General Dynamics Corporation Common Stock,GD,98275.0,,,,,
-2026-12-31,NYSE,Marathon Petroleum Corporation Common Stock,MPC,98054.3,,,,,
-2026-12-31,NYSE,Waste Management Inc. Common Stock,WM,98036.9,,,,,
-2026-12-31,NYSE,Snowflake Inc. Common Stock,SNOW,97602.1,,,,,
-2026-12-31,NYSE,Ferrari N.V. Common Shares,RACE,96910.4,,,,,
-2026-12-31,NASDAQ,Equinix Inc. Common Stock REIT,EQIX,97490.6,,,,,
-2026-12-31,NYSE,Equinor ASA,EQNR,96885.5,,,,,
-2026-12-31,NYSE,ServiceNow Inc. Common Stock,NOW,96430.2,,,,,
-2026-12-31,NYSE,Duke Energy Corporation (Holding Company) Common Stock,DUK,102898.1,,,,,
-2026-12-31,NASDAQ,Fortinet Inc. Common Stock,FTNT,102477.3,,,,,
-2026-12-31,NYSE,Intercontinental Exchange Inc. Common Stock,ICE,99800.9,,,,,
-2026-12-31,NASDAQ,CSX Corporation Common Stock,CSX,94713.8,,,,,
-2026-12-31,NYSE,Canadian Imperial Bank of Commerce Common Stock,CM,94572.7,,,,,
-2026-12-31,NYSE,Canadian Natural Resources Limited Common Stock,CNQ,94544.1,,,,,
-2026-12-31,NASDAQ,Comcast Corporation Class A Common Stock,CMCSA,92610.2,,,,,
-2026-12-31,NASDAQ,Moderna Inc. Common Stock,MRNA,92512.5,,,,,
-2026-12-31,NYSE,Brookfield Corporation Class A Limited Voting Shares,BN,92109.2,,,,,
-2026-12-31,NYSE,Rio Tinto Plc Common Stock,RIO,96087.0,,,,,
-2026-12-31,NYSE,United Parcel Service Inc. Common Stock,UPS,95892.5,,,,,
-2026-12-31,NYSE,Phillips 66 Common Stock,PSX,94514.5,,,,,
-2026-12-31,NASDAQ,Adobe Inc. Common Stock,ADBE,91380.3,,,,,
-2026-12-31,NASDAQ,Cintas Corporation Common Stock,CTAS,90763.4,,,,,
-2026-12-31,NYSE,Corning Incorporated Common Stock,GLW,90628.0,,,,,
-2026-12-31,NYSE,U.S. Bancorp Common Stock,USB,92495.3,,,,,
-2026-12-31,NYSE,Motorola Solutions Inc. Common Stock,MSI,90255.8,,,,,
-2026-12-31,NYSE,Trane Technologies plc,TT,89029.1,,,,,
-2026-12-31,NYSE,Valero Energy Corporation Common Stock,VLO,91946.8,,,,,
-2026-12-31,NYSE,PNC Financial Services Group Inc. (The) Common Stock,PNC,88402.1,,,,,
-2026-12-31,NYSE,Agnico Eagle Mines Limited Common Stock,AEM,87732.5,,,,,
-2026-12-31,NYSE,Quanta Services Inc. Common Stock,PWR,87444.0,,,,,
-2026-12-31,NYSE,Blackstone Inc. Common Stock,BX,91673.6,,,,,
-2026-12-31,NYSE,ING Group N.V. Common Stock,ING,86957.0,,,,,
-2026-12-31,NYSE,Ecolab Inc. Common Stock,ECL,87410.6,,,,,
-2026-12-31,NYSE,Howmet Aerospace Inc. Common Stock,HWM,86618.4,,,,,
-2026-12-31,NASDAQ,Mondelez International Inc. Class A Common Stock,MDLZ,85785.9,,,,,
-2026-12-31,NYSE,Emerson Electric Company Common Stock,EMR,89048.8,,,,,
-2026-12-31,NYSE,American Tower Corporation (REIT) Common Stock,AMT,85763.8,,,,,
-2026-12-31,NYSE,KKR & Co. Inc. Common Stock,KKR,85484.8,,,,,
-2026-12-31,NYSE,Sherwin-Williams Company (The) Common Stock,SHW,87839.0,,,,,
-2026-12-31,NYSE,Royal Caribbean Cruises Ltd. Common Stock,RCL,84437.9,,,,,
-2026-12-31,NYSE,National Grid Transco PLC National Grid PLC (NEW) American Depositary Shares,NGG,86853.2,,,,,
-2026-12-31,NYSE,Moody's Corporation Common Stock,MCO,84226.0,,,,,
-2026-12-31,NYSE,ENI S.p.A. Common Stock,E,84018.6,,,,,
-2026-12-31,NASDAQ,Constellation Energy Corporation Common Stock,CEG,83718.0,,,,,
-2026-12-31,NYSE,Brookfield Asset Management Inc Class A Limited Voting Shares,BAM,85646.3,,,,,
-2026-12-31,NASDAQ,Cadence Design Systems Inc. Common Stock,CDNS,83386.5,,,,,
-2026-12-31,NYSE,The Travelers Companies Inc. Common Stock,TRV,83532.0,,,,,
-2026-12-31,NYSE,Elevance Health Inc. Common Stock,ELV,85034.2,,,,,
-2026-12-31,NASDAQ,Monster Beverage Corporation,MNST,83370.4,,,,,
-2026-12-31,NASDAQ,Hilton Worldwide Holdings Inc. Common Stock,HLT,82313.3,,,,,
-2026-12-31,NYSE,Johnson Controls International plc Ordinary Share,JCI,82635.5,,,,,
-2026-12-31,NYSE,Itau Unibanco Banco Holding SA American Depositary Shares (Each repstg 500 Preferred shares),ITUB,84631.2,,,,,
-2026-12-31,NYSE,Illinois Tool Works Inc. Common Stock,ITW,80854.9,,,,,
-2026-12-31,NYSE,Northrop Grumman Corporation Common Stock,NOC,79738.0,,,,,
-2026-12-31,NYSE,Colgate-Palmolive Company Common Stock,CL,79404.6,,,,,
-2026-12-31,NYSE,Enterprise Products Partners L.P. Common Stock,EPD,78241.6,,,,,
-2026-12-31,NASDAQ,MercadoLibre Inc. Common Stock,MELI,77714.1,,,,,
-2026-12-31,NYSE,Carvana Co. Class A Common Stock,CVNA,77426.9,,,,,
-2026-12-31,NASDAQ,O'Reilly Automotive Inc. Common Stock,ORLY,77221.3,,,,,
-2026-12-31,NYSE,Republic Services Inc. Common Stock,RSG,77241.4,,,,,
-2026-12-31,NYSE,EOG Resources Inc. Common Stock,EOG,77134.9,,,,,
-2026-12-31,NYSE,Canadian National Railway Company Common Stock,CNI,75568.2,,,,,
-2026-12-31,NYSE,Canadian Pacific Kansas City Limited Common Shares,CP,81642.5,,,,,
-2026-12-31,NASDAQ,Synopsys Inc. Common Stock,SNPS,80500.8,,,,,
-2026-12-31,NYSE,Suncor Energy  Inc. Common Stock,SU,74656.9,,,,,
-2026-12-31,NYSE,Target Corporation Common Stock,TGT,78034.6,,,,,
-2026-12-31,NYSE,Simon Property Group Inc. Common Stock,SPG,75922.4,,,,,
-2026-12-31,NYSE,Arthur J. Gallagher & Co. Common Stock,AJG,74938.0,,,,,
-2026-12-31,NYSE,Lloyds Banking Group Plc American Depositary Shares,LYG,75068.4,,,,,
-2026-12-31,NASDAQ,DoorDash Inc. Class A Common Stock,DASH,73200.4,,,,,
-2026-12-31,NYSE,SLB Limited Common Shares,SLB,73255.3,,,,,
-2026-12-31,NYSE,America Movil S.A.B. de C.V. American Depositary Shares (each representing the right to receive twenty (20) Series B Shares,AMX,74611.7,,,,,
-2026-12-31,NYSE,Aon plc Class A Ordinary Shares (Ireland),AON,73943.1,,,,,
-2026-12-31,NYSE,FedEx Corporation Common Stock,FDX,73070.2,,,,,
-2026-12-31,NYSE,Freeport-McMoRan Inc. Common Stock,FCX,72923.4,,,,,
-2026-12-31,NYSE,Apollo Global Management Inc. (New) Common Stock,APO,72700.0,,,,,
-2026-12-31,NYSE,Barclays PLC Common Stock,BCS,72615.4,,,,,
-2026-12-31,NASDAQ,Honeywell International Inc. Common Stock,HON,72510.1,,,,,
-2026-12-31,NYSE,Norfolk Southern Corporation Common Stock,NSC,73674.3,,,,,
-2026-12-31,NYSE,Takeda Pharmaceutical Company Limited American Depositary Shares (each representing 1/2 of a share of Common Stock),TAK,72739.6,,,,,
-2026-12-31,NASDAQ,General Motors Company Common Stock,GM,71870.4,,,,,
-2026-12-31,NASDAQ,Intuit Inc. Common Stock,INTU,71796.2,,,,,
-2026-12-31,NYSE,The Cigna Group Common Stock,CI,71691.1,,,,,
-2026-12-31,NYSE,RELX PLC PLC American Depositary Shares (Each representing One Ordinary Share),RELX,71178.1,,,,,
-2026-12-31,NASDAQ,Ross Stores Inc. Common Stock,ROST,71624.6,,,,,
-2026-12-31,NYSE,Manulife Financial Corporation Common Stock,MFC,70340.4,,,,,
-2026-12-31,NYSE,Air Products and Chemicals Inc. Common Stock,APD,71048.1,,,,,
-2026-12-31,NYSE,ASE Technology Holding Co. Ltd. American Depositary Shares (each representing Two Common Shares),ASX,69991.4,,,,,
-2026-12-31,NASDAQ,American Electric Power Company Inc. Common Stock,AEP,69519.7,,,,,
-2026-12-31,NYSE,Vertiv Holdings LLC Class A Common Stock,VRT,68898.9,,,,,
-2026-12-31,NYSE,Allstate Corporation (The) Common Stock,ALL,67483.2,,,,,
-2026-12-31,NYSE,W.W. Grainger Inc. Common Stock,GWW,67097.3,,,,,
-2026-12-31,NYSE,Cencora Inc. Common Stock,COR,67468.7,,,,,
-2026-12-31,NASDAQ,Kimberly-Clark Corporation Common Stock,KMB,66958.1,,,,,
-2026-12-31,NYSE,Cardinal Health Inc. Common Stock,CAH,65386.2,,,,,
-2026-12-31,NYSE,Kinder Morgan Inc. Common Stock,KMI,71465.1,,,,,
-2026-12-31,NYSE,United Rentals Inc. Common Stock,URI,64654.5,,,,,
-2026-12-31,NASDAQ,NXP Semiconductors N.V. Common Stock,NXPI,63817.3,,,,,
-2026-12-31,NYSE,MetLife Inc. Common Stock,MET,63598.3,,,,,
-2026-12-31,NASDAQ,NetEase Inc. American Depositary Shares,NTES,68184.0,,,,,
-2026-12-31,NYSE,Digital Realty Trust Inc. Common Stock,DLR,63346.9,,,,,
-2026-12-31,NYSE,Boston Scientific Corporation Common Stock,BSX,65690.1,,,,,
-2026-12-31,NYSE,Public Storage Common Stock,PSA,63252.1,,,,,
-2026-12-31,NYSE,CRH PLC Ordinary Shares,CRH,65305.7,,,,,
-2026-12-31,NYSE,AFLAC Incorporated Common Stock,AFL,63082.2,,,,,
-2026-12-31,NYSE,Deutsche Bank AG Common Stock,DB,62784.3,,,,,
-2026-12-31,NYSE,Transdigm Group Incorporated Common Stock,TDG,64135.7,,,,,
-2026-12-31,NYSE,Nu Holdings Ltd. Class A Ordinary Shares,NU,62735.3,,,,,
-2026-12-31,NYSE,TE Connectivity plc Ordinary Shares,TEL,62499.5,,,,,
-2026-12-31,NYSE,NatWest Group plc American Depositary Shares (each representing two (2) Ordinary Shares),NWG,62368.3,,,,,
-2026-12-31,NASDAQ,argenx SE American Depositary Shares,ARGX,61724.0,,,,,
-2026-12-31,NYSE,Cheniere Energy Inc. Common Stock,LNG,62336.3,,,,,
-2026-12-31,NASDAQ,Monolithic Power Systems Inc. Common Stock,MPWR,61692.5,,,,,
-2026-12-31,NASDAQ,Fastenal Company Common Stock,FAST,61277.4,,,,,
-2026-12-31,NASDAQ,Robinhood Markets Inc. Class A Common Stock,HOOD,61161.4,,,,,
-2026-12-31,NASDAQ,Nasdaq Inc. Common Stock,NDAQ,60568.6,,,,,
-2026-12-31,NYSE,Targa Resources Inc. Common Stock,TRGP,60253.2,,,,,
-2026-12-31,NYSE,TC Energy Corporation Common Stock,TRP,63390.0,,,,,
-2026-12-31,NYSE,Dominion Energy Inc. Common Stock,D,59845.7,,,,,
-2026-12-31,NASDAQ,Datadog Inc. Class A Common Stock,DDOG,59842.8,,,,,
-2026-12-31,NYSE,Cummins Inc. Common Stock,CMI,59202.6,,,,,
-2026-12-31,NYSE,Truist Financial Corporation Common Stock,TFC,58126.7,,,,,
-2026-12-31,NASDAQ,PACCAR Inc. Common Stock,PCAR,57899.8,,,,,
-2026-12-31,NYSE,Edwards Lifesciences Corporation Common Stock,EW,61030.5,,,,,
-2026-12-31,NYSE,Nucor Corporation Common Stock,NUE,57875.9,,,,,
-2026-12-31,NYSE,Realty Income Corporation Common Stock,O,57582.9,,,,,
-2026-12-31,NYSE,Wheaton Precious Metals Corp Common Shares (Canada),WPM,59548.7,,,,,
-2026-12-31,NYSE,Barrick Mining Corporation Common Shares,B,59559.1,,,,,
-2026-12-31,NYSE,Becton Dickinson and Company Common Stock,BDX,59503.0,,,,,
-2026-12-31,NASDAQ,IDEXX Laboratories Inc. Common Stock,IDXX,56665.4,,,,,
-2026-12-31,NYSE,MPLX LP Common Units Representing Limited Partner Interests,MPLX,57306.9,,,,,
-2026-12-31,NYSE,Southern Company (The) 2025 Series A Corporate Units,SOMN,57211.8,47.849998474121094,-2.61,6.95,-3.8,-4.98
-2026-12-31,NYSE,Garmin Ltd. Common Stock (Switzerland),GRMN,55511.7,,,,,
-2026-12-31,NYSE,Hewlett Packard Enterprise Company Common Stock,HPE,56988.1,,,,,
-2026-12-31,NYSE,Diageo plc Common Stock,DEO,56572.3,,,,,
-2026-12-31,NYSE,Nike Inc. Common Stock,NKE,55454.0,,,,,
-2026-12-31,NYSE,AutoZone Inc. Common Stock,AZO,54734.3,,,,,
-2026-12-31,NYSE,Delta Air Lines Inc. Common Stock,DAL,55883.1,,,,,
-2026-12-31,NASDAQ,Coca-Cola Europacific Partners plc Ordinary Shares,CCEP,53597.2,,,,,
-2026-12-31,NYSE,Occidental Petroleum Corporation Common Stock,OXY,54144.3,,,,,
-2026-12-31,NYSE,AMETEK Inc.,AME,52814.2,,,,,
-2026-12-31,NYSE,ONEOK Inc. Common Stock,OKE,55309.4,,,,,
-2026-12-31,NASDAQ,Medline Inc. Class A Common Stock,MDLN,54178.1,,,,,
-2026-12-31,NASDAQ,Xcel Energy Inc. Common Stock,XEL,52293.5,,,,,
-2026-12-31,NASDAQ,Honeywell Aerospace Inc. Common Stock,HONA,53134.5,,,,,0.0
-2026-12-31,NASDAQ,Diamondback Energy Inc. Common Stock,FANG,50881.1,,,,,
-2026-12-31,NYSE,Entergy Corporation Common Stock,ETR,51643.6,,,,,
-2026-12-31,NYSE,Infosys Limited American Depositary Shares,INFY,52894.9,,,,,
-2026-12-31,NYSE,Vivmark Residential Common Shares of Beneficial Interest,VMRK,50873.3,,,,,
-2026-12-31,NASDAQ,Autodesk Inc. Common Stock,ADSK,52391.0,,,,,
-2026-12-31,NYSE,Agilent Technologies Inc. Common Stock,A,50788.1,,,,,
-2026-12-31,NYSE,Franco-Nevada Corporation,FNV,50063.5,,,,,
-2026-12-31,NASDAQ,Keurig Dr Pepper Inc. Common Stock,KDP,50609.0,,,,,
-2026-12-31,NASDAQ,eBay Inc. Common Stock,EBAY,49751.9,,,,,
-2026-12-31,NYSE,Westinghouse Air Brake Technologies Corporation Common Stock,WAB,49706.4,,,,,
-2026-12-31,NYSE,Cenovus Energy Inc Common Stock,CVE,49664.7,,,,,
-2026-12-31,NYSE,L3Harris Technologies Inc. Common Stock,LHX,49544.3,,,,,
-2026-12-31,NASDAQ,PayPal Holdings Inc. Common Stock,PYPL,49125.1,,,,,
-2026-12-31,NYSE,DBA Sempra Common Stock,SRE,51734.3,,,,,
-2026-12-31,NYSE,Devon Energy Corporation Common Stock,DVN,48848.2,,,,,
-2026-12-31,NYSE,Humana Inc. Common Stock,HUM,48673.0,,,,,
-2026-12-31,NASDAQ,Thomson Reuters Corporation Common Shares,TRI,48426.0,,,,,
-2026-12-31,NYSE,Ferguson Enterprises Inc. Common Stock,FERG,50735.9,,,,,
-2026-12-31,NASDAQ,BeOne Medicines Ltd. American Depositary Shares,ONC,47893.9,,,,,
-2026-12-31,NYSE,Heico Corporation Common Stock,HEI,47893.5,,,,,
-2026-12-31,NYSE,Keysight Technologies Inc. Common Stock,KEYS,47484.7,,,,,
-2026-12-31,NYSE,Ford Motor Company Common Stock,F,49216.4,,,,,
-2026-12-31,NYSE,Chipotle Mexican Grill Inc. Common Stock,CMG,47234.2,,,,,
-2026-12-31,NASDAQ,Baker Hughes Company Class A Common Stock,BKR,47141.4,,,,,
-2026-12-31,NYSE,Vylor Inc. Common Stock,VYLR,47121.6,,,0.0,0.0,0.0
-2026-12-31,NASDAQ,Exelon Corporation Common Stock,EXC,48288.3,,,,,
-2026-12-31,NYSE,Bloom Energy Corporation Class A Common Stock,BE,48200.9,,,,,
-2026-12-31,NYSE,Fifth Third Bancorp Common Stock,FITB,47116.1,,,,,
-2026-12-31,NASDAQ,Roper Technologies Inc. Common Stock,ROP,47978.2,,,,,
-2026-12-31,NYSE,Block Inc. Class A Common Stock,XYZ,47001.6,,,,,
-2026-12-31,NASDAQ,Lumentum Holdings Inc. Common Stock,LITE,46676.9,,,,,
-2026-12-31,NYSE,Ventas Inc. Common Stock,VTR,46959.2,,,,,
-2026-12-31,NYSE,Waste Connections Inc. Common Shares,WCN,46660.2,,,,,
-2026-12-31,NYSE,Teva Pharmaceutical Industries Limited Ordinary Shares,TEVA,46626.4,,,,,
-2026-12-31,NYSE,MSCI Inc. Common Stock,MSCI,45582.0,,,,,
-2026-12-31,NYSE,Waters Corporation Common Stock,WAT,45435.5,,,,,
-2026-12-31,NYSE,Ares Management Corporation Class A Common Stock,ARES,45200.8,,,,,
-2026-12-31,NYSE,Yum! Brands Inc.,YUM,44796.5,,,,,
-2026-12-31,NYSE,Carrier Global Corporation Common Stock,CARR,44704.3,,,,,
-2026-12-31,NYSE,Consolidated Edison Inc. Common Stock,ED,44565.7,,,,,
-2026-12-31,NASDAQ,iShares Bitcoin Trust ETF Shares,IBIT,46088.1,,,,,
-2026-12-31,NYSE,Viking Holdings Ltd Ordinary Shares,VIK,44393.6,,,,,
-2026-12-31,NYSE,Ambev S.A. American Depositary Shares (Each representing 1 Common Share),ABEV,45472.3,,,,,
-2026-12-31,NYSE,Arcelor Mittal NY Registry Shares NEW,MT,45248.9,,,,,
-2026-12-31,NYSE,Coherent Corp. Common Stock,COHR,44089.2,,,,,
-2026-12-31,NASDAQ,Natera Inc. Common Stock,NTRA,44085.7,,,,,
-2026-12-31,NYSE,Veeva Systems Inc. Class A Common Stock,VEEV,43961.5,,,,,
-2026-12-31,NYSE,State Street Corporation Common Stock,STT,44906.5,,,,,
-2026-12-31,NYSE,Fomento Economico Mexicano S.A.B. de C.V. Common Stock,FMX,43447.1,,,,,
-2026-12-31,NYSE,Ameriprise Financial Inc. Common Stock,AMP,44037.4,,,,,
-2026-12-31,NYSE,VALE S.A.  American Depositary Shares Each Representing one common share,VALE,43976.0,,,,,
-2026-12-31,NYSE,Honda Motor Company Ltd. Common Stock,HMC,43726.7,,,,,
-2026-12-31,NASDAQ,Workday Inc. Class A Common Stock,WDAY,43299.3,,,,,
-2026-12-31,NYSE,Nokia Corporation Sponsored American Depositary Shares,NOK,43526.2,,,,,
-2026-12-31,NYSE,Live Nation Entertainment Inc. Common Stock,LYV,43113.6,,,,,
-2026-12-31,NASDAQ,Take-Two Interactive Software Inc. Common Stock,TTWO,43100.3,,,,,
-2026-12-31,NASDAQ,Ferrovial N.V. Ordinary Shares,FER,43347.3,,,,,
-2026-12-31,NYSE,American International Group Inc. New Common Stock,AIG,42854.2,,,,,
-2026-12-31,NASDAQ,BrightSpring Health Services Inc. Tangible Equity Unit,BTSGU,42375.8,220.08999633789062,2.56,16.78,-3.87,74.38
-2026-12-31,NYSE,Rockwell Automation Inc. Common Stock,ROK,43341.5,,,,,
-2026-12-31,NYSE,Prudential Financial Inc. Common Stock,PRU,41935.2,,,,,
-2026-12-31,NYSE,Rocket Companies Inc. Class A Common Stock,RKT,42795.5,,,,,
-2026-12-31,NASDAQ,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,STRC,41770.9,,,,,
-2026-12-31,NYSE,Vistra Corp. Common Stock,VST,41687.8,,,,,
-2026-12-31,NYSE,Sea Limited American Depositary Shares each representing one Class A Ordinary Share,SE,42310.4,,,,,
-2026-12-31,NASDAQ,Paychex Inc. Common Stock,PAYX,42052.0,,,,,
-2026-12-31,NYSE,Haleon plc American Depositary Shares (Each representing two Ordinary Shares),HLN,41651.7,,,,,
-2026-12-31,NYSE,IQVIA Holdings Inc. Common Stock,IQV,41117.6,,,,,
-2026-12-31,NYSE,D.R. Horton Inc. Common Stock,DHI,41942.9,,,,,
-2026-12-31,NYSE,Roblox Corporation Class A Common Stock,RBLX,41074.8,,,,,
-2026-12-31,NYSE,Sysco Corporation Common Stock,SYY,41035.7,,,,,
-2026-12-31,NASDAQ,Royalty Pharma plc Class A Ordinary Shares,RPRX,40645.7,,,,,
-2026-12-31,NYSE,Kroger Company (The) Common Stock,KR,40980.9,,,,,
-2026-12-31,NYSE,CBRE Group Inc Common Stock Class A,CBRE,40344.6,,,,,
-2026-12-31,NYSE,Ubiquiti Inc. Common Stock,UI,39779.2,,,,,
-2026-12-31,NYSE,Comfort Systems USA Inc. Common Stock,FIX,39444.5,,,,,
-2026-12-31,NYSE,Sun Life Financial Inc. Common Stock,SLF,39393.9,,,,,
-2026-12-31,NASDAQ,Zscaler Inc. Common Stock,ZS,39306.9,,,,,
-2026-12-31,NYSE,Woodside Energy Group Limited American Depositary Shares each representing one Ordinary Share,WDS,39305.2,,,,,
-2026-12-31,NYSE,Alcon Inc. Ordinary Shares,ALC,39266.4,,,,,
-2026-12-31,NYSE,WEC Energy Group Inc. Common Stock,WEC,39202.7,,,,,
-2026-12-31,NYSE,KB Financial Group Inc,KB,39168.2,,,,,
-2026-12-31,NYSE,Chunghwa Telecom Co. Ltd.,CHT,39066.5,,,,,
-2026-12-31,NYSE,AngloGold Ashanti PLC Ordinary Shares,AU,41473.1,,,,,
-2026-12-31,NYSE,Estee Lauder Companies Inc. (The) Common Stock,EL,40620.9,,,,,
-2026-12-31,NASDAQ,Biogen Inc. Common Stock,BIIB,39054.1,,,,,
-2026-12-31,NYSE,Pacific Gas & Electric Co. Common Stock,PCG,38634.7,,,,,
-2026-12-31,NYSE,Martin Marietta Materials Inc. Common Stock,MLM,38578.9,,,,,
-2026-12-31,NYSE,Carnival Corporation Ltd. Common Shares,CCL,37877.7,,,,,
-2026-12-31,NASDAQ,GE HealthCare Technologies Inc. Common Stock,GEHC,38259.9,,,,,
-2026-12-31,NYSE,ORIX Corporation American Depositary Shares,IX,37858.2,,,,,
-2026-12-31,NASDAQ,Revolution Medicines Inc. Common Stock,RVMD,37630.5,,,,,
-2026-12-31,NYSE,Vulcan Materials Company (Holding Company) Common Stock,VMC,37895.0,,,,,
-2026-12-31,NYSE,Banco Santander Brasil SA American Depositary Shares each representing one unit,BSBR,37243.9,,,,,
-2026-12-31,NASDAQ,Huntington Bancshares Incorporated Depositary Shares each representing a 1/1000th interest in a share of Huntington Series I Preferred Stock,HBANM,36942.0,17.780000686645508,-2.2,-11.54,-13.94,-19.47
-2026-12-31,NASDAQ,Fox Corporation Class A Common Stock,FOXA,37160.7,,,,,
-2026-12-31,NYSE,Public Service Enterprise Group Incorporated Common Stock,PEG,37535.7,,,,,
-2026-12-31,NASDAQ,Insmed Incorporated Common Stock,INSM,37391.2,,,,,
-2026-12-31,NYSE,The Hartford Insurance Group Inc. Common Stock,HIG,37341.6,,,,,
-2026-12-31,NYSE,TKO Group Holdings Inc. Class A Common Stock,TKO,36625.9,,,,,
-2026-12-31,NYSE,The Hershey Company Common Stock,HSY,36725.1,,,,,
-2026-12-31,NYSE,STMicroelectronics N.V. Common Stock,STM,36586.0,,,,,
-2026-12-31,NASDAQ,JD.com Inc. American Depositary Shares,JD,36758.4,,,,,
-2026-12-31,NASDAQ,Atlassian Corporation Class A Common Stock,TEAM,36757.9,,,,,
-2026-12-31,NASDAQ,Okta Inc. Class A Common Stock,OKTA,36268.3,,,,,
-2026-12-31,NYSE,Ciena Corporation Common Stock,CIEN,36459.0,,,,,
-2026-12-31,NASDAQ,Old Dominion Freight Line Inc. Common Stock,ODFL,36265.1,,,,,
-2026-12-31,NASDAQ,Arch Capital Group Ltd. Common Stock,ACGL,35915.2,,,,,
-2026-12-31,NYSE,Crown Castle Inc. Common Stock,CCI,35868.1,,,,,
-2026-12-31,NASDAQ,Interactive Brokers Group Inc. Class A Common Stock,IBKR,35446.3,,,,,
-2026-12-31,NASDAQ,Astera Labs Inc. Common Stock,ALAB,36151.9,,,,,
-2026-12-31,NASDAQ,Genmab A/S ADS,GMAB,36039.4,,,,,
-2026-12-31,NASDAQ,Teradyne Inc. Common Stock,TER,34809.6,,,,,
-2026-12-31,NYSE,Restaurant Brands International Inc. Common Shares,QSR,34594.9,,,,,
-2026-12-31,NASDAQ,United Airlines Holdings Inc. Common Stock,UAL,35117.8,,,,,
-2026-12-31,NASDAQ,Ericsson American Depositary Shares,ERIC,35298.1,,,,,
-2026-12-31,NYSE,PPL Corporation Corporate Units,PPLC,34671.6,44.36000061035156,-3.59,-1.44,-9.6,0.0
-2026-12-31,NYSE,United Microelectronics Corporation (NEW) Common Stock,UMC,33988.0,,,,,
-2026-12-31,NASDAQ,NetApp Inc. Common Stock,NTAP,33915.7,,,,,
-2026-12-31,NASDAQ,Strategy Inc Common Stock Class A,MSTR,34472.6,,,,,
-2026-12-31,NYSE,Extra Space Storage Inc Common Stock,EXR,33793.8,,,,,
-2026-12-31,NYSE,ResMed Inc. Common Stock,RMD,34244.4,,,,,
-2026-12-31,NYSE,Skydance Corporation Class B Common Stock,SKYD,33569.3,,,,,
-2026-12-31,NYSE,Zoetis Inc. Class A Common Stock,ZTS,33553.6,,,,,
-2026-12-31,NYSE,Mettler-Toledo International Inc. Common Stock,MTD,33481.3,,,,,
-2026-12-31,NYSE,SharkNinja Inc. Ordinary Shares,SN,33390.4,,,,,
-2026-12-31,NASDAQ,Willis Towers Watson Public Limited Company Ordinary Shares,WTW,33184.0,,,,,
-2026-12-31,NASDAQ,Fiserv Inc. Common Stock,FISV,32715.6,,,,,
-2026-12-31,NYSE,Ingersoll Rand Inc. Common Stock,IR,32722.3,,,,,
-2026-12-31,NYSE,Gold Fields Limited American Depositary Shares,GFI,32650.5,,,,,
-2026-12-31,NYSE,Centene Corporation Common Stock,CNC,32595.3,,,,,
-2026-12-31,NYSE,EQT Corporation Common Stock,EQT,32472.2,,,,,
-2026-12-31,NYSE,Archer-Daniels-Midland Company Common Stock,ADM,32300.6,,,,,
-2026-12-31,NYSE,Nutrien Ltd. Common Shares,NTR,32217.2,,,,,
-2026-12-31,NYSE,Prudential Public Limited Company Common Stock,PUK,32107.3,,,,,
-2026-12-31,NYSE,Everpure Inc. Class A common stock,P,33854.2,,,,,
-2026-12-31,NASDAQ,Elbit Systems Ltd. Ordinary Shares,ESLT,31877.2,,,,,
-2026-12-31,NASDAQ,DexCom Inc. Common Stock,DXCM,31756.8,,,,,
-2026-12-31,NYSE,Raymond James Financial Inc. Common Stock,RJF,31613.6,,,,,
-2026-12-31,NYSE,Ameren Corporation Common Stock,AEE,31828.4,,,,,
-2026-12-31,NASDAQ,Microchip Technology Incorporated Common Stock,MCHP,32854.8,,,,,
-2026-12-31,NASDAQ,Vodafone Group Plc American Depositary Shares,VOD,31511.2,,,,,
-2026-12-31,NYSE,Sunbelt Rentals Holdings Inc. Common Stock,SUNB,31404.4,,,,,0.0
-2026-12-31,NYSE,Banco Bradesco Sa American Depositary Shares,BBD,31463.2,,,,,
-2026-12-31,NYSE,The Kraft Heinz Company Common Stock,KHC,31371.5,,,,,
-2026-12-31,NASDAQ,Roivant Sciences Ltd. Common Shares,ROIV,31337.3,,,,,
-2026-12-31,NASDAQ,Bending Spoons S.p.A. Ordinary Shares,BSP,31272.4,,,,0.0,0.0
-2026-12-31,NASDAQ,Illumina Inc. Common Stock,ILMN,31107.9,,,,,
-2026-12-31,NASDAQ,Rocket Lab Corporation Common Stock,RKLB,32157.2,,,,,
-2026-12-31,NYSE,Iron Mountain Incorporated (Delaware)Common Stock REIT,IRM,31073.0,,,,,
-2026-12-31,NASDAQ,Copart Inc. (DE) Common Stock,CPRT,30755.8,,,,,
-2026-12-31,NASDAQ,Northern Trust Corporation Common Stock,NTRS,30672.3,,,,,
-2026-12-31,NYSE,Dollar General Corporation Common Stock,DG,30661.3,,,,,
-2026-12-31,NYSE,American Water Works Company Inc. Common Stock,AWK,30616.3,,,,,
-2026-12-31,NYSE,Venture Global Inc. Class A common stock,VG,30337.7,,,,,
-2026-12-31,NYSE,Fortis Inc. Common Shares,FTS,30396.1,,,,,
-2026-12-31,NASDAQ,Steel Dynamics Inc.,STLD,31573.7,,,,,
-2026-12-31,NYSE,Otis Worldwide Corporation Common Stock,OTIS,30300.7,,,,,
-2026-12-31,NASDAQ,Ryanair Holdings plc American Depositary Shares,RYAAY,30226.9,,,,,
-2026-12-31,NYSE,Labcorp Holdings Inc. Common Stock,LH,30122.0,,,,,
-2026-12-31,NYSE,Tenaris S.A. American Depositary Shares,TS,30046.3,,,,,
-2026-12-31,NYSE,Shinhan Financial Group Co Ltd American Depositary Shares,SHG,29958.0,,,,,
-2026-12-31,NASDAQ,Tradeweb Markets Inc. Class A Common Stock,TW,29794.4,,,,,
-2026-12-31,NYSE,Teledyne Technologies Incorporated Common Stock,TDY,29708.2,,,,,
-2026-12-31,NASDAQ,Cincinnati Financial Corporation Common Stock,CINF,29645.9,,,,,
-2026-12-31,NYSE,Koninklijke Philips N.V. NY Registry Shares,PHG,29604.5,,,,,
-2026-12-31,NYSE,M&T Bank Corporation Common Stock,MTB,31128.1,,,,,
-2026-12-31,NASDAQ,Axon Enterprise Inc. Common Stock,AXON,29599.2,,,,,
-2026-12-31,NYSE,Atmos Energy Corporation Common Stock,ATO,29485.6,,,,,
-2026-12-31,NYSE,Corpay Inc. Common Stock,CPAY,29309.0,,,,,
-2026-12-31,NYSE,W.R. Berkley Corporation Common Stock,WRB,29479.8,,,,,
-2026-12-31,NYSE,Coupang Inc. Class A Common Stock,CPNG,29268.2,,,,,
-2026-12-31,NASDAQ,Expedia Group Inc. Common Stock,EXPE,29242.8,,,,,
-2026-12-31,NYSE,Veralto Corp Common Stock,VLTO,29220.8,,,,,
-2026-12-31,NYSE,HP Inc. Common Stock,HPQ,29055.7,,,,,
-2026-12-31,NYSE,Quest Diagnostics Incorporated Common Stock,DGX,28999.9,,,,,
-2026-12-31,NYSE,Pembina Pipeline Corp. Ordinary Shares (Canada),PBA,28806.1,,,,,
-2026-12-31,NASDAQ,VeriSign Inc. Common Stock,VRSN,28721.9,,,,,
-2026-12-31,NYSE,Twilio Inc. Class A Common Stock,TWLO,28721.7,,,,,
-2026-12-31,NYSE,Brookfield Infrastructure Partners Inc. Class A Subordinate Voting Shares,BIP,29819.2,,,,,
-2026-12-31,NYSE,DTE Energy Company Common Stock,DTE,28690.1,,,,,
-2026-12-31,NASDAQ,Cognizant Technology Solutions Corporation Class A Common Stock,CTSH,28350.7,,,,,
-2026-12-31,NYSE,Cheniere Energy Partners LP Common Units,CQP,29096.7,,,,,
-2026-12-31,NYSE,Credicorp Ltd. Common Stock,BAP,28686.3,,,,,
-2026-12-31,NASDAQ,Coinbase Global Inc. Class A Common Stock,COIN,28340.3,,,,,
-2026-12-31,NYSE,Nomura Holdings Inc ADR American Depositary Shares,NMR,27936.0,,,,,
-2026-12-31,NYSE,Ecopetrol S.A. American Depositary Shares,EC,27733.2,,,,,
-2026-12-31,NYSE,Cameco Corporation Common Stock,CCJ,27895.9,,,,,
-2026-12-31,NYSE,VICI Properties Inc. Common Stock,VICI,27670.3,,,,,
-2026-12-31,NASDAQ,Dollar Tree Inc. Common Stock,DLTR,27614.6,,,,,
-2026-12-31,NYSE,Darden Restaurants Inc. Common Stock,DRI,27548.1,,,,,
-2026-12-31,NYSE,Dover Corporation Common Stock,DOV,27559.2,,,,,
-2026-12-31,NYSE,Eversource Energy (D/B/A) Common Stock,ES,27534.3,,,,,
-2026-12-31,NASDAQ,Ulta Beauty Inc. Common Stock,ULTA,27471.7,,,,,
-2026-12-31,NYSE,EMCOR Group Inc. Common Stock,EME,27800.3,,,,,
-2026-12-31,NYSE,PPG Industries Inc. Common Stock,PPG,27610.3,,,,,
+2026-12-31,NASDAQ,"Amazon.com, Inc.",AMZN,2919763.6,270.0199890136719,4.36,8.38,13.29,16.98
+2026-12-31,NASDAQ,Alphabet Inc.,GOOGL,3457687.5,281.25,-4.71,-18.26,-21.3,-10.14
+2026-12-31,NASDAQ,NVIDIA Corporation,NVDA,3244895.6,134.85000610351562,-11.6,-40.95,-32.61,-27.69
+2026-12-31,NASDAQ,Apple Inc.,AAPL,4902141.0,337.3299865722656,-4.71,1.29,16.58,24.08
+2026-12-31,NASDAQ,Microsoft Corporation,MSFT,3396073.0,457.30999755859375,-6.14,-10.84,22.6,-5.44
+2026-12-31,NASDAQ,Space Exploration Technologies Corp.,SPCX,2068939.2,152.33999633789062,10.46,0.98,-10.84,0.0
+2026-12-31,NASDAQ,"Anthropic, PBC",ANT,1979480.8,144.6999969482422,35.93,0.0,0.0,0.0
+2026-12-31,NASDAQ,"Meta Platforms, Inc.",META,1797369.9,703.1300048828125,11.0,-3.04,24.83,6.52
+2026-12-31,NASDAQ,Broadcom Inc.,AVGO,1850681.2,386.8500061035156,19.29,10.15,2.41,11.77
+2026-12-31,NYSE,Taiwan Semiconductor Manufacturing Company Limited,TSM,1682446.2,339.0899963378906,-7.19,-25.67,-29.0,11.58
+2026-12-31,NASDAQ,"Tesla, Inc.",TSLA,1541536.1,389.989990234375,-5.74,9.92,-7.28,-13.28
+2026-12-31,NYSE,Berkshire Hathaway Inc.,BRK-B,1246626.6,587.010009765625,2.25,17.89,17.31,16.78
+2026-12-31,NASDAQ,Walmart Inc.,WMT,975634.7,123.20999908447266,-5.24,18.56,8.79,10.59
+2026-12-31,NYSE,Eli Lilly and Company,LLY,1181786.2,1326.72998046875,-4.85,14.66,10.61,23.45
+2026-12-31,NYSE,Visa Inc.,V,818456.5,434.239990234375,1.28,20.85,26.57,23.82
+2026-12-31,NYSE,JPMorgan Chase & Co.,JPM,810731.0,305.2900085449219,-5.28,-7.72,-6.73,-5.25
+2026-12-31,NASDAQ,"Advanced Micro Devices, Inc.",AMD,772456.8,466.3699951171875,9.02,-23.77,-19.72,117.77
+2026-12-31,NASDAQ,"Micron Technology, Inc.",MU,768879.4,680.030029296875,-1.51,-36.15,-41.09,138.26
+2026-12-31,NYSE,Johnson & Johnson,JNJ,618895.4,257.0899963378906,-5.12,-2.89,1.23,24.23
+2026-12-31,NYSE,ExxonMobil Holdings Corporation,XOM,667891.1,163.72999572753906,1.38,0.6,19.76,36.06
+2026-12-31,NASDAQ,SK hynix Inc.,SKHY,603999.2,115.23999786376953,-9.59,-37.42,0.0,0.0
+2026-12-31,NYSE,Mastercard Incorporated,MA,578112.5,663.5999755859375,-0.03,20.33,29.21,16.24
+2026-12-31,NASDAQ,"Cisco Systems, Inc.",CSCO,529510.2,134.30999755859375,36.87,24.79,14.35,74.36
+2026-12-31,NYSE,AbbVie Inc.,ABBV,513987.5,290.7799987792969,-0.11,11.16,15.55,27.26
+2026-12-31,NASDAQ,ASML Holding N.V.,ASML,519053.5,1354.2900390625,2.9,-25.25,-31.93,26.59
+2026-12-31,NASDAQ,Palantir Technologies Inc.,PLTR,507295.6,210.5399932861328,25.03,12.56,80.46,18.45
+2026-12-31,NASDAQ,"Palo Alto Networks, Inc.",PANW,422133.6,514.1699829101562,27.28,29.41,50.77,179.14
+2026-12-31,NASDAQ,Costco Wholesale Corporation,COST,466569.9,1051.3699951171875,-2.63,15.49,12.39,21.92
+2026-12-31,NYSE,Chevron Corporation,CVX,421217.1,215.8699951171875,1.83,5.71,30.23,41.64
+2026-12-31,NYSE,The Coca-Cola Company,KO,401109.4,93.23999786376953,-2.81,8.32,14.73,33.37
+2026-12-31,NYSE,The Procter & Gamble Company,PG,400118.9,172.6300048828125,-0.19,18.83,17.72,20.46
+2026-12-31,NYSE,Oracle Corporation,ORCL,348604.2,111.04000091552734,0.54,-19.13,-24.23,-43.03
+2026-12-31,NYSE,GE Aerospace,GE,352331.7,340.9599914550781,2.79,9.18,-8.77,10.69
+2026-12-31,NYSE,Bank of America Corporation,BAC,320790.7,46.4900016784668,-4.42,-14.59,-18.41,-15.47
+2026-12-31,NYSE,"Merck & Co., Inc.",MRK,338700.1,137.38999938964844,-3.36,-5.45,6.92,30.52
+2026-12-31,NASDAQ,Intel Corporation,INTC,295088.8,55.52000045776367,-6.22,-53.82,-60.24,50.46
+2026-12-31,NYSE,"The Home Depot, Inc.",HD,319173.0,319.8599853515625,-9.97,12.43,-9.31,-7.04
+2026-12-31,NYSE,UnitedHealth Group Incorporated,UNH,313697.5,350.1000061035156,-1.42,-4.63,-15.77,6.06
+2026-12-31,NYSE,"Arista Networks, Inc.",ANET,288081.0,228.02000427246094,25.2,12.0,34.22,74.02
+2026-12-31,NYSE,Philip Morris International Inc.,PM,286403.0,183.75,0.43,-3.71,1.57,14.56
+2026-12-31,NYSE,RTX Corporation,RTX,280224.8,207.66000366210938,4.34,11.86,9.45,13.23
+2026-12-31,NYSE,Novartis AG,NVS,284856.9,149.72000122070312,-0.58,5.02,-4.47,8.6
+2026-12-31,NYSE,Shell plc,SHEL,279832.2,99.26000213623047,3.61,4.43,28.01,35.08
+2026-12-31,NASDAQ,"CrowdStrike Holdings, Inc.",CRWD,277817.9,269.57000732421875,14.59,1.82,41.3,130.03
+2026-12-31,NYSE,AstraZeneca PLC,AZN,273011.4,175.4499969482422,-3.67,8.66,-7.47,-4.57
+2026-12-31,NYSE,Thermo Fisher Scientific Inc.,TMO,266904.8,720.3599853515625,4.72,6.71,43.68,24.32
+2026-12-31,NYSE,HSBC Holdings plc,HSBC,263249.3,76.93000030517578,-6.49,-22.54,-19.1,-2.21
+2026-12-31,NYSE,Toyota Motor Corporation,TM,262096.9,222.22999572753906,4.57,21.37,31.95,3.82
+2026-12-31,NYSE,International Business Machines Corporation,IBM,263896.6,279.2200012207031,13.86,26.96,-0.71,-5.74
+2026-12-31,NYSE,Caterpillar Inc.,CAT,259567.4,567.739990234375,-0.79,-29.98,-46.69,-0.9
+2026-12-31,NASDAQ,Texas Instruments Incorporated,TXN,259163.5,283.6199951171875,-0.29,1.26,-4.85,63.48
+2026-12-31,NASDAQ,"Netflix, Inc.",NFLX,255988.4,62.34000015258789,1.23,-10.41,-12.69,-33.51
+2026-12-31,NASDAQ,Amgen Inc.,AMGN,254406.9,470.3299865722656,0.82,11.58,29.88,43.7
+2026-12-31,NYSE,Morgan Stanley,MS,255510.8,163.47000122070312,-5.03,-13.08,-21.8,-7.92
+2026-12-31,NYSE,Royal Bank of Canada,RY,247453.4,179.60000610351562,-4.37,-8.64,-13.22,5.34
+2026-12-31,NYSE,SAP SE,SAP,239361.5,205.24000549316406,-0.92,-1.55,33.18,-15.51
+2026-12-31,NYSE,"The Goldman Sachs Group, Inc.",GS,239128.7,797.02001953125,-4.03,-11.48,-21.19,-9.33
+2026-12-31,NYSE,Wells Fargo & Company,WFC,234324.4,78.05999755859375,-4.09,-2.49,-5.54,-16.24
+2026-12-31,NASDAQ,Linde plc,LIN,229137.9,499.1199951171875,-5.89,5.16,-3.82,17.06
+2026-12-31,NYSE,The Walt Disney Company,DIS,227372.9,133.1199951171875,3.52,26.9,38.31,17.01
+2026-12-31,NASDAQ,"Applied Materials, Inc.",AMAT,225307.4,286.239990234375,-13.69,-44.03,-60.41,11.38
+2026-12-31,NYSE,Dell Technologies Inc.,DELL,222975.1,357.6000061035156,8.89,-33.53,-17.12,184.08
+2026-12-31,NASDAQ,Shopify Inc.,SHOP,221423.3,172.11000061035156,25.76,16.06,50.74,6.92
+2026-12-31,NASDAQ,Lam Research Corporation,LRCX,215219.7,172.2899932861328,-13.02,-47.55,-60.24,0.65
+2026-12-31,NYSE,Verizon Communications Inc.,VZ,212037.7,51.15999984741211,8.28,11.53,20.83,25.61
+2026-12-31,NYSE,"Mitsubishi UFJ Financial Group, Inc.",MUFG,214646.1,18.780000686645508,-6.52,-18.6,-5.58,18.41
+2026-12-31,NYSE,Alibaba Group Holding Limited,BABA,204467.8,82.19000244140625,-6.63,-23.57,-14.37,-43.93
+2026-12-31,NYSE,GE Vernova Inc.,GEV,209747.6,796.6799926757812,2.63,-16.18,-32.19,21.9
+2026-12-31,NYSE,McDonald's Corporation,MCD,203654.2,288.54998779296875,3.64,24.95,6.75,-5.59
+2026-12-31,NASDAQ,"Gilead Sciences, Inc.",GILD,203217.1,163.83999633789062,-6.41,9.92,29.68,33.49
+2026-12-31,NYSE,BHP Group Limited,BHP,198230.7,75.66000366210938,3.32,-10.82,-9.18,25.33
+2026-12-31,NYSE,American Express Company,AXP,200354.2,298.7900085449219,-5.4,-1.75,-11.67,-19.24
+2026-12-31,NASDAQ,"PepsiCo, Inc.",PEP,191963.8,139.25999450683594,-2.06,9.9,2.85,-2.97
+2026-12-31,NYSE,Abbott Laboratories,ABT,190530.9,110.01000213623047,3.56,11.31,21.24,-12.2
+2026-12-31,NYSE,Welltower Inc.,WELL,188545.1,257.010009765625,4.75,11.63,13.24,38.47
+2026-12-31,NYSE,Amphenol Corporation,APH,187762.6,76.04000091552734,-4.09,-9.8,-13.75,12.54
+2026-12-31,NASDAQ,Arm Holdings plc,ARM,183569.2,171.55999755859375,0.14,-40.77,-51.61,56.95
+2026-12-31,NYSE,TotalEnergies SE,TTE,185328.5,84.97000122070312,-1.37,-0.62,9.27,29.88
+2026-12-31,NYSE,Citigroup Inc.,C,181575.9,109.69999694824219,-6.34,-15.28,-21.62,-5.99
+2026-12-31,NYSE,"BlackRock, Inc.",BLK,178977.1,1104.5899658203125,-5.09,4.37,14.87,3.2
+2026-12-31,NASDAQ,"T-Mobile US, Inc.",TMUS,178821.1,168.82000732421875,-0.17,3.52,0.65,-16.85
+2026-12-31,NYSE,The Toronto-Dominion Bank,TD,176250.5,108.30000305175781,-6.44,-7.85,-10.81,14.97
+2026-12-31,NYSE,Novo Nordisk A/S,NVO,176839.0,39.70000076293945,-3.5,4.72,-17.19,-21.97
+2026-12-31,NASDAQ,KLA Corporation,KLAC,174909.7,134.24000549316406,-8.04,-31.13,-55.51,10.48
+2026-12-31,NYSE,"NextEra Energy, Inc.",NEE,172503.4,82.25,-3.24,8.6,-6.29,2.45
+2026-12-31,NYSE,Union Pacific Corporation,UNP,171601.7,288.7699890136719,-3.44,6.11,6.17,24.84
+2026-12-31,NASDAQ,"Analog Devices, Inc.",ADI,169187.7,350.5199890136719,-0.1,-11.64,-11.75,29.25
+2026-12-31,NASDAQ,QUALCOMM Incorporated,QCOM,169359.6,158.27999877929688,-7.29,-14.0,-14.35,-7.47
+2026-12-31,NYSE,Danaher Corporation,DHR,166265.4,236.3300018310547,3.21,6.67,24.07,3.24
+2026-12-31,NYSE,Deere & Company,DE,165951.0,615.510009765625,-6.59,-8.34,-2.97,32.21
+2026-12-31,NASDAQ,AppLovin Corporation,APP,163421.3,493.239990234375,20.63,69.83,-4.27,-26.8
+2026-12-31,NYSE,ConocoPhillips,COP,164841.2,139.4199981689453,0.68,11.4,34.11,48.94
+2026-12-31,NYSE,AT&T Inc.,T,163494.2,24.270000457763672,5.06,-0.53,17.25,-2.29
+2026-12-31,NYSE,"Banco Santander, S.A.",SAN,163199.3,11.199999809265137,-5.17,-19.02,-18.84,-4.52
+2026-12-31,NYSE,The Charles Schwab Corporation,SCHW,159224.2,92.25,-1.67,-5.62,-0.02,-7.67
+2026-12-31,NASDAQ,"Fortinet, Inc.",FTNT,156985.4,213.6699981689453,47.95,19.53,39.09,169.07
+2026-12-31,NYSE,Sony Group Corporation,SONY,153786.7,26.290000915527344,-5.47,11.73,31.06,2.7
+2026-12-31,NYSE,"The TJX Companies, Inc.",TJX,151451.3,138.4199981689453,-0.24,4.62,-8.63,-9.89
+2026-12-31,NYSE,Pfizer Inc.,PFE,150533.1,26.40999984741211,-7.63,-7.4,9.68,6.06
+2026-12-31,NYSE,"Cloudflare, Inc.",NET,147087.8,410.4100036621094,23.71,18.18,67.32,108.17
+2026-12-31,NASDAQ,"Intuitive Surgical, Inc.",ISRG,149209.3,430.44000244140625,0.38,5.86,8.24,-24.0
+2026-12-31,NYSE,Lockheed Martin Corporation,LMT,145271.9,628.8699951171875,2.98,23.49,23.44,30.02
+2026-12-31,NYSE,Anheuser-Busch InBev SA/NV,BUD,144931.3,73.37999725341797,-5.27,-0.12,-10.95,14.58
+2026-12-31,NYSE,HDFC Bank Limited,HDB,139718.8,27.700000762939453,-3.65,23.99,7.24,-24.19
+2026-12-31,NYSE,"Sumitomo Mitsui Financial Group, Inc.",SMFG,139627.7,21.799999237060547,-5.87,-15.86,-7.55,12.78
+2026-12-31,NYSE,Chubb Limited,CB,138977.5,363.739990234375,-3.58,11.83,6.75,16.54
+2026-12-31,NYSE,Blackstone Inc.,BX,138565.1,111.44000244140625,-8.44,-0.58,-5.29,-27.7
+2026-12-31,NYSE,Unilever PLC,UL,138591.7,64.26000213623047,-1.55,5.81,6.89,-1.74
+2026-12-31,NYSE,Accenture plc,ACN,138034.3,234.0399932861328,-1.81,27.63,88.07,-12.77
+2026-12-31,NASDAQ,Seagate Technology Holdings plc,STX,137720.6,599.9299926757812,6.45,-34.96,-37.83,117.85
+2026-12-31,NASDAQ,"Marvell Technology, Inc.",MRVL,136488.0,155.5399932861328,7.32,-41.13,-47.79,83.03
+2026-12-31,NYSE,UBS Group AG,UBS,133636.9,43.47999954223633,-4.65,-9.66,-12.27,-6.11
+2026-12-31,NYSE,Rio Tinto Group,RIO,133546.1,77.70999908447266,0.54,-17.48,-18.14,-2.9
+2026-12-31,NASDAQ,Vertex Pharmaceuticals Incorporated,VRTX,129940.6,512.510009765625,-1.01,-1.97,3.18,13.05
+2026-12-31,NYSE,The Progressive Corporation,PGR,133357.6,230.17999267578125,-0.64,11.03,5.37,1.08
+2026-12-31,NYSE,S&P Global Inc.,SPGI,135313.7,466.760009765625,1.02,18.33,21.14,-5.59
+2026-12-31,NYSE,Spotify Technology S.A.,SPOT,128252.0,624.02001953125,0.24,28.04,35.91,7.46
+2026-12-31,NASDAQ,Western Digital Corporation,WDC,129534.6,346.04998779296875,7.59,-23.85,-45.82,100.88
+2026-12-31,NASDAQ,Sanofi,SNY,126871.3,53.220001220703125,-0.91,29.08,24.75,9.82
+2026-12-31,NYSE,McKesson Corporation,MCK,126194.1,1093.0,1.52,28.01,44.65,33.25
+2026-12-31,NYSE,Eaton Corporation plc,ETN,126064.4,324.489990234375,-1.81,-24.49,-23.85,1.88
+2026-12-31,NYSE,The Boeing Company,BA,125983.7,158.97999572753906,-7.04,-14.55,-26.56,-26.78
+2026-12-31,NYSE,"Banco Bilbao Vizcaya Argentaria, S.A.",BBVA,125532.6,22.889999389648438,-5.26,-17.87,-8.66,-1.8
+2026-12-31,NASDAQ,"Automatic Data Processing, Inc.",ADP,125438.8,317.760009765625,0.82,23.13,41.89,23.53
+2026-12-31,NYSE,Southern Copper Corporation,SCCO,124512.6,145.9199981689453,0.12,-27.27,-14.41,5.84
+2026-12-31,NYSE,British American Tobacco p.l.c.,BTI,124510.3,57.77000045776367,-4.53,6.19,-6.46,2.03
+2026-12-31,NYSE,ICICI Bank Limited,IBN,124472.9,36.95000076293945,1.29,34.12,27.28,23.99
+2026-12-31,NYSE,"Prologis, Inc.",PLD,124001.9,127.83999633789062,0.92,-1.54,-5.63,0.14
+2026-12-31,NASDAQ,PDD Holdings Inc.,PDD,123095.3,86.4800033569336,-1.91,10.96,13.37,-23.73
+2026-12-31,NYSE,"Salesforce, Inc.",CRM,121413.9,152.52999877929688,-21.2,-33.56,-2.64,-42.42
+2026-12-31,NASDAQ,Starbucks Corporation,SBUX,120520.0,105.70999908447266,-3.25,12.51,3.44,25.53
+2026-12-31,NYSE,"Lowe's Companies, Inc.",LOW,119340.5,212.7100067138672,-10.12,15.42,-3.53,-11.8
+2026-12-31,NYSE,"Uber Technologies, Inc.",UBER,119185.6,58.369998931884766,-11.35,-14.8,-19.11,-28.56
+2026-12-31,NYSE,Parker-Hannifin Corporation,PH,117375.9,930.8400268554688,-0.0,-2.57,-4.83,5.9
+2026-12-31,NASDAQ,CME Group Inc.,CME,115899.0,323.79998779296875,2.09,23.6,46.63,18.57
+2026-12-31,NYSE,BP p.l.c.,BP,114056.3,44.43000030517578,1.95,1.0,20.24,27.93
+2026-12-31,NYSE,"Mizuho Financial Group, Inc.",MFG,113253.0,9.210000038146973,-6.59,-16.65,-3.86,25.82
+2026-12-31,NYSE,Bristol-Myers Squibb Company,BMY,113037.9,55.29999923706055,-11.02,-11.38,-4.03,2.52
+2026-12-31,NYSE,Medtronic plc,MDT,113564.2,92.5999984741211,-2.26,7.31,18.37,-3.6
+2026-12-31,NYSE,"Altria Group, Inc.",MO,127435.9,76.61000061035156,0.24,13.77,6.48,32.87
+2026-12-31,NYSE,Snowflake Inc.,SNOW,111320.5,312.79998779296875,7.41,-7.88,22.91,42.6
+2026-12-31,NYSE,The Southern Company,SO,111550.7,92.62999725341797,-1.88,11.75,-3.22,6.23
+2026-12-31,NYSE,Stryker Corporation,SYK,110251.9,289.6099853515625,-11.38,5.16,-8.01,-17.6
+2026-12-31,NYSE,Newmont Corporation,NEM,109353.6,105.94999694824219,0.37,-8.14,13.44,6.11
+2026-12-31,NYSE,Enbridge Inc.,ENB,108513.2,48.619998931884766,2.34,4.58,-10.31,1.65
+2026-12-31,NASDAQ,Booking Holdings Inc.,BKNG,108082.1,145.3300018310547,-3.05,-10.79,-18.46,-32.16
+2026-12-31,NYSE,"HCA Healthcare, Inc.",HCA,106276.1,508.760009765625,3.69,19.22,30.49,8.97
+2026-12-31,NYSE,Valero Energy Corporation,VLO,105571.7,378.54998779296875,11.45,-2.34,45.35,132.54
+2026-12-31,NASDAQ,"Airbnb, Inc.",ABNB,104641.3,178.10000610351562,-0.01,10.86,24.46,31.23
+2026-12-31,NASDAQ,"Equinix, Inc.",EQIX,103860.5,1049.219970703125,6.7,3.72,0.66,36.95
+2026-12-31,NASDAQ,"Moderna, Inc.",MRNA,103182.4,255.00999450683594,4.6,32.42,264.14,764.73
+2026-12-31,NYSE,Marathon Petroleum Corporation,MPC,103227.7,379.1199951171875,2.01,-4.12,48.28,133.12
+2026-12-31,NASDAQ,"Regeneron Pharmaceuticals, Inc.",REGN,103030.2,1026.72998046875,5.89,35.4,64.66,33.02
+2026-12-31,NASDAQ,"Marriott International, Inc.",MAR,102952.8,399.80999755859375,-5.02,12.41,7.88,28.87
+2026-12-31,NYSE,General Dynamics Corporation,GD,102748.9,380.80999755859375,4.88,14.76,7.5,13.11
+2026-12-31,NYSE,Petróleo Brasileiro S.A. - Petrobras,PBR,101731.7,16.530000686645508,-1.43,-20.8,2.29,39.49
+2026-12-31,NYSE,CVS Health Corporation,CVS,101884.5,79.62999725341797,-3.54,-7.07,-23.03,0.34
+2026-12-31,NYSE,Phillips 66,PSX,101528.0,260.2799987792969,5.84,1.95,53.97,101.7
+2026-12-31,NYSE,Bank of Montreal,BMO,100707.0,146.2100067138672,-7.82,-12.58,-17.26,12.65
+2026-12-31,NYSE,"Marsh & McLennan Companies, Inc.",MRSH,100652.1,211.6699981689453,-1.43,23.98,27.0,14.1
+2026-12-31,NYSE,"Intercontinental Exchange, Inc.",ICE,100438.0,179.72000122070312,0.88,18.21,45.98,10.97
+2026-12-31,NYSE,Capital One Financial Corporation,COF,100022.9,166.27999877929688,-9.57,-13.88,-17.12,-31.39
+2026-12-31,NYSE,"Quanta Services, Inc.",PWR,99341.4,659.2999877929688,10.57,2.61,-8.44,56.21
+2026-12-31,NYSE,Duke Energy Corporation,DUK,99085.3,127.08000183105469,-2.9,11.46,0.4,8.42
+2026-12-31,NYSE,GSK plc,GSK,97524.1,48.47999954223633,-5.0,0.64,-7.52,-1.14
+2026-12-31,NYSE,"United Parcel Service, Inc.",UPS,97110.1,114.05000305175781,0.42,22.06,6.09,14.98
+2026-12-31,NASDAQ,Comcast Corporation,CMCSA,96853.7,27.280000686645508,6.56,25.37,11.12,-2.62
+2026-12-31,NYSE,The Bank of Nova Scotia,BNS,96367.6,79.58999633789062,-5.87,-12.38,-8.35,8.01
+2026-12-31,NYSE,3M Company,MMM,95951.5,185.69000244140625,-2.29,13.12,14.69,15.98
+2026-12-31,NYSE,"Waste Management, Inc.",WM,95515.9,240.2100067138672,-2.0,17.8,7.78,9.33
+2026-12-31,NYSE,Canadian Natural Resources Limited,CNQ,95021.0,46.619998931884766,-0.47,-0.96,18.03,37.73
+2026-12-31,NYSE,Howmet Aerospace Inc.,HWM,95215.8,239.44000244140625,8.2,5.86,-10.94,16.79
+2026-12-31,NASDAQ,Constellation Energy Corporation,CEG,93949.8,267.20001220703125,11.47,5.19,7.58,-24.36
+2026-12-31,NYSE,Equinor ASA,EQNR,93503.4,39.65999984741211,0.41,-4.66,26.31,67.84
+2026-12-31,NYSE,"Motorola Solutions, Inc.",MSI,93511.2,565.5900268554688,3.45,26.82,36.19,47.55
+2026-12-31,NYSE,The Bank of New York Mellon Corporation,BNY,93317.6,138.67999267578125,-6.47,-4.11,-4.1,19.46
+2026-12-31,NYSE,Canadian Imperial Bank of Commerce,CM,92307.3,102.5999984741211,-1.31,-6.88,-10.78,13.23
+2026-12-31,NYSE,"The Williams Companies, Inc.",WMB,90827.2,72.6500015258789,7.38,6.89,-2.27,20.86
+2026-12-31,NYSE,American Tower Corporation,AMT,90823.5,195.83999633789062,6.11,19.64,19.73,11.55
+2026-12-31,NASDAQ,CSX Corporation,CSX,90538.4,49.150001525878906,-4.12,5.68,3.41,35.59
+2026-12-31,NASDAQ,Cintas Corporation,CTAS,89631.3,225.64999389648438,-0.07,15.68,32.67,19.98
+2026-12-31,NYSE,Corning Incorporated,GLW,88241.9,102.44000244140625,-5.67,-33.38,-59.9,16.99
+2026-12-31,NYSE,Carvana Co.,CVNA,86356.0,77.38999938964844,9.02,23.74,17.58,-8.31
+2026-12-31,NYSE,Emerson Electric Co.,EMR,87543.9,159.4499969482422,-2.01,2.8,11.39,20.14
+2026-12-31,NASDAQ,Monster Beverage Corporation,MNST,85836.9,43.849998474121094,3.49,5.36,-8.76,14.39
+2026-12-31,NYSE,"ServiceNow, Inc.",NOW,84725.2,81.62999725341797,-9.98,-39.09,-17.78,-46.71
+2026-12-31,NYSE,"Elevance Health, Inc.",ELV,84493.0,391.07000732421875,0.19,0.58,1.12,11.56
+2026-12-31,NYSE,Agnico Eagle Mines Limited,AEM,83809.5,165.77999877929688,-2.45,-9.54,6.87,-2.21
+2026-12-31,NYSE,Ecolab Inc.,ECL,84016.9,299.55999755859375,-3.28,9.1,7.52,14.11
+2026-12-31,NYSE,Johnson Controls International plc,JCI,83439.8,139.02000427246094,-0.54,-6.48,-4.85,16.09
+2026-12-31,NYSE,Northrop Grumman Corporation,NOC,83281.0,586.219970703125,4.95,21.25,15.1,2.81
+2026-12-31,NASDAQ,Sandisk Corporation,SNDK,95356.6,83.7699966430664,-6.75,-61.48,-70.53,182.32
+2026-12-31,NYSE,Trane Technologies plc,TT,83274.4,380.42999267578125,-7.86,-15.83,-22.54,-2.25
+2026-12-31,NYSE,"Simon Property Group, Inc.",SPG,82604.5,218.39999389648438,-6.36,8.79,-2.35,17.98
+2026-12-31,NYSE,ING Groep N.V.,ING,82406.7,29.030000686645508,-3.23,-18.23,-7.49,3.68
+2026-12-31,NYSE,Brookfield Asset Management Ltd.,BAM,81112.3,50.650001525878906,-6.72,13.62,12.93,-3.32
+2026-12-31,NYSE,Moody's Corporation,MCO,81796.3,474.3900146484375,-1.72,4.46,4.74,-7.14
+2026-12-31,NYSE,Freeport-McMoRan Inc.,FCX,80786.9,56.29999923706055,11.02,-19.57,-10.48,10.85
+2026-12-31,NYSE,Itaú Unibanco Holding S.A.,ITUB,80518.3,6.820000171661377,-12.68,-20.05,-16.52,-4.75
+2026-12-31,NYSE,National Grid plc,NGG,80387.9,79.51000213623047,-2.86,4.87,-4.05,2.79
+2026-12-31,NYSE,U.S. Bancorp,USB,80481.5,51.650001525878906,-11.98,-10.58,-14.49,-3.2
+2026-12-31,NYSE,KKR & Co. Inc.,KKR,80292.6,90.0,-6.67,-1.42,-1.94,-29.4
+2026-12-31,NYSE,The Sherwin-Williams Company,SHW,79980.9,333.0299987792969,-7.38,3.02,-3.28,2.78
+2026-12-31,NASDAQ,"Mondelez International, Inc.",MDLZ,79482.0,62.790000915527344,-6.23,8.6,8.56,16.64
+2026-12-31,NYSE,Canadian Pacific Kansas City Limited,CP,79543.7,91.4000015258789,-1.91,7.4,5.48,24.13
+2026-12-31,NYSE,Royal Caribbean Cruises Ltd.,RCL,79454.9,297.05999755859375,-7.44,11.74,-6.45,6.5
+2026-12-31,NYSE,Suncor Energy Inc.,SU,79422.8,68.8499984741211,4.73,1.44,28.26,55.21
+2026-12-31,NYSE,Ferrari N.V.,RACE,79129.3,408.3900146484375,1.51,3.96,9.7,10.51
+2026-12-31,NASDAQ,Adobe Inc.,ADBE,78696.2,202.1999969482422,-10.7,-15.73,-1.38,-42.23
+2026-12-31,NYSE,"The Travelers Companies, Inc.",TRV,78510.8,383.0799865722656,-5.09,7.45,16.04,32.07
+2026-12-31,NASDAQ,Hilton Worldwide Holdings Inc.,HLT,77947.7,350.32000732421875,-5.02,10.12,6.01,21.96
+2026-12-31,NYSE,Illinois Tool Works Inc.,ITW,77521.2,272.7699890136719,-4.27,6.02,0.85,10.75
+2026-12-31,NYSE,Eni S.p.A.,E,77478.5,53.220001220703125,-0.93,-1.99,13.57,40.27
+2026-12-31,NYSE,"EOG Resources, Inc.",EOG,77357.8,149.1999969482422,-1.53,8.3,15.01,42.08
+2026-12-31,NASDAQ,"Synopsys, Inc.",SNPS,77118.3,405.2699890136719,-5.18,-6.82,-9.15,-13.72
+2026-12-31,NASDAQ,General Motors Company,GM,76180.9,90.30999755859375,6.96,17.29,17.16,11.06
+2026-12-31,NYSE,"Republic Services, Inc.",RSG,76175.1,250.0500030517578,-0.67,19.15,17.35,17.99
+2026-12-31,NYSE,Enterprise Products Partners L.P.,EPD,81109.9,37.61000061035156,3.07,5.62,2.31,17.31
+2026-12-31,NASDAQ,"DoorDash, Inc.",DASH,75546.0,173.27999877929688,3.07,-5.6,-6.1,-23.49
+2026-12-31,NYSE,"América Móvil, S.A.B. de C.V.",AMX,75432.3,25.270000457763672,2.27,19.25,-2.77,22.25
+2026-12-31,NASDAQ,"MercadoLibre, Inc.",MELI,74973.0,1478.8499755859375,-4.1,-14.44,-12.88,-26.58
+2026-12-31,NYSE,Colgate-Palmolive Company,CL,74770.2,94.05999755859375,-4.7,10.24,2.6,19.03
+2026-12-31,NYSE,"Kinder Morgan, Inc.",KMI,74338.9,33.369998931884766,4.35,10.68,4.38,21.39
+2026-12-31,NYSE,Norfolk Southern Corporation,NSC,73970.8,329.32000732421875,0.73,6.58,4.68,14.06
+2026-12-31,NYSE,RELX PLC,RELX,73861.2,42.540000915527344,6.27,28.21,34.32,5.24
+2026-12-31,NASDAQ,"Cadence Design Systems, Inc.",CDNS,73585.7,268.19000244140625,-12.62,-18.78,-28.54,-14.2
+2026-12-31,NYSE,Canadian National Railway Company,CNI,73206.8,121.94999694824219,-3.44,2.57,2.27,23.37
+2026-12-31,NYSE,"The PNC Financial Services Group, Inc.",PNC,79216.7,199.64999389648438,-9.26,-10.17,-18.91,-4.35
+2026-12-31,NYSE,Brookfield Corporation Ltd.,BN,73115.4,41.47999954223633,-0.67,13.77,-2.61,-9.61
+2026-12-31,NASDAQ,argenx SE,ARGX,72895.5,1149.4300537109375,15.19,19.87,23.89,36.68
+2026-12-31,NASDAQ,"Datadog, Inc.",DDOG,72472.1,200.72999572753906,17.48,-26.7,-22.9,47.61
+2026-12-31,NYSE,Arthur J. Gallagher & Co.,AJG,72511.6,282.7900085449219,-2.56,23.97,23.18,9.27
+2026-12-31,NASDAQ,Intuit Inc.,INTU,72451.4,274.989990234375,1.64,-0.26,5.36,-58.49
+2026-12-31,NYSE,FedEx Corporation,FDX,72231.8,308.4200134277344,-2.41,8.18,-1.5,32.5
+2026-12-31,NASDAQ,Honeywell International Inc.,HON,72126.1,227.27000427246094,-0.4,7.74,1.51,11.08
+2026-12-31,NASDAQ,"O'Reilly Automotive, Inc.",ORLY,71117.7,88.66999816894531,-6.27,3.82,-3.71,-2.78
+2026-12-31,NYSE,Target Corporation,TGT,71057.9,156.9499969482422,-8.21,0.17,20.17,60.56
+2026-12-31,NASDAQ,"NetEase, Inc.",NTES,70990.0,110.08999633789062,4.24,-9.14,-14.09,-20.0
+2026-12-31,NYSE,TC Energy Corporation,TRP,70343.2,67.44999694824219,4.87,16.74,1.75,22.61
+2026-12-31,NYSE,Takeda Pharmaceutical Company Limited,TAK,69617.0,21.559999465942383,-4.85,18.53,34.5,38.29
+2026-12-31,NYSE,The Cigna Group,CI,69598.9,264.1300048828125,-2.64,-2.83,-4.19,-4.03
+2026-12-31,NYSE,"Cencora, Inc.",COR,69267.8,363.8399963378906,4.3,21.18,28.57,7.72
+2026-12-31,NYSE,TransDigm Group Incorporated,TDG,68967.2,1263.3699951171875,6.65,16.7,-5.16,-5.0
+2026-12-31,NYSE,SLB N.V.,SLB,68856.8,46.650001525878906,-5.61,-4.25,0.34,21.55
+2026-12-31,NYSE,"ASE Technology Holding Co., Ltd.",ASX,68084.6,30.530000686645508,-8.24,-31.33,-32.34,89.63
+2026-12-31,NYSE,Barclays PLC,BCS,68215.2,20.510000228881836,-4.38,-15.49,-23.64,-19.41
+2026-12-31,NYSE,Lloyds Banking Group plc,LYG,67993.9,4.710000038146973,-5.42,-16.34,-19.21,-11.13
+2026-12-31,NYSE,Vertiv Holdings Co,VRT,67820.7,176.1300048828125,-6.18,-27.01,-47.4,8.72
+2026-12-31,NYSE,"United Rentals, Inc.",URI,67502.7,1090.219970703125,0.97,8.94,-3.77,34.71
+2026-12-31,NASDAQ,"Monolithic Power Systems, Inc.",MPWR,67469.1,1383.469970703125,5.14,2.69,0.08,52.64
+2026-12-31,NASDAQ,"American Electric Power Company, Inc.",AEP,67396.0,123.7699966430664,-2.56,4.32,-9.53,7.34
+2026-12-31,NYSE,Targa Resources Corp.,TRGP,66764.9,311.30999755859375,7.41,15.17,16.1,68.73
+2026-12-31,NYSE,"Apollo Global Management, Inc.",APO,66571.3,112.75,-8.76,-2.85,-4.7,-22.11
+2026-12-31,NYSE,Boston Scientific Corporation,BSX,66530.8,45.900001525878906,2.46,5.15,7.54,-51.86
+2026-12-31,NYSE,Manulife Financial Corporation,MFC,66459.8,40.279998779296875,-4.84,-5.42,-0.57,11.03
+2026-12-31,NASDAQ,NXP Semiconductors N.V.,NXPI,65982.4,261.7799987792969,1.56,10.21,-6.85,20.6
+2026-12-31,NYSE,"W.W. Grainger, Inc.",GWW,65280.9,1394.469970703125,-2.65,11.94,2.5,38.2
+2026-12-31,NYSE,"Cardinal Health, Inc.",CAH,64940.2,280.9599914550781,0.05,26.27,18.27,36.72
+2026-12-31,NYSE,The Allstate Corporation,ALL,64854.0,262.0899963378906,-1.45,18.13,10.15,25.91
+2026-12-31,NYSE,"Digital Realty Trust, Inc.",DLR,64494.8,167.52999877929688,2.1,-4.56,-6.71,8.29
+2026-12-31,NYSE,Hewlett Packard Enterprise Company,HPE,63958.1,48.689998626708984,9.05,-23.79,7.94,102.71
+2026-12-31,NYSE,"Air Products and Chemicals, Inc.",APD,64376.4,289.0799865722656,-9.15,3.9,-1.4,17.03
+2026-12-31,NYSE,"Cheniere Energy, Inc.",LNG,63666.7,311.7799987792969,0.2,15.89,30.45,60.39
+2026-12-31,NASDAQ,"Nasdaq, Inc.",NDAQ,63593.2,114.58999633789062,4.76,24.54,45.38,17.98
+2026-12-31,NASDAQ,"Robinhood Markets, Inc.",HOOD,62998.4,69.95999908447266,0.94,-37.81,-30.24,-38.14
+2026-12-31,NYSE,Nucor Corporation,NUE,61628.0,273.9700012207031,5.83,17.21,22.99,67.97
+2026-12-31,NYSE,Aon plc,AON,68902.3,324.7699890136719,-5.14,17.34,-2.09,-7.97
+2026-12-31,NASDAQ,"Ross Stores, Inc.",ROST,62174.0,195.49000549316406,-9.71,-16.24,-8.16,8.52
+2026-12-31,NYSE,Nu Holdings Ltd.,NU,61594.5,12.729999542236328,-1.85,0.55,-4.72,-23.95
+2026-12-31,NYSE,Public Storage,PSA,61476.3,316.55999755859375,-4.98,11.92,-0.55,21.99
+2026-12-31,NYSE,Deutsche Bank Aktiengesellschaft,DB,61461.7,32.27000045776367,-2.92,-10.09,-4.41,-16.31
+2026-12-31,NYSE,Wheaton Precious Metals Corp.,WPM,61133.9,134.44000244140625,4.06,0.54,19.69,14.4
+2026-12-31,NYSE,Bloom Energy Corporation,BE,60769.3,205.5399932861328,6.82,-25.79,-32.1,136.55
+2026-12-31,NASDAQ,Kimberly-Clark Corporation,KMB,60864.3,99.18000030517578,-8.0,1.8,-9.65,-1.69
+2026-12-31,NYSE,Cummins Inc.,CMI,60751.6,443.19000244140625,1.89,-14.21,-37.86,-13.18
+2026-12-31,NYSE,TE Connectivity plc,TEL,60521.3,211.10000610351562,-1.7,0.01,4.71,-7.21
+2026-12-31,NYSE,Edwards Lifesciences Corporation,EW,59587.2,103.62999725341797,-1.25,20.05,14.56,21.56
+2026-12-31,NYSE,NatWest Group plc,NWG,60135.6,15.09000015258789,-2.9,-16.86,-14.41,-13.77
+2026-12-31,NYSE,MPLX LP,MPLX,58978.4,58.220001220703125,3.71,3.37,3.36,9.09
+2026-12-31,NASDAQ,Fastenal Company,FAST,58317.3,50.83000183105469,-3.84,2.62,5.83,26.66
+2026-12-31,NYSE,"ONEOK, Inc.",OKE,58619.3,92.9800033569336,5.78,9.04,6.95,26.5
+2026-12-31,NYSE,"Dominion Energy, Inc.",D,57743.5,65.6500015258789,-3.65,8.48,-3.87,12.05
+2026-12-31,NYSE,"MetLife, Inc.",MET,57766.4,91.91999816894531,-8.86,-2.38,8.64,16.44
+2026-12-31,NYSE,Aflac Incorporated,AFL,57715.7,116.69000244140625,-7.59,4.39,-0.48,5.82
+2026-12-31,NYSE,"Becton, Dickinson and Company",BDX,57363.3,211.1999969482422,-2.58,17.99,39.56,38.43
+2026-12-31,NASDAQ,"IDEXX Laboratories, Inc.",IDXX,56869.5,721.8200073242188,1.77,38.23,37.11,6.69
+2026-12-31,NYSE,Barrick Mining Corporation,B,56803.3,34.880001068115234,-2.32,-14.24,-5.04,-19.91
+2026-12-31,NYSE,CRH plc,CRH,56724.2,85.2699966430664,-11.62,2.98,-20.31,-31.67
+2026-12-31,NYSE,Roblox Corporation,RBLX,56326.6,78.69999694824219,38.83,85.74,44.72,-2.88
+2026-12-31,NYSE,Garmin Ltd.,GRMN,55016.4,285.510009765625,-0.53,-0.46,20.19,40.75
+2026-12-31,NASDAQ,PACCAR Inc,PCAR,55304.1,105.04000091552734,-2.33,-4.34,-12.55,-4.08
+2026-12-31,NASDAQ,Lumentum Holdings Inc.,LITE,54904.3,605.4400024414062,9.93,-37.66,-29.44,64.26
+2026-12-31,NYSE,Realty Income Corporation,O,55008.2,57.68000030517578,-3.25,6.22,-6.91,2.32
+2026-12-31,NYSE,"AMETEK, Inc.",AME,53935.6,235.1999969482422,-0.38,-5.06,-2.79,14.56
+2026-12-31,NYSE,"Delta Air Lines, Inc.",DAL,53467.7,81.70999908447266,-2.53,-2.1,-12.76,17.74
+2026-12-31,NASDAQ,Honeywell Aerospace Inc.,HONA,52880.9,166.8000030517578,1.25,7.63,-24.55,0.0
+2026-12-31,NYSE,Diageo plc,DEO,53398.6,95.66999816894531,-4.63,11.76,19.02,10.9
+2026-12-31,NYSE,Occidental Petroleum Corporation,OXY,53124.4,53.130001068115234,-3.63,-3.96,9.39,29.21
+2026-12-31,NYSE,Humana Inc.,HUM,52797.4,439.6000061035156,6.42,15.21,10.67,71.63
+2026-12-31,NASDAQ,Medline Inc.,MDLN,51454.8,39.290000915527344,-2.36,13.23,-0.38,-6.45
+2026-12-31,NYSE,"Agilent Technologies, Inc.",A,51335.5,182.35000610351562,0.61,5.83,37.28,34.01
+2026-12-31,NASDAQ,BeOne Medicines AG,ONC,52299.6,457.8599853515625,6.41,25.12,60.67,50.71
+2026-12-31,NYSE,Vivmark Residential,VMRK,51198.7,66.08000183105469,1.46,8.76,-2.72,4.82
+2026-12-31,NYSE,"L3Harris Technologies, Inc.",LHX,50925.9,273.5,2.28,15.51,-5.88,-6.84
+2026-12-31,NASDAQ,"Diamondback Energy, Inc.",FANG,50504.6,174.42999267578125,-4.62,-5.1,-0.77,16.03
+2026-12-31,NYSE,Ubiquiti Inc.,UI,50864.5,841.02001953125,24.99,48.19,57.49,51.99
+2026-12-31,NASDAQ,Coca-Cola Europacific Partners PLC,CCEP,50553.2,114.22000122070312,-1.95,12.3,14.14,25.93
+2026-12-31,NASDAQ,Xcel Energy Inc.,XEL,50425.7,78.55999755859375,-2.75,11.46,-2.17,6.36
+2026-12-31,NYSE,"Keysight Technologies, Inc.",KEYS,50258.0,295.010009765625,2.68,-18.96,-15.73,45.19
+2026-12-31,NYSE,Sempra,SRE,50066.3,76.54000091552734,-2.94,-1.82,-17.44,-13.31
+2026-12-31,NYSE,Devon Energy Corporation,DVN,50170.2,44.02000045776367,0.2,-4.39,6.53,20.17
+2026-12-31,NYSE,Truist Financial Corporation,TFC,50048.9,41.7599983215332,-12.73,-9.81,-16.18,-15.14
+2026-12-31,NYSE,Entergy Corporation,ETR,49956.8,104.55000305175781,-3.1,5.33,-8.98,13.11
+2026-12-31,NYSE,Ford Motor Company,F,49476.0,12.390000343322754,0.65,2.74,-10.86,-5.56
+2026-12-31,NASDAQ,"Zscaler, Inc.",ZS,49422.4,301.1199951171875,15.61,51.0,113.33,33.88
+2026-12-31,NYSE,Cenovus Energy Inc.,CVE,49160.1,26.670000076293945,-4.17,-14.19,7.5,57.62
+2026-12-31,NYSE,"AutoZone, Inc.",AZO,48033.1,3022.56005859375,-7.46,6.8,-5.43,-10.88
+2026-12-31,NYSE,Franco-Nevada Corporation,FNV,48741.2,252.05999755859375,-2.56,5.86,20.93,21.6
+2026-12-31,NYSE,"NIKE, Inc.",NKE,48267.0,32.439998626708984,-10.56,-8.36,-20.97,-49.08
+2026-12-31,NASDAQ,Baker Hughes Company,BKR,47498.9,47.83000183105469,-0.13,-12.88,-13.82,5.03
+2026-12-31,NYSE,"Ventas, Inc.",VTR,47578.7,89.38999938964844,2.09,5.14,0.66,15.52
+2026-12-31,NYSE,Westinghouse Air Brake Technologies Corporation,WAB,47348.8,282.1700134277344,-3.74,-1.74,4.66,32.19
+2026-12-31,NYSE,Infosys Limited,INFY,47306.0,11.920000076293945,-7.95,10.78,13.63,-33.11
+2026-12-31,NYSE,Nokia Oyj,NOK,47267.8,8.15999984741211,3.16,-19.53,-38.55,26.12
+2026-12-31,NYSE,Coherent Corp.,COHR,47163.7,239.4600067138672,-1.31,-16.8,-39.3,29.74
+2026-12-31,NYSE,HEICO Corporation,HEI,47214.6,337.5899963378906,-1.34,11.35,-5.22,4.33
+2026-12-31,NYSE,Vistra Corp.,VST,47067.3,138.67999267578125,9.31,0.24,-12.58,-14.04
+2026-12-31,NYSE,Waters Corporation,WAT,46907.8,477.260009765625,1.35,8.62,27.26,25.65
+2026-12-31,NASDAQ,Keurig Dr Pepper Inc.,KDP,47125.6,33.0099983215332,-3.22,8.8,0.86,17.85
+2026-12-31,NYSE,"Chipotle Mexican Grill, Inc.",CMG,46424.6,36.70000076293945,-1.4,14.87,7.94,-0.81
+2026-12-31,NYSE,MSCI Inc.,MSCI,46340.6,648.1199951171875,1.56,20.32,15.73,12.97
+2026-12-31,NYSE,ArcelorMittal S.A.,MT,45809.5,60.029998779296875,-0.51,-10.05,-0.32,31.73
+2026-12-31,NYSE,"Honda Motor Co., Ltd.",HMC,46227.0,35.5,4.91,12.34,30.95,20.42
+2026-12-31,NYSE,Teva Pharmaceutical Industries Limited,TEVA,45938.0,39.369998931884766,-1.87,-0.58,16.2,26.15
+2026-12-31,NYSE,Sea Limited,SE,45734.2,74.66999816894531,6.16,-23.31,-22.08,-41.47
+2026-12-31,NYSE,Ferguson Enterprises Inc.,FERG,45542.3,235.17999267578125,-8.11,5.64,-0.91,5.64
+2026-12-31,NYSE,"Everpure, Inc.",P,45514.4,136.02000427246094,28.14,4.01,72.64,102.98
+2026-12-31,NYSE,Veeva Systems Inc.,VEEV,45460.6,277.5899963378906,4.81,-2.75,56.42,24.35
+2026-12-31,NASDAQ,"Autodesk, Inc.",ADSK,45437.6,218.4499969482422,-9.57,4.52,12.36,-26.2
+2026-12-31,NYSE,Sysco Holdings Corporation,SYY,45283.2,77.55000305175781,-4.71,-0.53,-7.21,5.24
+2026-12-31,NASDAQ,"PayPal Holdings, Inc.",PYPL,45254.3,54.47999954223633,-7.91,3.71,26.17,-6.68
+2026-12-31,NYSE,IQVIA Holdings Inc.,IQV,44983.8,272.9599914550781,7.17,1.53,41.27,21.09
+2026-12-31,NASDAQ,"Roper Technologies, Inc.",ROP,44800.1,452.3599853515625,-6.18,29.46,33.68,1.62
+2026-12-31,NASDAQ,Biogen Inc.,BIIB,44743.7,302.69000244140625,16.02,34.0,40.1,71.99
+2026-12-31,NASDAQ,"Natera, Inc.",NTRA,44625.1,307.75,-3.83,-25.54,13.37,34.34
+2026-12-31,NASDAQ,Exelon Corporation,EXC,44676.5,43.16999816894531,-6.01,6.86,-7.4,-0.96
+2026-12-31,NYSE,"Yum! Brands, Inc.",YUM,43935.4,163.77999877929688,-0.51,20.13,2.45,8.26
+2026-12-31,NASDAQ,Ferrovial N.V.,FER,43886.4,60.38999938964844,-1.11,11.63,-11.98,-6.53
+2026-12-31,NASDAQ,Thomson Reuters Corporation,TRI,43886.8,101.1500015258789,-6.15,3.92,23.85,-23.31
+2026-12-31,NYSE,"Block, Inc.",XYZ,43608.9,71.68000030517578,-6.96,-2.52,-5.68,10.12
+2026-12-31,NASDAQ,"Okta, Inc.",OKTA,43561.0,248.97000122070312,15.16,19.06,82.46,187.93
+2026-12-31,NYSE,"Live Nation Entertainment, Inc.",LYV,43556.1,186.72999572753906,1.6,10.3,1.98,31.04
+2026-12-31,NYSE,Vylor Inc.,VYLR,43508.2,65.19999694824219,-3.52,0.0,0.0,0.0
+2026-12-31,NYSE,"Waste Connections, Inc.",WCN,43342.9,173.25,-5.67,12.55,3.94,-1.2
+2026-12-31,NYSE,"Consolidated Edison, Inc.",ED,42983.1,115.80000305175781,-2.76,13.3,4.67,16.59
+2026-12-31,NYSE,"Rockwell Automation, Inc.",ROK,42514.2,390.7200012207031,-1.25,-10.25,-21.08,0.42
+2026-12-31,NASDAQ,eBay Inc.,EBAY,41946.4,95.55000305175781,-12.65,-9.9,-14.5,9.7
+2026-12-31,NYSE,State Street Corporation,STT,41780.3,153.55999755859375,-6.26,-12.05,-9.46,19.03
+2026-12-31,NYSE,Ares Management Corporation,ARES,41705.9,126.26000213623047,-8.43,8.69,13.43,-21.88
+2026-12-31,NASDAQ,Fox Corporation,FOXA,41651.5,73.55000305175781,10.06,17.4,41.01,0.66
+2026-12-31,NYSE,Woodside Energy Group Ltd,WDS,41562.7,21.989999771118164,5.42,-0.81,13.82,41.05
+2026-12-31,NYSE,"TKO Group Holdings, Inc.",TKO,41514.4,220.1199951171875,11.37,22.48,9.34,5.32
+2026-12-31,NYSE,Viking Holdings Ltd,VIK,40950.6,92.55999755859375,-7.04,18.17,-11.57,29.62
+2026-12-31,NYSE,Fifth Third Bancorp,FITB,41350.8,45.7599983215332,-10.9,-9.53,-18.82,-2.24
+2026-12-31,NYSE,"Ameriprise Financial, Inc.",AMP,40849.6,470.54998779296875,-6.71,-4.43,2.57,-4.04
+2026-12-31,NYSE,"Chunghwa Telecom Co., Ltd.",CHT,40848.4,53.2400016784668,5.61,17.06,20.29,27.64
+2026-12-31,NYSE,"Rocket Companies, Inc.",RKT,40809.0,14.380000114440918,-1.57,24.93,-8.7,-25.72
+2026-12-31,NASDAQ,"Paychex, Inc.",PAYX,40548.3,113.87999725341797,-1.23,15.61,15.81,1.52
+2026-12-31,NYSE,Skydance Corporation,SKYD,40505.1,8.029999732971191,22.78,-22.27,-18.56,-40.07
+2026-12-31,NYSE,Vale S.A.,VALE,40464.1,9.550000190734863,-7.55,-28.78,-36.5,-26.71
+2026-12-31,NYSE,Ambev S.A.,ABEV,40437.2,2.559999942779541,-9.86,-12.33,-18.47,3.64
+2026-12-31,NYSE,Haleon plc,HLN,40389.5,9.210000038146973,-2.33,2.33,-1.29,-8.9
+2026-12-31,NYSE,"Comfort Systems USA, Inc.",FIX,40294.9,1153.6600341796875,0.06,-30.25,-41.79,23.61
+2026-12-31,NYSE,"American International Group, Inc.",AIG,39883.5,76.93000030517578,-6.11,3.37,3.22,-10.08
+2026-12-31,NASDAQ,"Workday, Inc.",WDAY,39850.7,167.44000244140625,-5.72,-12.09,36.78,-22.04
+2026-12-31,NYSE,Brookfield Infrastructure Partners Inc.,BIP,39650.0,50.220001220703125,3.55,41.27,37.63,44.56
+2026-12-31,NASDAQ,"NetApp, Inc.",NTAP,39548.8,202.35000610351562,19.59,-3.68,30.75,88.95
+2026-12-31,NYSE,The Kroger Co.,KR,39695.2,68.0999984741211,1.55,16.17,22.64,8.99
+2026-12-31,NYSE,STMicroelectronics N.V.,STM,39501.4,44.220001220703125,6.12,-17.13,-40.95,70.47
+2026-12-31,NASDAQ,Elbit Systems Ltd.,ESLT,39351.3,839.1799926757812,19.86,23.05,10.6,45.26
+2026-12-31,NYSE,"Martin Marietta Materials, Inc.",MLM,39174.9,550.8400268554688,1.24,14.8,-4.48,-11.53
+2026-12-31,NYSE,"CBRE Group, Inc.",CBRE,39108.2,135.6999969482422,-1.6,5.63,0.75,-15.6
+2026-12-31,NYSE,Carrier Global Corporation,CARR,38789.0,47.40999984741211,-13.01,-13.58,-35.36,-10.28
+2026-12-31,NYSE,Carnival Corporation Ltd.,CCL,38741.7,29.020000457763672,1.33,18.26,1.58,-4.98
+2026-12-31,NASDAQ,Royalty Pharma plc,RPRX,38402.9,66.94999694824219,-3.67,14.72,19.4,73.27
+2026-12-31,NASDAQ,"Take-Two Interactive Software, Inc.",TTWO,38350.7,204.85000610351562,-13.79,-1.28,-18.05,-19.99
+2026-12-31,NYSE,Sun Life Financial Inc.,SLF,37869.2,68.12000274658203,-3.96,-12.63,-13.13,9.17
+2026-12-31,NYSE,"WEC Energy Group, Inc.",WEC,38163.1,116.0,-1.6,15.1,-0.66,9.99
+2026-12-31,NYSE,"Prudential Financial, Inc.",PRU,37839.8,110.31999969482422,-9.1,-2.87,2.21,-2.27
+2026-12-31,NYSE,Crown Castle Inc.,CCI,37804.0,88.8499984741211,4.44,33.31,17.32,-0.02
+2026-12-31,NASDAQ,Insmed Incorporated,INSM,37351.7,170.25999450683594,-0.17,49.17,59.69,-2.17
+2026-12-31,NASDAQ,"Revolution Medicines, Inc.",RVMD,37275.8,172.33999633789062,-3.92,-16.04,-7.98,116.37
+2026-12-31,NYSE,KB Financial Group Inc.,KB,37144.7,106.37999725341797,-3.92,-13.58,1.35,23.64
+2026-12-31,NYSE,Alcon Inc.,ALC,37103.3,76.63999938964844,0.62,18.36,14.22,-2.75
+2026-12-31,NYSE,AngloGold Ashanti plc,AU,37081.2,73.30000305175781,-7.66,-21.98,-9.38,-14.05
+2026-12-31,NASDAQ,Vodafone Group Public Limited Company,VOD,36922.9,16.049999237060547,18.19,-0.62,21.32,21.5
+2026-12-31,NYSE,"Fomento Económico Mexicano, S.A.B. de C.V.",FMX,36834.2,119.33000183105469,-6.96,0.65,-6.7,18.07
+2026-12-31,NYSE,ORIX Corporation,IX,36540.3,33.380001068115234,-5.49,-11.48,-12.25,14.24
+2026-12-31,NYSE,Public Service Enterprise Group Incorporated,PEG,36690.7,73.5999984741211,-1.39,9.3,-9.31,-8.34
+2026-12-31,NYSE,The Estée Lauder Companies Inc.,EL,36519.3,100.79000091552734,-12.31,8.65,27.66,-3.75
+2026-12-31,NYSE,Ciena Corporation,CIEN,36061.5,254.39999389648438,-7.96,-27.69,-48.14,8.78
+2026-12-31,NYSE,Restaurant Brands International Inc.,QSR,35957.8,79.68000030517578,4.55,12.1,9.89,16.78
+2026-12-31,NASDAQ,"JD.com, Inc.",JD,35884.5,26.670000076293945,0.26,0.26,4.67,-7.07
+2026-12-31,NYSE,Vulcan Materials Company,VMC,35906.9,279.7699890136719,-3.83,14.36,-5.17,-1.91
+2026-12-31,NASDAQ,GE HealthCare Technologies Inc.,GEHC,35750.5,79.06999969482422,-4.96,20.96,23.53,-3.6
+2026-12-31,NYSE,The Hershey Company,HSY,35448.9,176.3800048828125,-0.94,11.91,0.53,-3.08
+2026-12-31,NASDAQ,Microchip Technology Incorporated,MCHP,35396.3,65.04000091552734,5.0,-16.37,-28.68,2.07
+2026-12-31,NASDAQ,"Illumina, Inc.",ILMN,35156.3,232.52000427246094,9.17,-15.04,32.24,77.28
+2026-12-31,NASDAQ,"Interactive Brokers Group, Inc.",IBKR,35147.3,77.56999969482422,-1.87,-9.19,-10.88,20.62
+2026-12-31,NYSE,"Rubrik, Inc.",RBRK,35134.9,167.97000122070312,43.9,46.74,109.23,119.63
+2026-12-31,NASDAQ,"Old Dominion Freight Line, Inc.",ODFL,34738.3,168.60000610351562,-4.14,-3.01,-22.16,7.53
+2026-12-31,NASDAQ,Telefonaktiebolaget LM Ericsson (publ),ERIC,34670.2,10.520000457763672,1.84,14.97,-5.65,9.02
+2026-12-31,NASDAQ,"Axon Enterprise, Inc.",AXON,34452.6,423.0799865722656,15.45,0.13,-24.53,-25.5
+2026-12-31,NASDAQ,"United Airlines Holdings, Inc.",UAL,34214.6,105.30999755859375,-1.39,-5.08,-22.56,-5.82
+2026-12-31,NYSE,"The Hartford Insurance Group, Inc.",HIG,34269.0,128.14999389648438,-6.58,4.73,-3.3,-7.0
+2026-12-31,NYSE,"SharkNinja, Inc.",SN,33777.9,239.7100067138672,1.7,33.08,57.42,114.22
+2026-12-31,NASDAQ,"Astera Labs, Inc.",ALAB,33739.9,193.0399932861328,-11.95,-45.77,-60.03,16.04
+2026-12-31,NYSE,Extra Space Storage Inc.,EXR,33700.6,154.52000427246094,-3.27,17.5,6.35,18.66
+2026-12-31,NASDAQ,"Teradyne, Inc.",TER,33605.9,215.25,-9.02,-46.31,-55.51,11.21
+2026-12-31,NASDAQ,Arch Capital Group Ltd.,ACGL,33435.7,103.16000366210938,-5.45,11.69,6.28,7.55
+2026-12-31,NYSE,Zoetis Inc.,ZTS,33374.8,82.13999938964844,0.97,17.63,14.31,-34.72
+2026-12-31,NYSE,"D.R. Horton, Inc.",DHI,33370.6,124.83999633789062,-17.72,-8.64,-23.35,-13.32
+2026-12-31,NYSE,ResMed Inc.,RMD,33247.0,237.44000244140625,-0.74,7.39,21.84,-1.42
+2026-12-31,NYSE,Mettler-Toledo International Inc.,MTD,33024.6,1660.3299560546875,-2.53,9.89,29.97,19.09
+2026-12-31,NASDAQ,Rocket Lab Corporation,RKLB,32833.5,51.95000076293945,-4.27,-25.44,-48.89,-25.53
+2026-12-31,NYSE,"Coupang, Inc.",CPNG,32781.1,18.290000915527344,11.87,31.87,5.3,-22.47
+2026-12-31,NASDAQ,Genmab A/S,GMAB,32709.4,52.689998626708984,-8.98,47.69,91.81,71.07
+2026-12-31,NASDAQ,Willis Towers Watson Public Limited Company,WTW,32397.4,351.32000732421875,-1.36,21.89,34.41,6.91
+2026-12-31,NYSE,"Sunbelt Rentals Holdings, Inc.",SUNB,32298.2,78.87000274658203,-1.15,7.73,5.43,0.0
+2026-12-31,NASDAQ,Atlassian Corporation,TEAM,32179.3,127.7699966430664,-11.87,-28.74,64.25,-21.2
+2026-12-31,NYSE,Gold Fields Limited,GFI,32228.7,35.68000030517578,0.22,-1.22,6.22,-18.28
+2026-12-31,NYSE,Centene Corporation,CNC,31852.7,64.33999633789062,-3.32,3.57,0.23,56.35
+2026-12-31,NYSE,PG&E Corporation,PCG,31913.2,14.489999771118164,1.19,18.29,-13.85,-9.83
+2026-12-31,NYSE,Tenaris S.A.,TS,31659.0,62.119998931884766,8.68,12.58,11.95,61.56
+2026-12-31,NASDAQ,Flex Ltd.,FLEX,31760.7,85.97000122070312,14.22,-21.84,-46.96,42.29
+2026-12-31,NASDAQ,"Steel Dynamics, Inc.",STLD,31609.3,222.25999450683594,1.28,0.29,-3.14,31.17
+2026-12-31,NYSE,Ingersoll Rand Inc.,IR,31547.2,82.1500015258789,-4.1,9.37,0.2,3.7
+2026-12-31,NYSE,United Microelectronics Corporation,UMC,31405.1,12.3100004196167,-10.8,-49.73,-54.76,56.62
+2026-12-31,NASDAQ,"VeriSign, Inc.",VRSN,31393.2,349.9800109863281,8.27,24.1,39.12,44.05
+2026-12-31,NYSE,Nutrien Ltd.,NTR,31278.6,65.9000015258789,-2.14,-6.19,4.69,6.77
+2026-12-31,NASDAQ,Roivant Sciences Ltd.,ROIV,30975.0,42.75,-4.08,16.9,20.8,97.0
+2026-12-31,NYSE,Iron Mountain Incorporated,IRM,33571.8,112.72000122070312,7.22,1.6,-10.76,35.89
+2026-12-31,NYSE,Dollar General Corporation,DG,30749.1,140.8000030517578,2.05,17.75,22.32,6.05
+2026-12-31,NYSE,Labcorp Holdings Inc.,LH,30953.4,381.20001220703125,2.9,23.72,36.14,51.95
+2026-12-31,NASDAQ,"DexCom, Inc.",DXCM,30544.7,81.9000015258789,-0.74,-5.09,21.6,23.4
+2026-12-31,NYSE,Pembina Pipeline Corporation,PBA,30421.1,52.220001220703125,4.57,17.14,12.91,37.2
+2026-12-31,NYSE,"American Water Works Company, Inc.",AWK,30116.6,151.25999450683594,-0.83,16.83,14.96,15.91
+2026-12-31,NYSE,Quest Diagnostics Incorporated,DGX,30099.0,273.5799865722656,4.03,17.38,29.08,57.66
+2026-12-31,NYSE,Teledyne Technologies Incorporated,TDY,30080.7,653.4099731445312,0.72,7.68,-2.02,27.94
+2026-12-31,NYSE,Fortis Inc.,FTS,29962.5,58.0099983215332,-1.06,9.83,1.36,11.69
+2026-12-31,NYSE,"Shinhan Financial Group Co., Ltd.",SHG,30088.6,63.83000183105469,-0.64,-17.82,0.92,19.02
+2026-12-31,NYSE,"Cheniere Energy Partners, L.P.",CQP,29764.7,61.4900016784668,3.64,1.04,0.89,14.98
+2026-12-31,NYSE,Archer-Daniels-Midland Company,ADM,29911.5,62.849998474121094,-6.19,-20.82,-17.74,9.32
+2026-12-31,NYSE,Ameren Corporation,AEE,29718.2,107.30999755859375,-5.86,7.98,-5.07,7.46
+2026-12-31,NASDAQ,"Copart, Inc.",CPRT,29595.9,33.93000030517578,6.2,24.38,20.36,-13.33
+2026-12-31,NYSE,Prudential plc,PUK,29600.4,24.15999984741211,-4.47,-2.34,-9.88,-22.37
+2026-12-31,NYSE,"Corpay, Inc.",CPAY,29546.7,461.8699951171875,1.94,18.85,38.59,53.48
+2026-12-31,NASDAQ,Bending Spoons S.p.A.,BSP,29465.0,42.75,-0.84,28.3,0.0,0.0
+2026-12-31,NYSE,Jabil Inc.,JBL,29450.0,286.9200134277344,16.66,0.02,-25.57,25.83
+2026-12-31,NASDAQ,Ryanair Holdings plc,RYAAY,29444.6,57.060001373291016,2.68,3.73,-11.88,-20.96
+2026-12-31,NYSE,"EMCOR Group, Inc.",EME,29436.0,672.3300170898438,3.25,-10.89,-18.98,9.9
+2026-12-31,NASDAQ,Tradeweb Markets Inc.,TW,29072.5,125.23999786376953,-2.35,24.2,25.67,16.46
+2026-12-31,NYSE,ATI Inc.,ATI,29225.0,215.1699981689453,15.58,13.61,9.17,87.5
+2026-12-31,NASDAQ,"Charter Communications, Inc.",CHTR,29056.6,177.66000366210938,18.26,60.2,24.93,-14.89
+2026-12-31,NYSE,"Venture Global, Inc.",VG,29053.7,11.539999961853027,-6.03,-8.7,3.68,69.21
+2026-12-31,NASDAQ,EchoStar Corporation,ECHO,28777.7,98.9000015258789,7.61,10.61,-2.56,-9.02
+2026-12-31,NYSE,Atmos Energy Corporation,ATO,28760.6,163.60000610351562,-4.5,4.58,-5.03,-2.4
+2026-12-31,NYSE,W. R. Berkley Corporation,WRB,29011.5,74.5999984741211,-4.05,10.45,5.77,6.39
+2026-12-31,NYSE,Cameco Corporation,CCJ,28759.4,65.91000366210938,0.41,-23.95,-35.29,-27.96
+2026-12-31,NASDAQ,"CoreWeave, Inc.",CRWV,28679.4,51.56999969482422,7.53,-40.81,-48.19,-27.98
+2026-12-31,NYSE,The Kraft Heinz Company,KHC,28494.8,24.06999969482422,-5.05,5.94,1.91,-0.74
+2026-12-31,NYSE,"Raymond James Financial, Inc.",RJF,28671.1,150.00999450683594,-8.22,-5.07,-1.33,-6.59
+2026-12-31,NYSE,Celestica Inc.,CLS,28352.0,224.5,1.88,-37.89,-38.46,-24.06
+2026-12-31,NASDAQ,"Casey's General Stores, Inc.",CASY,28279.1,766.5999755859375,11.58,25.99,-3.55,38.7
+2026-12-31,NYSE,Veralto Corporation,VLTO,28194.7,115.95999908447266,-2.63,22.94,30.76,16.22
+2026-12-31,NYSE,HP Inc.,HPQ,28195.4,31.829999923706055,3.82,1.76,45.08,42.86
+2026-12-31,NASDAQ,Formula One Group,FWONK,28012.6,112.69999694824219,4.59,21.97,18.46,14.4
+2026-12-31,NYSE,DTE Energy Company,DTE,27935.5,134.1999969482422,-2.36,10.18,-11.92,4.05
+2026-12-31,NYSE,"Darden Restaurants, Inc.",DRI,27696.3,244.7899932861328,0.22,26.67,18.82,33.02
+2026-12-31,NYSE,Koninklijke Philips N.V.,PHG,27909.7,28.450000762939453,-3.66,16.46,4.63,5.06
+2026-12-31,NASDAQ,Northern Trust Corporation,NTRS,27736.4,153.13999938964844,-9.41,-9.58,-11.91,12.12
+2026-12-31,NASDAQ,Strategy Inc,MSTR,27553.5,64.0999984741211,-19.42,-58.13,-26.26,-57.82
+2026-12-31,NASDAQ,"Dollar Tree, Inc.",DLTR,27412.0,147.44000244140625,0.09,29.31,21.9,19.86
+2026-12-31,NASDAQ,Cognizant Technology Solutions Corporation,CTSH,27519.2,61.560001373291016,-2.89,7.17,58.95,-25.83
+2026-12-31,NYSE,EQT Corporation,EQT,29388.3,46.97999954223633,-9.64,-3.25,-11.64,-12.35
+2026-12-31,NASDAQ,Cincinnati Financial Corporation,CINF,27498.3,179.1300048828125,-5.67,12.4,-3.25,9.68
+2026-12-31,NASDAQ,Cerebras Systems Inc.,CBRS,27012.3,111.16000366210938,11.65,-37.43,-49.7,0.0
+2026-12-31,NASDAQ,"Verisk Analytics, Inc.",VRSK,27387.9,213.49000549316406,5.03,27.19,18.92,-4.56
+2026-12-31,NYSE,Credicorp Ltd.,BAP,27410.8,345.1400146484375,-5.1,-9.14,-11.41,20.26
+2026-12-31,NYSE,M&T Bank Corporation,MTB,27056.0,188.6300048828125,-11.9,-13.31,-20.75,-6.38
+2026-12-31,NYSE,Twilio Inc.,TWLO,26982.5,174.3800048828125,-6.99,-40.37,-15.48,22.6
+2026-12-31,NASDAQ,"Expedia Group, Inc.",EXPE,26682.8,225.02999877929688,-9.52,-14.55,-12.06,-20.57
+2026-12-31,NASDAQ,"F5, Inc.",FFIV,26548.2,466.2799987792969,41.88,4.74,12.1,82.67
+2026-12-31,NYSE,"Expeditors International of Washington, Inc.",EXPD,26277.9,203.52999877929688,2.2,10.23,24.88,36.59
+2026-12-31,NASDAQ,Huntington Bancshares Incorporated,HBAN,26643.4,13.220000267028809,-11.28,-13.37,-25.44,-23.8
+2026-12-31,NYSE,Samsara Inc.,IOT,26243.6,44.66999816894531,10.35,17.15,37.74,26.01
+2026-12-31,NYSE,"West Pharmaceutical Services, Inc.",WST,26180.7,375.8299865722656,1.36,1.37,4.69,36.6
+2026-12-31,NASDAQ,Trip.com Group Limited,TCOM,26164.3,41.54999923706055,0.75,6.27,4.29,-42.22
+2026-12-31,NYSE,Otis Worldwide Corporation,OTIS,26170.0,68.73999786376953,-12.62,6.87,-3.99,-21.31
+2026-12-31,NYSE,"CenterPoint Energy, Inc.",CNP,26230.1,39.56999969482422,-1.74,7.53,-10.15,3.21
